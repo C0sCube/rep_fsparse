@@ -1,0 +1,1399 @@
+{
+  "metadata": {
+    "document_name": "32_31-Oct-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261130"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "BSE 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "12",
+            "benchmark_index": "12",
+            "count": 15,
+            "fund_manager_managing_fund_since": "12",
+            "fund_manager_name": "12",
+            "fund_manager_qualification": "12",
+            "fund_manager_total_exp": "12",
+            "load_exit": "12",
+            "main_scheme_name": "12",
+            "metrics_beta": "12",
+            "metrics_sharpe": "12",
+            "metrics_std_dev": "12",
+            "metrics_tracking_error": "12",
+            "metrics_ytm": "12",
+            "min_addl_amt": "12",
+            "min_addl_amt_multiple": "12",
+            "min_amt": "12",
+            "min_amt_multiple": "12",
+            "monthly_aaum_date": "12",
+            "monthly_aaum_value": "12",
+            "mutual_fund_name": "12",
+            "riskometer": "12",
+            "riskometer_benchmark": "12",
+            "scheme_launch_date": "12"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "November 01, 2013",
+            "name": "Chirag Mehta",
+            "qualification": "",
+            "total_exp": "24 Yrs"
+          },
+          {
+            "managing_fund_since": "April 01, 2025",
+            "name": "Piyush Singh",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If redeemed or switched out on or before 180 days from the date of allotment: 1% If redeemed or switched out after 180 days from the date of allotment: NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Diversified Equity All Cap Active FOF",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.90"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.40"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 14.49"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "132.20 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "12",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20090720"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "BSE 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "15",
+            "benchmark_index": "15",
+            "count": 15,
+            "fund_manager_managing_fund_since": "15",
+            "fund_manager_name": "15",
+            "fund_manager_qualification": "15",
+            "fund_manager_total_exp": "15",
+            "load_exit": "15",
+            "main_scheme_name": "15",
+            "metrics_sharpe": "15",
+            "metrics_std_dev": "15",
+            "metrics_tracking_error": "15",
+            "metrics_ytm": "15",
+            "min_addl_amt": "15",
+            "min_addl_amt_multiple": "15",
+            "min_amt": "15",
+            "min_amt_multiple": "15",
+            "monthly_aaum_date": "15",
+            "monthly_aaum_value": "15",
+            "mutual_fund_name": "15",
+            "riskometer": "15",
+            "riskometer_benchmark": "15",
+            "scheme_launch_date": "15"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 10, 2026",
+            "name": "Ketan Gujarathi",
+            "qualification": "",
+            "total_exp": "24 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "10% of units if redeemed or switched out on or before 180 days from the date of allotment - NIL Remaining 90% of units if redeemed or switched out on or before 180 days from the date of allotment: 1% If redeemed or switched out after 180 days from the date of allotment: NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Flexi Cap Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) NA"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) NA"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "65.80 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "15",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260910"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "BSE 250 SmallCap"
+        ],
+        "field_location": [
+          {
+            "amc_name": "18",
+            "benchmark_index": "18",
+            "count": 15,
+            "fund_manager_managing_fund_since": "18",
+            "fund_manager_name": "18",
+            "fund_manager_qualification": "18",
+            "fund_manager_total_exp": "18",
+            "load_exit": "18",
+            "main_scheme_name": "18",
+            "metrics_beta": "18",
+            "metrics_information_ratio": "18",
+            "metrics_port_turnover_ratio": "18",
+            "metrics_sharpe": "18",
+            "metrics_std_dev": "18",
+            "metrics_tracking_error": "18",
+            "metrics_ytm": "18",
+            "min_addl_amt": "18",
+            "min_addl_amt_multiple": "18",
+            "min_amt": "18",
+            "min_amt_multiple": "18",
+            "monthly_aaum_date": "18",
+            "monthly_aaum_value": "18",
+            "mutual_fund_name": "18",
+            "riskometer": "18",
+            "riskometer_benchmark": "18",
+            "scheme_launch_date": "18"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "November 03, 2023",
+            "name": "Chirag Mehta",
+            "qualification": "",
+            "total_exp": "24 Yrs"
+          },
+          {
+            "managing_fund_since": "November 03, 2023",
+            "name": "Mrs Abhilasha Satale",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "10% of units if redeemed or switched out on or before 180 days from the date of allotment: NIL Remaining 90% of units if redeemed or switched out on or before 180 days from the date of allotment: 1% If redeemed or switched out after 180 days from the date of allotment: NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Small Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.72"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.55"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "1907"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.23"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 17.17"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "255.50 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "18",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20231103"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "Tier I Benchmark: BSE 500 Tier II Benchmark: BSE 200"
+        ],
+        "field_location": [
+          {
+            "amc_name": "21",
+            "benchmark_index": "21",
+            "count": 15,
+            "fund_manager_managing_fund_since": "21",
+            "fund_manager_name": "21",
+            "fund_manager_qualification": "21",
+            "fund_manager_total_exp": "21",
+            "load_exit": "21",
+            "main_scheme_name": "21",
+            "metrics_beta": "21",
+            "metrics_information_ratio": "21",
+            "metrics_port_turnover_ratio": "21",
+            "metrics_sharpe": "21",
+            "metrics_std_dev": "21",
+            "metrics_tracking_error": "21",
+            "metrics_ytm": "21",
+            "min_addl_amt": "21",
+            "min_addl_amt_multiple": "21",
+            "min_amt": "21",
+            "min_amt_multiple": "21",
+            "monthly_aaum_date": "21",
+            "monthly_aaum_value": "21",
+            "mutual_fund_name": "21",
+            "riskometer": "21",
+            "riskometer_benchmark": "21",
+            "scheme_launch_date": "21"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April  01,  2022",
+            "name": "George Thomas",
+            "qualification": "",
+            "total_exp": "13 Yrs"
+          },
+          {
+            "managing_fund_since": "November  23, 2022",
+            "name": "Christy Mathai",
+            "qualification": "",
+            "total_exp": "12 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "10% of units if redeemed or switched out during exit load period i.e. 730 days from the allotment Exit Load Period : 730 days from the date of allotment: NIL Remaining 90% of units in parts or full: i. If redeemed or switched out on or before 365 days from the date of allotment - 2% ii. If redeemed or switched out after 365 days but on or before 730 days from the date of allotment: 1% If units redeemed or switched out after 730 days from the date of allotment: NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Value Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.84"
+          },
+          {
+            "name": "information_ratio",
+            "value": "-0.56"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "2132"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.32"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 13.93"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "1,052.61 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "21",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20060313"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "Nifty 500 Shariah"
+        ],
+        "field_location": [
+          {
+            "amc_name": "24",
+            "benchmark_index": "24",
+            "count": 15,
+            "fund_manager_managing_fund_since": "24",
+            "fund_manager_name": "24",
+            "fund_manager_qualification": "24",
+            "fund_manager_total_exp": "24",
+            "load_exit": "24",
+            "main_scheme_name": "24",
+            "metrics_beta": "24",
+            "metrics_information_ratio": "24",
+            "metrics_port_turnover_ratio": "24",
+            "metrics_sharpe": "24",
+            "metrics_std_dev": "24",
+            "metrics_tracking_error": "24",
+            "metrics_ytm": "24",
+            "min_addl_amt": "24",
+            "min_addl_amt_multiple": "24",
+            "min_amt": "24",
+            "min_amt_multiple": "24",
+            "monthly_aaum_date": "24",
+            "monthly_aaum_value": "24",
+            "mutual_fund_name": "24",
+            "riskometer": "24",
+            "riskometer_benchmark": "24",
+            "scheme_launch_date": "24"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "December 20, 2024",
+            "name": "Chirag Mehta",
+            "qualification": "",
+            "total_exp": "24 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "10% of units If redeemed or switched out on or before 365 days from the date of allotment: NIL Remaining 90% of units if redeemed or switched out on or before 365 days from the date of allotment: 1% If redeemed or switched out after 365 days from the date of allotment: NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Ethical Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.88"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.53"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "1788"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) -0.41"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 16.06"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "127.85 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "24",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20241220"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "27",
+            "benchmark_index": "27",
+            "count": 15,
+            "fund_manager_managing_fund_since": "27",
+            "fund_manager_name": "27",
+            "fund_manager_qualification": "27",
+            "fund_manager_total_exp": "27",
+            "load_exit": "27",
+            "main_scheme_name": "27",
+            "metrics_sharpe": "27",
+            "metrics_std_dev": "27",
+            "metrics_tracking_error": "27",
+            "metrics_ytm": "27",
+            "min_addl_amt": "27",
+            "min_addl_amt_multiple": "27",
+            "min_amt": "27",
+            "min_amt_multiple": "27",
+            "monthly_aaum_date": "27",
+            "monthly_aaum_value": "27",
+            "mutual_fund_name": "27",
+            "riskometer": "27",
+            "riskometer_benchmark": "27",
+            "scheme_launch_date": "27"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 05, 2022",
+            "name": "Hitendra Parekh",
+            "qualification": "",
+            "total_exp": "34 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Nifty 50 ETF FOF",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) NA"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) NA"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "33.61 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "27",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220805"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "Tier I Benchmark BSE 500 Tier II Benchmark BSE 200"
+        ],
+        "field_location": [
+          {
+            "amc_name": "30",
+            "benchmark_index": "30",
+            "count": 15,
+            "fund_manager_managing_fund_since": "30",
+            "fund_manager_name": "30",
+            "fund_manager_qualification": "30",
+            "fund_manager_total_exp": "30",
+            "load_exit": "30",
+            "main_scheme_name": "30",
+            "metrics_beta": "30",
+            "metrics_information_ratio": "30",
+            "metrics_port_turnover_ratio": "30",
+            "metrics_sharpe": "30",
+            "metrics_std_dev": "30",
+            "metrics_tracking_error": "30",
+            "metrics_ytm": "30",
+            "min_addl_amt": "30",
+            "min_addl_amt_multiple": "30",
+            "min_amt": "30",
+            "min_amt_multiple": "30",
+            "monthly_aaum_date": "30",
+            "monthly_aaum_value": "30",
+            "mutual_fund_name": "30",
+            "riskometer": "30",
+            "riskometer_benchmark": "30",
+            "scheme_launch_date": "30"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 01, 2022",
+            "name": "George Thomas",
+            "qualification": "",
+            "total_exp": "13 Yrs"
+          },
+          {
+            "managing_fund_since": "November 23, 2022",
+            "name": "Christy Mathai",
+            "qualification": "",
+            "total_exp": "12 Yrs"
+          },
+          {
+            "managing_fund_since": "February 01, 2025",
+            "name": "Ketan Gujarathi",
+            "qualification": "",
+            "total_exp": "14 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum ELSS Tax Saver Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.83"
+          },
+          {
+            "name": "information_ratio",
+            "value": "-0.52"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "1994"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.33"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 13.85"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "500",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "197.83 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "30",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20081223"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "NIFTY100 ESG"
+        ],
+        "field_location": [
+          {
+            "amc_name": "33",
+            "benchmark_index": "33",
+            "count": 15,
+            "fund_manager_managing_fund_since": "33",
+            "fund_manager_name": "33",
+            "fund_manager_qualification": "33",
+            "fund_manager_total_exp": "33",
+            "load_exit": "33",
+            "main_scheme_name": "33",
+            "metrics_beta": "33",
+            "metrics_information_ratio": "33",
+            "metrics_port_turnover_ratio": "33",
+            "metrics_sharpe": "33",
+            "metrics_std_dev": "33",
+            "metrics_tracking_error": "33",
+            "metrics_ytm": "33",
+            "min_addl_amt": "33",
+            "min_addl_amt_multiple": "33",
+            "min_amt": "33",
+            "min_amt_multiple": "33",
+            "monthly_aaum_date": "33",
+            "monthly_aaum_value": "33",
+            "mutual_fund_name": "33",
+            "riskometer": "33",
+            "riskometer_benchmark": "33",
+            "scheme_launch_date": "33"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 12, 2019",
+            "name": "Chirag Mehta",
+            "qualification": "",
+            "total_exp": "24 Yrs"
+          },
+          {
+            "managing_fund_since": "November 04, 2024",
+            "name": "Rajorshi Palit",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "10% of units If redeemed or switched out on or before 365 days from the date of allotment: NIL Remaining 90% of units if redeemed or switched out on or before 365 days from the date of allotment: 1% If redeemed or switched out after 365 days from the date of allotment: NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum ESG Best In Class Strategy Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.98"
+          },
+          {
+            "name": "information_ratio",
+            "value": "-0.75"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "1969"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.16"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 15.90"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "85.63 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "33",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20190712"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "36",
+            "benchmark_index": "36",
+            "count": 15,
+            "fund_manager_managing_fund_since": "36",
+            "fund_manager_name": "36",
+            "fund_manager_qualification": "36",
+            "fund_manager_total_exp": "36",
+            "load_exit": "36",
+            "main_scheme_name": "36",
+            "metrics_port_turnover_ratio": "36",
+            "metrics_sharpe": "36",
+            "metrics_std_dev": "36",
+            "metrics_tracking_error": "36",
+            "metrics_ytm": "36",
+            "min_addl_amt": "36",
+            "min_addl_amt_multiple": "36",
+            "min_amt": "36",
+            "min_amt_multiple": "36",
+            "monthly_aaum_date": "36",
+            "monthly_aaum_value": "36",
+            "mutual_fund_name": "36",
+            "riskometer": "36",
+            "riskometer_benchmark": "36",
+            "scheme_launch_date": "36"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 10, 2008",
+            "name": "Hitendra Parekh",
+            "qualification": "",
+            "total_exp": "34 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Nifty 50 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "1970"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) NA"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) NA"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": ",",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "60.47 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "36",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20080710"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "NIFTY 50 (40%)+ Nifty Composite Debt Index A III(45%) + Domestic Price of Gold (15%)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "39",
+            "benchmark_index": "39",
+            "count": 15,
+            "fund_manager_managing_fund_since": "39",
+            "fund_manager_name": "39",
+            "fund_manager_qualification": "39",
+            "fund_manager_total_exp": "39",
+            "load_exit": "39",
+            "main_scheme_name": "39",
+            "metrics_avg_maturity": "39",
+            "metrics_beta": "39",
+            "metrics_macaulay": "39",
+            "metrics_mod_duration": "39",
+            "metrics_port_turnover_ratio": "39",
+            "metrics_sharpe": "39",
+            "metrics_std_dev": "39",
+            "metrics_tracking_error": "39",
+            "metrics_ytm": "39",
+            "min_addl_amt": "39",
+            "min_addl_amt_multiple": "39",
+            "min_amt": "39",
+            "min_amt_multiple": "39",
+            "monthly_aaum_date": "39",
+            "monthly_aaum_value": "39",
+            "mutual_fund_name": "39",
+            "riskometer": "39",
+            "riskometer_benchmark": "39",
+            "scheme_launch_date": "39"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 01, 2025",
+            "name": "Ms Sneha Pandey",
+            "qualification": "",
+            "total_exp": "9 Yrs"
+          },
+          {
+            "managing_fund_since": "Since 01, 2025",
+            "name": "Ms Mansi Vasa",
+            "qualification": "",
+            "total_exp": "12 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If redeemed or switch out on or before 90 days from the date of allotment of units: 1.00% If redeemed or switch out after 90 days from the date of allotment of units: NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Multi Asset Allocation Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.14"
+          },
+          {
+            "name": "beta",
+            "value": "1.09"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.97"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.9"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "6628"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.15"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 8.30"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.49"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "54.81 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "39",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240307"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "CRISIL Dynamic Bond A-III Index (20%) + CRISIL Liquid Debt A-I Index (25%) + Nifty 50 (40%) + Domestic price of Gold (15%)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "42",
+            "benchmark_index": "42",
+            "count": 15,
+            "fund_manager_managing_fund_since": "42",
+            "fund_manager_name": "42",
+            "fund_manager_qualification": "42",
+            "fund_manager_total_exp": "42",
+            "load_exit": "42",
+            "main_scheme_name": "42",
+            "metrics_beta": "42",
+            "metrics_sharpe": "42",
+            "metrics_std_dev": "42",
+            "metrics_tracking_error": "42",
+            "metrics_ytm": "42",
+            "min_addl_amt": "42",
+            "min_addl_amt_multiple": "42",
+            "min_amt": "42",
+            "min_amt_multiple": "42",
+            "monthly_aaum_date": "42",
+            "monthly_aaum_value": "42",
+            "mutual_fund_name": "42",
+            "riskometer": "42",
+            "riskometer_benchmark": "42",
+            "scheme_launch_date": "42"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 01, 2025",
+            "name": "Ms Sneha Pandey",
+            "qualification": "",
+            "total_exp": "9 Yrs"
+          },
+          {
+            "managing_fund_since": "Since 01, 2025",
+            "name": "Ms Mansi Vasa",
+            "qualification": "",
+            "total_exp": "12 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Repurchase Redemption Switch Out a) On or before 90 days from the date of allotment: 1.00%. b) After 90 days from the date of allotment: Nil"
+          }
+        ],
+        "main_scheme_name": "Quantum Multi Asset Active FOF",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.00"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.59"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 7.14"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "76.13 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "42",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20120711"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "Domestic Price of Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "45",
+            "benchmark_index": "45",
+            "count": 15,
+            "fund_manager_managing_fund_since": "45",
+            "fund_manager_name": "45",
+            "fund_manager_qualification": "45",
+            "fund_manager_total_exp": "45",
+            "load_exit": "45",
+            "main_scheme_name": "45",
+            "metrics_sharpe": "45",
+            "metrics_std_dev": "45",
+            "metrics_tracking_error": "45",
+            "metrics_ytm": "45",
+            "min_addl_amt": "45",
+            "min_addl_amt_multiple": "45",
+            "min_amt": "45",
+            "min_amt_multiple": "45",
+            "monthly_aaum_date": "45",
+            "monthly_aaum_value": "45",
+            "mutual_fund_name": "45",
+            "riskometer": "45",
+            "riskometer_benchmark": "45",
+            "scheme_launch_date": "45"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May 19, 2011",
+            "name": "Chirag Mehta",
+            "qualification": "",
+            "total_exp": "24 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Gold ETF FOF",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) NA"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) NA"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "566.67 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "45",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20110519"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "Domestic Price of Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "48",
+            "benchmark_index": "48",
+            "count": 15,
+            "fund_manager_managing_fund_since": "48",
+            "fund_manager_name": "48",
+            "fund_manager_qualification": "48",
+            "fund_manager_total_exp": "48",
+            "load_exit": "48",
+            "main_scheme_name": "48",
+            "metrics_sharpe": "48",
+            "metrics_std_dev": "48",
+            "metrics_tracking_error": "48",
+            "metrics_ytm": "48",
+            "min_addl_amt": "48",
+            "min_addl_amt_multiple": "48",
+            "min_amt": "48",
+            "min_amt_multiple": "48",
+            "monthly_aaum_date": "48",
+            "monthly_aaum_value": "48",
+            "mutual_fund_name": "48",
+            "riskometer": "48",
+            "riskometer_benchmark": "48",
+            "scheme_launch_date": "48"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "June 01, 2024",
+            "name": "Chirag Mehta",
+            "qualification": "",
+            "total_exp": "24 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Gold ETF",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) NA"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) NA"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "0",
+        "min_amt_multiple": "01",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "768.00 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "48",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20080222"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "CRISIL Dynamic Bond A-III Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "51",
+            "benchmark_index": "51",
+            "count": 15,
+            "fund_manager_managing_fund_since": "51",
+            "fund_manager_name": "51",
+            "fund_manager_qualification": "51",
+            "fund_manager_total_exp": "51",
+            "load_exit": "51",
+            "main_scheme_name": "51",
+            "metrics_avg_maturity": "51",
+            "metrics_macaulay": "51",
+            "metrics_mod_duration": "51",
+            "metrics_sharpe": "51",
+            "metrics_std_dev": "51",
+            "metrics_tracking_error": "51",
+            "metrics_ytm": "51",
+            "min_addl_amt": "51",
+            "min_addl_amt_multiple": "51",
+            "min_amt": "51",
+            "min_amt_multiple": "51",
+            "monthly_aaum_date": "51",
+            "monthly_aaum_value": "51",
+            "mutual_fund_name": "51",
+            "riskometer": "51",
+            "riskometer_benchmark": "51",
+            "scheme_launch_date": "51"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 01, 2025",
+            "name": "Ms Sneha Pandey",
+            "qualification": "",
+            "total_exp": "9 Yrs"
+          },
+          {
+            "managing_fund_since": "Since 01, 2025",
+            "name": "Mayur Chauhan",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Dynamic Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "11.01"
+          },
+          {
+            "name": "macaulay",
+            "value": "5.61"
+          },
+          {
+            "name": "mod_duration",
+            "value": "5.37"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) NA"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) NA"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.70"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "81.41 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "51",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20150519"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Quantum Asset Management Company Private Limited",
+        "benchmark_index": [
+          "CRISIL Liquid Debt A-I Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "54",
+            "benchmark_index": "54",
+            "count": 15,
+            "fund_manager_managing_fund_since": "54",
+            "fund_manager_name": "54",
+            "fund_manager_qualification": "54",
+            "fund_manager_total_exp": "54",
+            "load_exit": "54",
+            "main_scheme_name": "54",
+            "metrics_avg_maturity": "54",
+            "metrics_macaulay": "54",
+            "metrics_mod_duration": "54",
+            "metrics_sharpe": "54",
+            "metrics_std_dev": "54",
+            "metrics_tracking_error": "54",
+            "metrics_ytm": "54",
+            "min_addl_amt": "54",
+            "min_addl_amt_multiple": "54",
+            "min_amt": "54",
+            "min_amt_multiple": "54",
+            "monthly_aaum_date": "54",
+            "monthly_aaum_value": "54",
+            "mutual_fund_name": "54",
+            "riskometer": "54",
+            "riskometer_benchmark": "54",
+            "scheme_launch_date": "54"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 01, 2025",
+            "name": "Ms Sneha Pandey",
+            "qualification": "",
+            "total_exp": "9 Yrs"
+          },
+          {
+            "managing_fund_since": "July 01, 2025",
+            "name": "Mayur Chauhan",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "as a % of subscription redemption proceeds Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 onwards NIL"
+          }
+        ],
+        "main_scheme_name": "Quantum Liquid Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.1"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.1"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.09"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) NA"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) NA"
+          },
+          {
+            "name": "tracking_error",
+            "value": "(%) 1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 6.51"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "546.42 Cr",
+        "mutual_fund_name": "Quantum Mutual Fund",
+        "page_number": "54",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20060407"
+      }
+    }
+  ]
+}

@@ -1,383 +1,119 @@
 {
-  "AMC_NAME": "Hdfc Mutual Fund Passive",
-  "CLONEKEYS": {},
-  "DUPLICATE_MUTUAL_FUNDS": {},
-  "IMP_DATA": {
-    "amc_name": "HDFC Asset Management Company Limited",
-    "mutual_fund_name": "HDFC Mutual Fund"
+  AMC_NAME: "Hdfc Mutual Fund Passive",
+  IMP_DATA: {
+    amc_name: "HDFC Asset Management Company Limited",
+    mutual_fund_name: "HDFC Mutual Fund",
   },
-  "MAIN_MAP": {
-    "map": true,
-    "select": true,
-    "special": true
+  MAIN_MAP: {
+    map: true,
+    select: true,
+    special: true,
   },
-  "MERGEKEYS": {
-    "load": [
-      "exit_load"
+  PARAMS: {
+    clip_bbox: [
+      [0, 110, 190, 750],
+      [425, 210, 585, 750],
     ],
-    "metrics": [
+    content_size: [30, 10],
+    data: {
+      color: [666],
+      font: ["Taz-SemiBold", "Cambria-Bold"],
+      size: [5, 13],
+      update_size: 30,
+    },
+    line_side: "",
+    line_x: 200,
+    max_financial_index_highlight: 7,
+    method: "clip",
+    pdf_ocr: false,
+    sanitize_fund: false,
+    stop_words: [],
+    table: "",
+    title: {
+      bbox: [0, 0, 465, 60],
+      ocr: false,
+      pattern: "(HDFC.*?(?:[Ss]aver|FUND|Fund|ETF|F[Oo]F|Index)\\s*(?:of Funds?|.+?Plan|Fund of Funds?|Fund)?)",
+    },
+    update_min_add: true,
+  },
+   REGEX: {
+    benchmark: "\\d{1,2}[\\s\\-]+[A-Za-z]+[\\s\\,\\-]+\\d{4}(.+$)",
+    min_amt: "([\\d,]+).*?([\\d,]+|[Aa]ny)",
+    date: "(\\d{1,2}\\s*(?:January|February|March|April|May|June|July|August|September|October|November|December)\\s*\\d{4})",
+    aum: "([\\d,.]+\\d+\\s*(?:[Cc]rores?|[Cc]rs?))",
+    scheme: [
+      "FUND\\s+DETAILS",
+      "Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)",
+      "Benchmark\\s+(?:Index|Name)",
+      "NAV.*?(?:[Aa]s\\s+[Oo]n)?",
+      "Assets\\s+Under",
+      "Average\\s+[Ff]or\\s+[Mm]onth",
+      "FUND\\s*MANAGER\\s*DETAILS",
+      "MINIMUM\\s+INVESTMENT",
+      "Lump\\s*[Ss]um\\s+(?:[Aa]mount)?",
+      "(Systematic\\s+[iI]nvestment\\s+[pP]lan|SIP)\\s+(?:Amount)?",
+      "EXIT\\s+LOAD",
+      "EXPENSE\\s+RATIO",
+      "EOL",
+      "Benchmark\\s+[rR]iskometer",
+      "EOL",
+    ],
+    metrics: "(R2|Tracking Error|R\\s+Squared|Equity\\s+Turnover|Gross\\s+(?:Exposure\\s+)?Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking\\s+Error\\s*(?:Regular|\\(Annuali[sz]ed\\))?|Modified\\s*Duration|YTM|Yield\\s*[Tt]o\\s*Maturity|Annualized\\s+Portfolio\\s+Yield|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\s*(?:[Dd]irect)?)\\s*((?:\\([^)]+\\)\\s*)?:?\\s*(?:NA|-?\\d+(?:\\.\\d+)?)\\s*(?:%|Days?|Months?|Years?)?)",
+    manager: {
+      name: "(Amit\\s+Ganatra|Bhagyesh\\s+Kagalkar|Amar Kalkundrikar|Rahul Baijal|Chirag Setalvad|(?:Arun|Gopal) Agrawal|Anupam Joshi|Nandita Menezes|Anil Bamboli|Anand Laddha|Priya Ranjan|Bhavyesh\\s+(?:Divecha)?|Swapnil\\s+(?:Janham)?|Praveen Jain|Rohan Pillai|Balakumar B|Anand Laddha|Nikhil Mathur|Ashish Shah|Ashish Shah|Rakesh Sethia|Ihab Dalwai)",
+      exp: "(?:Over|Around|About)\\s+(\\d{1,2})",
+      since: "((?:January|February|March|April|May|June|July|August|September|October|November|December).+?\\d{4})",
+      // pattern:"(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+).+?(\\d{1,2}\\s+[Yy]ears?).+?([iI]nception|\\d{1,2}\\s*(?:nd|rd|st|th)?\\s+[A-Za-z]+\\s+\\d{4}|[A-Za-z]+\\s+\\d{2}\\s*\\,\\s+\\d{4})",
+      // fields:["name","exp","since"]
+    },
+    escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+|\\(?TRI\\)?|\\(Total\\s+Returns?\\s+Index\\)|Allotment:?",
+  
+  },
+  PATTERN_TO_FUNCTION: {
+    "(before|dummy|DUMMY).*": ["_extract_scheme_data", "scheme"],
+  },
+  SECONDARY_PATTERN_TO_FUNCTION: {
+    ".*(lump_?sum|sip)": ["_extract_amt_data", "min_amt"],
+    ".*(major_risk_factors|expense_ratio|benchmark_riskometer)": [
+      "_extract_generic_data",
       "metrics",
-      ".*(assets_under_management|quantitative_data)"
-    ]
-  },
-  "PARAMS": {
-    "clip_bbox": [
-      [
-        0,
-        70,
-        190,
-        812
-      ],
-      [
-        370,
-        100,
-        570,
-        812
-      ]
     ],
-    "content_size": [
-      30,
-      10
-    ],
-    "data": {
-      "color": [
-        666
-      ],
-      "font": [
-        "Taz-SemiBold",
-        "Cambria-Bold"
-      ],
-      "size": [
-        5,
-        13
-      ],
-      "update_size": 30
-    },
-    "line_side": "",
-    "line_x": 200,
-    "max_financial_index_highlight": 7,
-    "method": "clip",
-    "pdf_ocr": false,
-    "sanitize_fund": false,
-    "stop_words": [],
-    "table": "",
-    "title": {
-      "bbox": [
-        0,
-        0,
-        400,
-        60
-      ],
-      "ocr": false,
-      "pattern": "(HDFC.*?(?:[Ss]aver|FUND|Fund|ETF|F[Oo]F|Index)\\s*(?:of Funds?|.+?Plan|Fund of Funds?|Fund)?)"
-    },
-    "update_min_add": true
+    ".*average_for": ["_extract_generic_data", "aum"],
+    // ".*fund_manager(?:_details)?": ["_extract_manager_data", "manager"],
   },
-  "PATTERN_TO_FUNCTION": {
-    "(before|dummy.*)": [
-      "_extract_scheme_non_esc_data",
-      "scheme"
-    ]
-  },
-  "PRE_DATA_SELECT": [],
-  "PROMOTE_KEYS": {},
-  "REGEX": {
-    "aum": "([\\d,.]+\\s*Cr)",
-    "benchmark": "(.+?(?:[Ii]ndex|[Gg]old|[Ss]ilver)).*$",
-    "escape": "[^A-Za-z0-9\\/\\s\\-\\(\\)\\.\\,\\+\\%\\&\\:]+",
-    "load": "",
-    "manager": "",
-    "metric": "(Total Turnover|Standard Deviation|Beta|Sharpe Ratio|Residual Maturity|Macaul[ea]y Duration|Modified Duration|Annualized Portfolio YTM|Regular|tracking error.+?last 12 [Mm]onths?)\\s*\\:?\\s*(\\-?[\\d,.]+\\s*(?:[Y]ears?|[Dd]ays?|[Mm]onths?|[Tt]imes?|%)?)",
-    "scheme": [
-      "INVESTMENT OBJECTIVE",
-      "FUND MANAGER",
-      "DATE\\s*OF\\s*ALLOTMENT.+?INCEPTION DATE",
-      "NAV",
-      "ASSETS UNDER MANAGEMENT",
-      "EOL",
-      "Average for Month",
-      "EOL",
-      "TOTAL EXPENSE RATIO",
-      "BENCHMARK INDEX",
-      "TRACKING ERROR",
-      "EXIT LOAD",
-      "EOL"
-    ],
-    "track": ".+?months\\s*(?:regular)?\\s*([\\d.]+)"
-  },
-  "SECONDARY_PATTERN_TO_FUNCTION": {
-    ".*assets_under_management": [
-      "_extract_generic_data",
-      "metric"
-    ],
-    ".*average_for_month": [
-      "_extract_generic_data",
-      "aum"
-    ],
-    ".*benchmark_index": [
-      "_extract_generic_data",
-      "benchmark"
-    ]
-  },
-  "SELECTKEYS": [
-    ".*fund_manager",
-    ".*average_for_month$",
+  TERTIARY_PATTERN_TO_FUNCTION: {},
+  SELECTKEYS: [
+    "benchmark_index",
+    "scheme_launch_date",
+    "monthly_aaum",
+    "load",
     "metrics",
-    ".*benchmark_index",
-    "exit_load",
-    ".*inception_date$",
     "amc_name",
     "main_scheme_name",
     "monthly_aaum_date",
-    "page_number",
     "mutual_fund_name",
-    "tracking_error",
-    "load"
+    "fund_manager",
+    "page_number",
+    "min_amt",
+    "min_addl_amt",
   ],
-  "SPECIAL_FUNCTIONS": {
-    "fund_manager": "_update_manager_data"
+  MERGEKEYS: {
+    load: [".*(exit_?load|entry_?load)"],
+    metrics: [".*(major_risk_factor|benchmark_riskometer|expense_ratio)"],
   },
-  "TERTIARY_PATTERN_TO_FUNCTION": {},
-  "Z_MUTUAL_FUND_DATA": {
-    "HDFC BSE 500 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+bse\\s+500\\s+etf",
-      "risk": ""
-    },
-    "HDFC BSE 500 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+bse\\s+500\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC BSE SENSEX ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+bse\\s+sensex\\s+etf",
-      "risk": ""
-    },
-    "HDFC BSE Sensex Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+bse\\s+sensex\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+crisil[-\\s]?ibx\\s+financial\\s+services\\s+3-6\\s+months\\s+debt\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Developed World Overseas Equity Passive FOF": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+developed\\s+world\\s+overseas\\s+equity\\s+passive\\s+fof",
-      "risk": ""
-    },
-    "HDFC Gold ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+gold\\s+etf",
-      "risk": ""
-    },
-    "HDFC Gold ETF Fund of Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+gold\\s+etf\\s+fund\\s+of\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY 100 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+100\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY 100 Equal Weight Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+100\\s+equal\\s+weight\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY 100 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+100\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY 1D RATE LIQUID ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+1d\\s+rate\\s+liquid\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY 50 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+50\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY Bank ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+bank\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY G-Sec Apr 2029 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+g[-\\s]?sec\\s+apr\\s+2029\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY G-sec Jun 2036 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+g[-\\s]?sec\\s+jun\\s+2036\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY Growth Sectors 15 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+growth\\s+sectors\\s+15\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY IT ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+it\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY Midcap 150 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+midcap\\s+150\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY Midcap 150 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+midcap\\s+150\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY Next 50 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+next\\s+50\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY Next 50 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+next\\s+50\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY PSU BANK ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+psu\\s+bank\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY Private Bank ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+private\\s+bank\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY Realty Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+realty\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY SDL Plus G-Sec Jun 2027 40:60 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+sdl\\s+plus\\s+g[-\\s]?sec\\s+jun\\s+2027\\s+40:60\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY Smallcap 250 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty\\s+smallcap\\s+250\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY Smallcap 250 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+smallcap\\s+250\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY100 Low Volatility 30 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty100\\s+low\\s+volatility\\s+30\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY100 Low Volatility 30 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty100\\s+low\\s+volatility\\s+30\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY100 Quality 30 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty100\\s+quality\\s+30\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY200 Momentum 30 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty200\\s+momentum\\s+30\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY200 Momentum 30 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty200\\s+momentum\\s+30\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY50 Equal Weight Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty50\\s+equal\\s+weight\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC NIFTY50 VALUE 20 ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+nifty50\\s+value\\s+20\\s+etf",
-      "risk": ""
-    },
-    "HDFC NIFTY500 MULTICAP 50:25:25 INDEX FUND": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty500\\s+multicap\\s+50\\:?\\s*25\\:?\\s*25\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty 50 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+50\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty G-Sec Dec 2026 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+g[-\\s]?sec\\s+dec\\s+2026\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty G-Sec Jul 2031 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+g[-\\s]?sec\\s+jul\\s+2031\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty G-Sec Jun 2027 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+g[-\\s]?sec\\s+jun\\s+2027\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty G-Sec Sep 2032 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+g[-\\s]?sec\\s+sep\\s+2032\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty India Digital Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+india\\s+digital\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty LargeMidcap 250 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+largemidcap\\s+250\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty SDL Oct 2026 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+sdl\\s+oct\\s+2026\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty Top 20 Equal Weight Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty\\s+top\\s+20\\s+equal\\s+weight\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Nifty100 Quality 30 Index Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+nifty100\\s+quality\\s+30\\s+index\\s+fund",
-      "risk": ""
-    },
-    "HDFC Silver ETF": {
-      "min_add": ",,,",
-      "regex": "(?i)hdfc\\s+silver\\s+etf",
-      "risk": ""
-    },
-    "HDFC Silver ETF Fund of Fund": {
-      "min_add": "100,,100,",
-      "regex": "(?i)hdfc\\s+silver\\s+etf\\s+fund\\s+of\\s+fund",
-      "risk": ""
-    }
-  }
+  CLONEKEYS: {
+    benchmark_index: ".*benchmark_(?:name|index)",
+    scheme_launch_date: ".*date_of",
+    monthly_aaum_value: ".*average_for",
+    fund_manager: ".*fund_manager_details",
+    min_amt: ".*lump_?sum(?:_amount)?",
+    min_addl_amt: ".*sip(?:_amount)?",
+  },
+  PROMOTE_KEYS: {},
+  SPECIAL_FUNCTIONS: {
+    fund_manager: "_update_manager_data",
+    // scheme_launch_date: "_update_date_data",
+    // benchmark_index: "_update_benchmark_data",
+  },
+  Z_MUTUAL_FUND_DATA: {},
 }

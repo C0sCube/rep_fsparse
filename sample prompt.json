@@ -1,0 +1,32 @@
+// messages = [
+//     {
+//         "role": "system",
+//         "content": SYSTEM_PROMPT
+//     },
+//     {
+//         "role": "user",
+//         "content": [
+//             {
+//                 "type": "text",
+//                 "text": f"""
+// Document pages: {page_numbers}
+
+// PAGE LAYOUT:
+// {layout_guidance}
+
+// REQUIRED OUTPUT FORMAT:
+// {json.dumps(output_schema, indent=2)}
+
+// PDF-EXTRACTED TEXT:
+// {page_text}
+// """
+//             },
+//             {
+//                 "type": "image_url",
+//                 "image_url": {
+//                     "url": page_image_1
+//                 }
+//             }
+//         ]
+//     }
+// ]

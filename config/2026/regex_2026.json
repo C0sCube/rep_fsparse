@@ -450,7 +450,8 @@
       "^turnover$",
       "^por_olio_turnover$",
       "^portfolio_turnover_equity.*$",
-      "^portfolio_turnover_1_year$"
+      "^portfolio_turnover_1_year$",
+      "^gross(?:_exposure)?_turnover"
     ],
     "r_squared_ratio": [
       "R Squared",

@@ -67,7 +67,7 @@
     },
     min_amt: "([\\d,]+).*?([\\d,]+)",
     date: "([0-9]+\\s*[A-Za-z]+\\s*[0-9]+)",
-    metrics: "(Beta|Information\\s+Ratio|Equity Turnover|Sharpe\\s*Ratio|Sortino\\s*Ratio|Jensen\\s*s?\\s*Alpha|R-?\\s*Squared|Downside\\s*Deviation|Upside\\s*Deviation|Average Maturity| Modified Duration|Macaulay Duration|Yield to Maturity)\\s*(?:\\:?|\\(.+?\\))?\\s*(-?[\\d,.]+\\s*(?:[Dd]ays?|[Mm]onths?|[Yy]ears?|%|[Tt]imes?)?)",
+    metrics: "(R2|Tracking Error|R\\s+Squared|Equity\\s+Turnover|Gross\\s+(?:Exposure\\s+)?Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking\\s+Error\\s*(?:Regular|\\(Annuali[sz]ed\\))?|Modified\\s*Duration|YTM|Yield\\s*[Tt]o\\s*Maturity|Annualized\\s+Portfolio\\s+Yield|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\s*(?:[Dd]irect)?)\\s*((?:\\([^)]+\\)\\s*)?:?\\s*(?:NA|-?\\d+(?:\\.\\d+)?)\\s*(?:%|Days?|Months?|Years?)?)",
     escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+|TRI",
   },
   PATTERN_TO_FUNCTION: {

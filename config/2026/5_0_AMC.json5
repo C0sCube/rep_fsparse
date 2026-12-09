@@ -2,7 +2,7 @@
   AMC_NAME: "Bank Of India Mutual Fund",
   DUPLICATE_MUTUAL_FUNDS: {},
   IMP_DATA: {
-    amc_name: "Bank of India Investment Managers Private Limited",
+    amc_name: "Bank Of India Investment Managers Pvt Ltd.",
     mutual_fund_name: "Bank of India Mutual Fund",
   },
   MAIN_MAP: {
@@ -12,8 +12,8 @@
   },
   PARAMS: {
     clip_bbox: [
-      [0, 110, 145, 810],
-      [430, 210, 590, 780],
+      [0, 110, 135, 810],
+      [430.22, 214.23, 587.38, 819.1],
     ],
     content_size: [30, 10],
     data: {

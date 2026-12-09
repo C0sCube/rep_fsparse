@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "document_name": "121_31-Oct-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261130"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "Invesco Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "BSE 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "2",
+            "benchmark_index": "2",
+            "count": 1,
+            "fund_manager_managing_fund_since": "2",
+            "fund_manager_name": "2",
+            "fund_manager_qualification": "2",
+            "fund_manager_total_exp": "2",
+            "load_exit": "2",
+            "main_scheme_name": "2",
+            "metrics_ytm": "2",
+            "min_addl_amt": "2",
+            "min_addl_amt_multiple": "2",
+            "min_amt": "2",
+            "min_amt_multiple": "2",
+            "monthly_aaum_date": "2",
+            "mutual_fund_name": "2",
+            "riskometer": "2",
+            "riskometer_benchmark": "2",
+            "scheme_launch_date": "2"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 22, 2026",
+            "name": "Hiten Jain",
+            "qualification": "",
+            "total_exp": "17 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "1 if units are redeemed switched out on or before 3 months from the date of allotment: 0.50% if units are redeemed switched-out after 3 months: Nil Switch between the Plans under the Investment Strategy: Nil"
+          }
+        ],
+        "main_scheme_name": "Summit Equity Long-Short Fund",
+        "metrics": [
+          {
+            "name": "ytm",
+            "value": "(%) NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "1000000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "mutual_fund_name": "Summit SIF",
+        "page_number": "2",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260722"
+      }
+    }
+  ]
+}

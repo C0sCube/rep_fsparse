@@ -31,12 +31,12 @@
     stop_words: [],
     update_min_add: false,
   },
- 
- REGEX: {
+
+  REGEX: {
     benchmark: "\\d{1,2}[\\s\\-]+[A-Za-z]+[\\s\\,\\-]+\\d{4}(.+$)",
     min_amt: "([\\d,]+).*?([\\d,]+|any)",
     date: "Direct Plan.+?Growth\\:?\\s+(.+$)",
-    aum: "([\\d,.]+\\d+)",
+    aum: "([\\d,.]+\\d*\\s+(?:[Cc]rores?|[Cc]rs?))",
     scheme: [
       "Fund\\s+Details?",
       "Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)",
@@ -54,13 +54,12 @@
       "Benchmark\\s+[rR]iskometer",
       "EOL",
     ],
-    metrics: "(R2|Equity\\s+Turnover|Gross\\s+(?:Exposure)?\\s+Turnover|Average\\s*Maturity\\D*|Macaulay\\s*Duration\\D*|Tracking\\s+Error\\s*(?:Regular)?|Modified\\s*Duration\\D*|YTM\\D*|Yield\\s*[Tt]o\\s*Maturity|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation\\s*(?:\\(\\s*%\\s*\\))?|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\D*)\\s*[\\:\\-]?\\s*(\\(?\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?\\s*\\)?\\s*[\\:\\-]?\\s*-?\\d+\\.?\\d+\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?|[Yy]rs?)?)",
+    metrics: "(R2|Tracking Error|R\\s+Squared|Equity\\s+Turnover|Gross\\s+(?:Exposure)?\\s+Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking\\s+Error\\s*(?:Regular|\\(Annuali[sz]ed\\))?|Modified\\s*Duration|YTM|Yield\\s*[Tt]o\\s*Maturity|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\s*(?:[Dd]irect)?)\\s*((?:\\([^)]+\\)\\s*:?\\s*)?(?:NA|\\-?\\d+(?:\\.\\d+)?%?))",
     manager: {
-      pattern:"(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)\\s+Total\\s+Experience\\s*\\:?\\s*(\\d{1,2}\\+?\\s+[Yy]ears?)\\s+Managing\\s+[Ss]ince\\s*\\:?\\s+((?:January|February|March|April|May|June|July|August|September|October|November|December)\\s+\\d{4})",
-      fields: ["name","exp","since"],
+      pattern: "(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)\\s+Total\\s+Experience\\s*\\:?\\s*(\\d{1,2}\\+?\\s+[Yy]ears?)\\s+Managing\\s+[Ss]ince\\s*\\:?\\s+((?:January|February|March|April|May|June|July|August|September|October|November|December)\\s+\\d{4})",
+      fields: ["name", "exp", "since"],
     },
     escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+",
-  
   },
   PATTERN_TO_FUNCTION: {
     "(before|dummy|DUMMY).*": ["_extract_scheme_data", "scheme"],
@@ -72,8 +71,8 @@
       "metrics",
     ],
     ".*aaum": ["_extract_generic_data", "aum"],
-    ".*fund_manager_details":["_extract_manager_data","manager"],
-    ".*date_of_":["_extract_generic_data","date"]
+    ".*fund_manager_details": ["_extract_manager_data", "manager"],
+    ".*date_of_": ["_extract_generic_data", "date"],
   },
   TERTIARY_PATTERN_TO_FUNCTION: {},
   SELECTKEYS: [

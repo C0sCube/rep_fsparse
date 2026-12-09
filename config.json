@@ -1,0 +1,14 @@
+{
+  "input_file": "EXCEL_DATA.xlsx",
+  "input_sheet": "Sheet2",
+  "output_file": "IndiaPost_Output.xlsx",
+  "captcha_folder": "captchas",
+  "website_url": "https://www.indiapost.gov.in/locate-postoffice",
+  "browser_channel": "chrome",
+  "headless": false,
+  "max_captcha_attempts": 3,
+  "district_load_timeout_ms": 15000,
+  "captcha_load_timeout_ms": 15000,
+  "response_timeout_seconds": 20,
+  "captcha_refresh_wait_ms": 1200
+}

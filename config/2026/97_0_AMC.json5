@@ -35,7 +35,7 @@
     stop_words: [],
     update_min_add: false,
   },
-REGEX: {
+  REGEX: {
     benchmark: "\\d{1,2}[\\s\\-]+[A-Za-z]+[\\s\\,\\-]+\\d{4}(.+$)",
     min_amt: "([\\d,]+).*?([\\d,]+)",
     date: "(\\d{1,2}[\\s\\-]+[A-Za-z]+[\\s\\,\\-]+\\d{4})",
@@ -60,14 +60,13 @@ REGEX: {
     ],
     metrics: "(R2|Equity\\s+Turnover|Gross\\s+(?:Exposure)?\\s+Turnover|Average\\s*Maturity\\D*|Macaulay\\s*Duration\\D*|Tracking\\s+Error\\s*(?:Regular)?|Modified\\s*Duration\\D*|YTM\\D*|Yield\\s*[Tt]o\\s*Maturity|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation\\D*|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\D*)\\s*[\\:\\-]?\\s*(\\(?\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?\\s*\\)?\\s*[\\:\\-]?\\s*-?\\d+\\.?\\d+\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?|[Yy]rs?)?)",
     manager: {
-      pattern:"(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)\\s+Total\\s+Experience\\s*\\:?\\s*(\\d{1,2}\\+?\\s+[Yy]ears?)\\s+Managing\\s+[Ss]ince\\s*\\:?\\s+(\\d{1,2}\\s+[A-Za-z]+[\\s,]+\\d{4})",
-      fields:["name", "since", "exp"],
-      name: "(?:Mrs?.|Ms.)\\s+([A-Za-z]+\\s*[A-Za-z]+)",
+      pattern: "(V\\s+N|Karthik|Aejas\\s+Lakhani).+?(\\d{1,2}\\s+(?:[Yy]ears?|[Yy]rs?))",
+      fields: ["name", "exp"],
+      name: "(V\\s+N|Karthik|Aejas\\s+Lakhani)",
       exp: "(\\d{1,2}[\\s\\+]+[Yy]ears?)",
-      since: "((?:Jan|Feb|Mar|Apri|Jun|Jul|Aug|Sept|Oct|Nove|Dece)[a-z]+\\s+\\d{1,2}\\s*,?.*?\\d{4})",
+      since: "(\\d{1,2}\\s+[A-Za-z]+\\s+\\d{4})",
     },
     escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+",
-  
   },
   PATTERN_TO_FUNCTION: {
     "(before|dummy|DUMMY).*": ["_extract_scheme_data", "scheme"],
@@ -78,6 +77,7 @@ REGEX: {
       "_extract_generic_data",
       "metrics",
     ],
+    ".*fund_manager_details":["_extract_manager_data","manager"],
     ".*aaum": ["_extract_generic_data", "aum"],
   },
   TERTIARY_PATTERN_TO_FUNCTION: {},
@@ -104,7 +104,7 @@ REGEX: {
     benchmark_index: ".*benchmark_(?:index|name)",
     scheme_launch_date: ".*date_of_(?:inception|allotment)",
     monthly_aaum: ".*aaum",
-    fund_manager: "before.fund_manager",
+    fund_manager: ".*fund_manager_details",
     min_amt: ".*lump_?sum(?:_amount)?",
     min_addl_amt: ".*sip(?:_amount)?",
   },

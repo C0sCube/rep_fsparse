@@ -1,0 +1,2757 @@
+{
+  "metadata": {
+    "document_name": "11_31-Oct-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261130"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Pvt Ltd.",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "6",
+            "benchmark_index": "6",
+            "count": 39,
+            "fund_manager_managing_fund_since": "6",
+            "fund_manager_name": "6",
+            "fund_manager_qualification": "6",
+            "fund_manager_total_exp": "6",
+            "load_exit": "6",
+            "main_scheme_name": "6",
+            "metrics_sharpe": "6",
+            "metrics_std_dev": "6",
+            "min_addl_amt": "6",
+            "min_addl_amt_multiple": "6",
+            "min_amt": "6",
+            "min_amt_multiple": "6",
+            "monthly_aaum_date": "6",
+            "monthly_aaum_value": "6",
+            "mutual_fund_name": "6",
+            "riskometer": "6",
+            "riskometer_benchmark": "6",
+            "scheme_launch_date": "6"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb 01, 2011",
+            "name": "Rajasa Kakulavarapu",
+            "qualification": "",
+            "total_exp": "29 Years"
+          },
+          {
+            "managing_fund_since": "Dec 01, 2023",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "18 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Upto 1 Yrs - 0.50% (for each purchase of Units) Annualised. Average TREPS taken as risk free Rate as 5.74"
+          },
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Flexi Cap Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.27"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.22"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "18107.11 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "6",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19940929"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "field_location": [
+          {
+            "amc_name": "7",
+            "count": 39,
+            "load_exit": "7",
+            "main_scheme_name": "7",
+            "min_addl_amt": "7",
+            "min_addl_amt_multiple": "7",
+            "min_amt": "7",
+            "min_amt_multiple": "7",
+            "monthly_aaum_date": "7",
+            "mutual_fund_name": "7",
+            "riskometer": "7",
+            "riskometer_benchmark": "7"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Upto 1 Yr - 1% (for each purchase of Units) Annualised. Average TREPS taken as risk free Rate as 5.74"
+          }
+        ],
+        "main_scheme_name": "Franklin India Opportunities Thematic - Special Situ Franklin Build India Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261031",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "7",
+        "riskometer": null,
+        "riskometer_benchmark": null
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Liquid Index A-I (w.e.f. April 1, (2024)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "8",
+            "benchmark_index": "8",
+            "count": 39,
+            "fund_manager_managing_fund_since": "8",
+            "fund_manager_name": "8",
+            "fund_manager_qualification": "8",
+            "fund_manager_total_exp": "8",
+            "load_exit": "8",
+            "main_scheme_name": "8",
+            "metrics_avg_maturity": "8",
+            "metrics_macaulay": "8",
+            "metrics_mod_duration": "8",
+            "min_addl_amt": "8",
+            "min_addl_amt_multiple": "8",
+            "min_amt": "8",
+            "min_amt_multiple": "8",
+            "monthly_aaum_date": "8",
+            "monthly_aaum_value": "8",
+            "mutual_fund_name": "8",
+            "riskometer": "8",
+            "riskometer_benchmark": "8",
+            "scheme_launch_date": "8"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 01, 2026",
+            "name": "Ms Chandni Gupta",
+            "qualification": "",
+            "total_exp": "19 Years"
+          },
+          {
+            "managing_fund_since": "Oct 10, 2024",
+            "name": "Rohan Maru",
+            "qualification": "",
+            "total_exp": "18 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil (for each purchase of Units) Please note that from this month onwards, we will be giving average mat This no load redemption limit is applicable on a yearly basis (from the dat"
+          },
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Liquid Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.07"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.08"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.07"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "25",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "5901.19 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "8",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": FILF - R Plan   April 29, 1998 FILF- I Plan   Ju"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 50 Arbitrage Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "9",
+            "benchmark_index": "9",
+            "count": 39,
+            "load_exit": "9",
+            "main_scheme_name": "9",
+            "min_addl_amt": "9",
+            "min_addl_amt_multiple": "9",
+            "min_amt": "9",
+            "min_amt_multiple": "9",
+            "monthly_aaum_date": "9",
+            "monthly_aaum_value": "9",
+            "mutual_fund_name": "9",
+            "riskometer": "9",
+            "riskometer_benchmark": "9",
+            "scheme_launch_date": "9"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil (for each purchase of Units) Please note that from this month onwards, we will be giving average mat This no load redemption limit is applicable on a yearly basis (from the dat"
+          },
+          {
+            "type": "exit",
+            "comment": "if any : Nil (For 10% of the units purchased on or before 1 Month from the date of allotment) Upto 1 Month - 0.25% Nil - If redeemed after 30 days from the date of allotment (w.e.f. January 06, 2025)"
+          }
+        ],
+        "main_scheme_name": "Franklin India Arbitrage Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "2064.53 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "9",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": November 19, 2024   : Nifty 50 Arbitrage Index"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL Hybrid 35+65 - Aggressive Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "10",
+            "benchmark_index": "10",
+            "count": 39,
+            "fund_manager_managing_fund_since": "10",
+            "fund_manager_name": "10",
+            "fund_manager_qualification": "10",
+            "fund_manager_total_exp": "10",
+            "load_exit": "10",
+            "main_scheme_name": "10",
+            "min_addl_amt": "10",
+            "min_addl_amt_multiple": "10",
+            "min_amt": "10",
+            "min_amt_multiple": "10",
+            "monthly_aaum_date": "10",
+            "monthly_aaum_value": "10",
+            "mutual_fund_name": "10",
+            "riskometer": "10",
+            "riskometer_benchmark": "10",
+            "scheme_launch_date": "10"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep 06, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "18 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil (effective October 11, 2021 (for each purchase of Units) Dedicated for investments in foreign securities This no load red"
+          },
+          {
+            "type": "exit",
+            "comment": "if any : Upto 10% of the Units may be redeemed without any exit load within 1 year from the date of allotment. Any redemption in excess of the above limit shall be subject to the following exit load: 1.00% - if redeemed on or before 1 year from the date of allotment Nil - if redeemed after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Aggressive Hybrid Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "2229.10 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "10",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19991210"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "BSE 200"
+        ],
+        "field_location": [
+          {
+            "amc_name": "17",
+            "benchmark_index": "17",
+            "count": 39,
+            "fund_manager_managing_fund_since": "17",
+            "fund_manager_name": "17",
+            "fund_manager_qualification": "17",
+            "fund_manager_total_exp": "17",
+            "load_exit": "17",
+            "main_scheme_name": "17",
+            "min_addl_amt": "17",
+            "min_addl_amt_multiple": "17",
+            "min_amt": "17",
+            "min_amt_multiple": "17",
+            "monthly_aaum_date": "17",
+            "monthly_aaum_value": "17",
+            "mutual_fund_name": "17",
+            "riskometer": "17",
+            "riskometer_benchmark": "17",
+            "scheme_launch_date": "17"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov 28, 2025",
+            "name": "Arihant Jain",
+            "qualification": "",
+            "total_exp": "8 Years"
+          },
+          {
+            "managing_fund_since": "Jan 12, 2026",
+            "name": "Mukesh Jain",
+            "qualification": "",
+            "total_exp": "17 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Upto 10% of the Units may be redeemed without any exit load within 1 year from the date of allotment. 0.50 % - if redeemed on or before 1 year from the date of allotment. NIL, if redeemed after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Multi-Factor Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "581.02 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "17",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": November 28, 2025   : BSE 200"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 500 Multicap 50:25:25"
+        ],
+        "field_location": [
+          {
+            "amc_name": "21",
+            "benchmark_index": "21",
+            "count": 39,
+            "fund_manager_managing_fund_since": "21",
+            "fund_manager_name": "21",
+            "fund_manager_qualification": "21",
+            "fund_manager_total_exp": "21",
+            "load_exit": "21",
+            "main_scheme_name": "21",
+            "metrics_sharpe": "21",
+            "metrics_std_dev": "21",
+            "min_addl_amt": "21",
+            "min_addl_amt_multiple": "21",
+            "min_amt": "21",
+            "min_amt_multiple": "21",
+            "monthly_aaum_date": "21",
+            "monthly_aaum_value": "21",
+            "mutual_fund_name": "21",
+            "riskometer": "21",
+            "riskometer_benchmark": "21",
+            "scheme_launch_date": "21"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jul 29, 2024",
+            "name": "Kiran Sebastian",
+            "qualification": "",
+            "total_exp": "18 Years"
+          },
+          {
+            "managing_fund_since": "Jul 29, 2024",
+            "name": "Akhil Kalluri",
+            "qualification": "",
+            "total_exp": "15 Years"
+          },
+          {
+            "managing_fund_since": "Jul 29, 2024",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "29 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment."
+          }
+        ],
+        "main_scheme_name": "Franklin India Multi Cap Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : -0.45"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 5.59"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "4973.03 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "21",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ":          July 29, 2024   : NIFTY 500 Multicap 50"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 100"
+        ],
+        "field_location": [
+          {
+            "amc_name": "24",
+            "benchmark_index": "24",
+            "count": 39,
+            "fund_manager_managing_fund_since": "24",
+            "fund_manager_name": "24",
+            "fund_manager_qualification": "24",
+            "fund_manager_total_exp": "24",
+            "load_exit": "24",
+            "main_scheme_name": "24",
+            "metrics_sharpe": "24",
+            "metrics_std_dev": "24",
+            "min_addl_amt": "24",
+            "min_addl_amt_multiple": "24",
+            "min_amt": "24",
+            "min_amt_multiple": "24",
+            "monthly_aaum_date": "24",
+            "monthly_aaum_value": "24",
+            "mutual_fund_name": "24",
+            "riskometer": "24",
+            "riskometer_benchmark": "24",
+            "scheme_launch_date": "24"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Venkatesh Sanjeevi",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Dec 01, 2023",
+            "name": "Ajay Argal",
+            "qualification": "",
+            "total_exp": "30 Years"
+          },
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Large Cap Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.26"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.03"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "6921.69 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "24",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19931201"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty LargeMidcap 250"
+        ],
+        "field_location": [
+          {
+            "amc_name": "30",
+            "benchmark_index": "30",
+            "count": 39,
+            "fund_manager_managing_fund_since": "30",
+            "fund_manager_name": "30",
+            "fund_manager_qualification": "30",
+            "fund_manager_total_exp": "30",
+            "load_exit": "30",
+            "main_scheme_name": "30",
+            "metrics_sharpe": "30",
+            "metrics_std_dev": "30",
+            "min_addl_amt": "30",
+            "min_addl_amt_multiple": "30",
+            "min_amt": "30",
+            "min_amt_multiple": "30",
+            "monthly_aaum_date": "30",
+            "monthly_aaum_value": "30",
+            "mutual_fund_name": "30",
+            "riskometer": "30",
+            "riskometer_benchmark": "30",
+            "scheme_launch_date": "30"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "21 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Large & Mid Cap Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.25"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.52"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "3286.08 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "30",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20050302"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "33",
+            "benchmark_index": "33",
+            "count": 39,
+            "fund_manager_managing_fund_since": "33",
+            "fund_manager_name": "33",
+            "fund_manager_qualification": "33",
+            "fund_manager_total_exp": "33",
+            "load_exit": "33",
+            "main_scheme_name": "33",
+            "metrics_sharpe": "33",
+            "metrics_std_dev": "33",
+            "min_addl_amt": "33",
+            "min_addl_amt_multiple": "33",
+            "min_amt": "33",
+            "min_amt_multiple": "33",
+            "monthly_aaum_date": "33",
+            "monthly_aaum_value": "33",
+            "mutual_fund_name": "33",
+            "riskometer": "33",
+            "riskometer_benchmark": "33",
+            "scheme_launch_date": "33"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May 02, 2016",
+            "name": "Rajasa Kakulavarapu",
+            "qualification": "",
+            "total_exp": "29 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil Different plans have a differentexpense structure"
+          }
+        ],
+        "main_scheme_name": "Franklin India ELSS Tax Saver Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.25"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.23"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "500",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "5798.22 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "33",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19990410"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "36",
+            "benchmark_index": "36",
+            "count": 39,
+            "fund_manager_managing_fund_since": "36",
+            "fund_manager_name": "36",
+            "fund_manager_qualification": "36",
+            "fund_manager_total_exp": "36",
+            "load_exit": "36",
+            "main_scheme_name": "36",
+            "metrics_sharpe": "36",
+            "metrics_std_dev": "36",
+            "min_addl_amt": "36",
+            "min_addl_amt_multiple": "36",
+            "min_amt": "36",
+            "min_amt_multiple": "36",
+            "monthly_aaum_date": "36",
+            "monthly_aaum_value": "36",
+            "mutual_fund_name": "36",
+            "riskometer": "36",
+            "riskometer_benchmark": "36",
+            "scheme_launch_date": "36"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Ajay Argal",
+            "qualification": "",
+            "total_exp": "30 Years"
+          },
+          {
+            "managing_fund_since": "Oct 04, 2024",
+            "name": "Venkatesh Sanjeevi",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : 1% if redeemed switched out within one year of allotment."
+          }
+        ],
+        "main_scheme_name": "Franklin India Focused Equity Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.08"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.18"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "10382.44 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "36",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20070726"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Tier I - Nifty 500 Index Tier II - Nifty500 Value 50 Index The benchmark has been changed from NIFTY500 Value 50 to Nifty 500 Index w.e.f. August 1, 2023."
+        ],
+        "field_location": [
+          {
+            "amc_name": "39",
+            "benchmark_index": "39",
+            "count": 39,
+            "fund_manager_managing_fund_since": "39",
+            "fund_manager_name": "39",
+            "fund_manager_qualification": "39",
+            "fund_manager_total_exp": "39",
+            "load_exit": "39",
+            "main_scheme_name": "39",
+            "metrics_sharpe": "39",
+            "metrics_std_dev": "39",
+            "min_addl_amt": "39",
+            "min_addl_amt_multiple": "39",
+            "min_amt": "39",
+            "min_amt_multiple": "39",
+            "monthly_aaum_date": "39",
+            "monthly_aaum_value": "39",
+            "mutual_fund_name": "39",
+            "riskometer": "39",
+            "riskometer_benchmark": "39",
+            "scheme_launch_date": "39"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Dec 01, 2023",
+            "name": "Ajay Argal",
+            "qualification": "",
+            "total_exp": "30 Years"
+          },
+          {
+            "managing_fund_since": "Dec 01, 2023",
+            "name": "Rajasa Kakulavarapu",
+            "qualification": "",
+            "total_exp": "18 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Templeton India Value Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.12"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.24"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "1789.19 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "39",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19960910"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Tier I - Nifty 500 Index Tier II - Nifty Dividend Opportunities 50 Index The benchmark has been changed from Nifty Dividend Opportunities 50 to Nifty 500 Index (w.e.f August 1, 2023.)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "42",
+            "benchmark_index": "42",
+            "count": 39,
+            "fund_manager_managing_fund_since": "42",
+            "fund_manager_name": "42",
+            "fund_manager_qualification": "42",
+            "fund_manager_total_exp": "42",
+            "load_exit": "42",
+            "main_scheme_name": "42",
+            "metrics_sharpe": "42",
+            "metrics_std_dev": "42",
+            "min_addl_amt": "42",
+            "min_addl_amt_multiple": "42",
+            "min_amt": "42",
+            "min_amt_multiple": "42",
+            "monthly_aaum_date": "42",
+            "monthly_aaum_value": "42",
+            "mutual_fund_name": "42",
+            "riskometer": "42",
+            "riskometer_benchmark": "42",
+            "scheme_launch_date": "42"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Dec 01, 2023",
+            "name": "Rajasa Kakulavarapu",
+            "qualification": "",
+            "total_exp": "30 Years"
+          },
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Ajay Argal",
+            "qualification": "",
+            "total_exp": "16 Years"
+          },
+          {
+            "managing_fund_since": "",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": ""
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Dividend Yield Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.29"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.08"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "2151.98 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "42",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20060518"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Midcap 150"
+        ],
+        "field_location": [
+          {
+            "amc_name": "45",
+            "benchmark_index": "45",
+            "count": 39,
+            "fund_manager_managing_fund_since": "45",
+            "fund_manager_name": "45",
+            "fund_manager_qualification": "45",
+            "fund_manager_total_exp": "45",
+            "load_exit": "45",
+            "main_scheme_name": "45",
+            "metrics_sharpe": "45",
+            "metrics_std_dev": "45",
+            "min_addl_amt": "45",
+            "min_addl_amt_multiple": "45",
+            "min_amt": "45",
+            "min_amt_multiple": "45",
+            "monthly_aaum_date": "45",
+            "monthly_aaum_value": "45",
+            "mutual_fund_name": "45",
+            "riskometer": "45",
+            "riskometer_benchmark": "45",
+            "scheme_launch_date": "45"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb 07, 2022",
+            "name": "Akhil Kalluri",
+            "qualification": "",
+            "total_exp": "15 Years"
+          },
+          {
+            "managing_fund_since": "Feb 11, 2008",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "29 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Mid Cap Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.38"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 5.15"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "11925.44 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "45",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19931201"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Smallcap 250"
+        ],
+        "field_location": [
+          {
+            "amc_name": "48",
+            "benchmark_index": "48",
+            "count": 39,
+            "fund_manager_managing_fund_since": "48",
+            "fund_manager_name": "48",
+            "fund_manager_qualification": "48",
+            "fund_manager_total_exp": "48",
+            "load_exit": "48",
+            "main_scheme_name": "48",
+            "metrics_sharpe": "48",
+            "metrics_std_dev": "48",
+            "min_addl_amt": "48",
+            "min_addl_amt_multiple": "48",
+            "min_amt": "48",
+            "min_amt_multiple": "48",
+            "monthly_aaum_date": "48",
+            "monthly_aaum_value": "48",
+            "mutual_fund_name": "48",
+            "riskometer": "48",
+            "riskometer_benchmark": "48",
+            "scheme_launch_date": "48"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep 08, 2022",
+            "name": "Akhil Kalluri",
+            "qualification": "",
+            "total_exp": "15 Years"
+          },
+          {
+            "managing_fund_since": "Feb 11, 2008",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "29 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Small Cap Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.15"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 5.94"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "13867.11 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "48",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20060113"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "BSE India Infrastructure Index The Benchmark name is renamed from S P BSE India Infrastructure Index to BSE India Infrastructure Index w.e.f. 01st June, 2024. Growth Plan 132.5560 IDCW Plan 37.7352 Direct - Growth Plan 154.3840 Direct - IDCW Plan 46.1498 AUM (latest month end) : 2946.30 crores AAUM (latest month end) : 2958.33 crores Fund Manager Details Name of Fund Managers Mr. Ajay Argal (30 Years Since Oct 18, 2021) Mr. Kiran Sebastian (18 Years Since Feb 07, 2022) Mr. Sandeep Manam (dedicated for making investments for Foreign Securities) (16 Years Since Oct 18, 2021) Minimum Investment Lump sum Amount : 5000 1 SIP Amount : 500 1 Load Structure Exit Load if any : 1% if redeemed switchedout within one year of allotment. Expense Ratio Regular Plan : 1.68% Direct Plan : 0.81% Base Expense Ratio (BER) is the actual expense ratio charged as per the AUM slabs and within the BER limits prescribed in Regulation 66 of SEBI MF regulations. BER excludes brokerage and transaction costs incurr"
+        ],
+        "field_location": [
+          {
+            "amc_name": "52",
+            "benchmark_index": "52",
+            "count": 39,
+            "fund_manager_managing_fund_since": "52",
+            "fund_manager_name": "52",
+            "fund_manager_qualification": "52",
+            "fund_manager_total_exp": "52",
+            "load_exit": "52",
+            "main_scheme_name": "52",
+            "metrics_sharpe": "52",
+            "metrics_std_dev": "52",
+            "min_addl_amt": "52",
+            "min_addl_amt_multiple": "52",
+            "min_amt": "52",
+            "min_amt_multiple": "52",
+            "monthly_aaum_date": "52",
+            "monthly_aaum_value": "52",
+            "mutual_fund_name": "52",
+            "riskometer": "52",
+            "riskometer_benchmark": "52",
+            "scheme_launch_date": "52"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Ajay Argal",
+            "qualification": "",
+            "total_exp": "30 Years"
+          },
+          {
+            "managing_fund_since": "Feb 07, 2022",
+            "name": "Kiran Sebastian",
+            "qualification": "",
+            "total_exp": "18 Years"
+          },
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : 1% if redeemed switchedout within one year of allotment."
+          }
+        ],
+        "main_scheme_name": "Franklin Build India Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.43"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 5.13"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "2958.33 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "52",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20090904"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "55",
+            "benchmark_index": "55",
+            "count": 39,
+            "fund_manager_managing_fund_since": "55",
+            "fund_manager_name": "55",
+            "fund_manager_qualification": "55",
+            "fund_manager_total_exp": "55",
+            "load_exit": "55",
+            "main_scheme_name": "55",
+            "metrics_sharpe": "55",
+            "metrics_std_dev": "55",
+            "min_addl_amt": "55",
+            "min_addl_amt_multiple": "55",
+            "min_amt": "55",
+            "min_amt_multiple": "55",
+            "monthly_aaum_date": "55",
+            "monthly_aaum_value": "55",
+            "mutual_fund_name": "55",
+            "riskometer": "55",
+            "riskometer_benchmark": "55",
+            "scheme_launch_date": "55"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb 07, 2022",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "18 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : In respect of each purchase of Units - 1% if the Units are redeemed switched-out within one year of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Opportunities Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.67"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 5.13"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "9313.68 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "55",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20000221"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "BSE Teck (w.e.f. 01st June, 2024) The Benchmark name is renamed from S P BSE Teck to BSE Teck w.e.f. 01st June, 2024."
+        ],
+        "field_location": [
+          {
+            "amc_name": "58",
+            "benchmark_index": "58",
+            "count": 39,
+            "fund_manager_managing_fund_since": "58",
+            "fund_manager_name": "58",
+            "fund_manager_qualification": "58",
+            "fund_manager_total_exp": "58",
+            "load_exit": "58",
+            "main_scheme_name": "58",
+            "metrics_sharpe": "58",
+            "metrics_std_dev": "58",
+            "min_addl_amt": "58",
+            "min_addl_amt_multiple": "58",
+            "min_amt": "58",
+            "min_amt_multiple": "58",
+            "monthly_aaum_date": "58",
+            "monthly_aaum_value": "58",
+            "mutual_fund_name": "58",
+            "riskometer": "58",
+            "riskometer_benchmark": "58",
+            "scheme_launch_date": "58"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 4, 2024",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : 1% if redeemed switchedout within one year of allotment."
+          }
+        ],
+        "main_scheme_name": "Franklin India Technology Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.22"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 5.67"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "1695.22 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "58",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19980822"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Russell 3000 Growth Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "61",
+            "benchmark_index": "61",
+            "count": 39,
+            "fund_manager_managing_fund_since": "61",
+            "fund_manager_name": "61",
+            "fund_manager_qualification": "61",
+            "fund_manager_total_exp": "61",
+            "load_exit": "61",
+            "main_scheme_name": "61",
+            "min_addl_amt": "61",
+            "min_addl_amt_multiple": "61",
+            "min_amt": "61",
+            "min_amt_multiple": "61",
+            "monthly_aaum_date": "61",
+            "monthly_aaum_value": "61",
+            "mutual_fund_name": "61",
+            "riskometer": "61",
+            "riskometer_benchmark": "61",
+            "scheme_launch_date": "61"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : 1% if Units are redeemed switched out within one year from the date of allotment (effective January 15, 2020)"
+          }
+        ],
+        "main_scheme_name": "Franklin US Opportunities Equity Active Fund of Funds",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "6083.49 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "61",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20120206"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "75% MSCI Asia (Ex-Japan) Standard Index + 25% Nifty 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "64",
+            "benchmark_index": "64",
+            "count": 39,
+            "fund_manager_managing_fund_since": "64",
+            "fund_manager_name": "64",
+            "fund_manager_qualification": "64",
+            "fund_manager_total_exp": "64",
+            "load_exit": "64",
+            "main_scheme_name": "64",
+            "metrics_sharpe": "64",
+            "metrics_std_dev": "64",
+            "min_addl_amt": "64",
+            "min_addl_amt_multiple": "64",
+            "min_amt": "64",
+            "min_amt_multiple": "64",
+            "monthly_aaum_date": "64",
+            "monthly_aaum_value": "64",
+            "mutual_fund_name": "64",
+            "riskometer": "64",
+            "riskometer_benchmark": "64",
+            "scheme_launch_date": "64"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep 26, 2024",
+            "name": "Shyam Sundar",
+            "qualification": "",
+            "total_exp": "13 Years"
+          },
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : 1% if the Units are redeemed switchedout within one year from the date of allotment (effective January 15, 2020)"
+          }
+        ],
+        "main_scheme_name": "Franklin Asian Equity Fund",
+        "metrics": [
+          {
+            "name": "sharpe",
+            "value": "(%) : 0.91"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) : 4.89"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "944.52 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "64",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20080116"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "67",
+            "benchmark_index": "67",
+            "count": 39,
+            "fund_manager_managing_fund_since": "67",
+            "fund_manager_name": "67",
+            "fund_manager_qualification": "67",
+            "fund_manager_total_exp": "67",
+            "load_exit": "67",
+            "main_scheme_name": "67",
+            "metrics_tracking_error": "67",
+            "min_addl_amt": "67",
+            "min_addl_amt_multiple": "67",
+            "min_amt": "67",
+            "min_amt_multiple": "67",
+            "monthly_aaum_date": "67",
+            "monthly_aaum_value": "67",
+            "mutual_fund_name": "67",
+            "riskometer": "67",
+            "riskometer_benchmark": "67",
+            "scheme_launch_date": "67"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep 26, 2024",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "13 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil (Effective April 21, 2023)"
+          }
+        ],
+        "main_scheme_name": "Franklin India NSE Nifty 50 Index Fund",
+        "metrics": [
+          {
+            "name": "tracking_error",
+            "value": "1"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "657.21 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "67",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20000804"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Short Duration Debt Index A-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "70",
+            "benchmark_index": "70",
+            "count": 39,
+            "fund_manager_managing_fund_since": "70",
+            "fund_manager_name": "70",
+            "fund_manager_qualification": "70",
+            "fund_manager_total_exp": "70",
+            "load_exit": "70",
+            "main_scheme_name": "70",
+            "metrics_avg_maturity": "70",
+            "metrics_macaulay": "70",
+            "metrics_mod_duration": "70",
+            "min_addl_amt": "70",
+            "min_addl_amt_multiple": "70",
+            "min_amt": "70",
+            "min_amt_multiple": "70",
+            "monthly_aaum_date": "70",
+            "monthly_aaum_value": "70",
+            "mutual_fund_name": "70",
+            "riskometer": "70",
+            "riskometer_benchmark": "70",
+            "scheme_launch_date": "70"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 10, 2024",
+            "name": "Rohan Maru",
+            "qualification": "",
+            "total_exp": "18 Years"
+          },
+          {
+            "managing_fund_since": "Mar 07, 2024",
+            "name": "Anuj Tagra",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Mar 06, 2025",
+            "name": "Rahul Goswami",
+            "qualification": "",
+            "total_exp": "26 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "1.21"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.01"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.95"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "240.21 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "70",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": August 12, 2026   : NIFTY Short Duration Debt In"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Low Duration Debt Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "73",
+            "benchmark_index": "73",
+            "count": 39,
+            "fund_manager_managing_fund_since": "73",
+            "fund_manager_name": "73",
+            "fund_manager_qualification": "73",
+            "fund_manager_total_exp": "73",
+            "load_exit": "73",
+            "main_scheme_name": "73",
+            "metrics_avg_maturity": "73",
+            "metrics_macaulay": "73",
+            "metrics_mod_duration": "73",
+            "min_addl_amt": "73",
+            "min_addl_amt_multiple": "73",
+            "min_amt": "73",
+            "min_amt_multiple": "73",
+            "monthly_aaum_date": "73",
+            "monthly_aaum_value": "73",
+            "mutual_fund_name": "73",
+            "riskometer": "73",
+            "riskometer_benchmark": "73",
+            "scheme_launch_date": "73"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar 06, 2025",
+            "name": "Ms Chandni Gupta",
+            "qualification": "",
+            "total_exp": "19 Years"
+          },
+          {
+            "managing_fund_since": "Mar 06, 2025",
+            "name": "Rohan Maru",
+            "qualification": "",
+            "total_exp": "18 Years"
+          },
+          {
+            "managing_fund_since": "Mar 06, 2025",
+            "name": "Rahul Goswami",
+            "qualification": "",
+            "total_exp": "26 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Ultra Short to Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "1.35"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.6"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.54"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "333.53 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "73",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": March 6, 2025   : NIFTY Low Duration Debt Index "
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL Long Duration Debt A-III Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "76",
+            "benchmark_index": "76",
+            "count": 39,
+            "fund_manager_managing_fund_since": "76",
+            "fund_manager_name": "76",
+            "fund_manager_qualification": "76",
+            "fund_manager_total_exp": "76",
+            "load_exit": "76",
+            "main_scheme_name": "76",
+            "metrics_avg_maturity": "76",
+            "metrics_macaulay": "76",
+            "metrics_mod_duration": "76",
+            "min_addl_amt": "76",
+            "min_addl_amt_multiple": "76",
+            "min_amt": "76",
+            "min_amt_multiple": "76",
+            "monthly_aaum_date": "76",
+            "monthly_aaum_value": "76",
+            "mutual_fund_name": "76",
+            "riskometer": "76",
+            "riskometer_benchmark": "76",
+            "scheme_launch_date": "76"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov 20, 2024",
+            "name": "Anuj Tagra",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Nov 20, 2024",
+            "name": "Ms Chandni Gupta",
+            "qualification": "",
+            "total_exp": "19 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Long Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "7.72"
+          },
+          {
+            "name": "macaulay",
+            "value": "3.98"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.82"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "39.32 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "76",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": December 11, 2024   : CRISIL Long Duration Debt "
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL Medium to Long Duration Debt A-III Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "79",
+            "benchmark_index": "79",
+            "count": 39,
+            "fund_manager_managing_fund_since": "79",
+            "fund_manager_name": "79",
+            "fund_manager_qualification": "79",
+            "fund_manager_total_exp": "79",
+            "load_exit": "79",
+            "main_scheme_name": "79",
+            "metrics_avg_maturity": "79",
+            "metrics_macaulay": "79",
+            "metrics_mod_duration": "79",
+            "min_addl_amt": "79",
+            "min_addl_amt_multiple": "79",
+            "min_amt": "79",
+            "min_amt_multiple": "79",
+            "monthly_aaum_date": "79",
+            "monthly_aaum_value": "79",
+            "mutual_fund_name": "79",
+            "riskometer": "79",
+            "riskometer_benchmark": "79",
+            "scheme_launch_date": "79"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep 24, 2024",
+            "name": "Anuj Tagra",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Sep 24, 2024",
+            "name": "Ms Chandni Gupta",
+            "qualification": "",
+            "total_exp": "19 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Medium to Long Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "7.0"
+          },
+          {
+            "name": "macaulay",
+            "value": "3.3"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.15"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "40.77 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "79",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": September 24, 2024   : CRISIL Medium to Long Dur"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Ultra Short Duration Debt Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "82",
+            "benchmark_index": "82",
+            "count": 39,
+            "fund_manager_managing_fund_since": "82",
+            "fund_manager_name": "82",
+            "fund_manager_qualification": "82",
+            "fund_manager_total_exp": "82",
+            "load_exit": "82",
+            "main_scheme_name": "82",
+            "metrics_avg_maturity": "82",
+            "metrics_macaulay": "82",
+            "metrics_mod_duration": "82",
+            "min_addl_amt": "82",
+            "min_addl_amt_multiple": "82",
+            "min_amt": "82",
+            "min_amt_multiple": "82",
+            "monthly_aaum_date": "82",
+            "monthly_aaum_value": "82",
+            "mutual_fund_name": "82",
+            "riskometer": "82",
+            "riskometer_benchmark": "82",
+            "scheme_launch_date": "82"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 10, 2024",
+            "name": "Rohan Maru",
+            "qualification": "",
+            "total_exp": "18 Years"
+          },
+          {
+            "managing_fund_since": "Aug 29, 2024",
+            "name": "Rahul Goswami",
+            "qualification": "",
+            "total_exp": "26 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Ultra Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.51"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.28"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.26"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "300.56 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "82",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": August 29, 2024   : NIFTY Ultra Short Duration D"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 1D Rate Index (w.e.f. April 1, 2024)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "85",
+            "benchmark_index": "85",
+            "count": 39,
+            "fund_manager_managing_fund_since": "85",
+            "fund_manager_name": "85",
+            "fund_manager_qualification": "85",
+            "fund_manager_total_exp": "85",
+            "load_exit": "85",
+            "main_scheme_name": "85",
+            "metrics_avg_maturity": "85",
+            "metrics_macaulay": "85",
+            "metrics_mod_duration": "85",
+            "min_addl_amt": "85",
+            "min_addl_amt_multiple": "85",
+            "min_amt": "85",
+            "min_amt_multiple": "85",
+            "monthly_aaum_date": "85",
+            "monthly_aaum_value": "85",
+            "mutual_fund_name": "85",
+            "riskometer": "85",
+            "riskometer_benchmark": "85",
+            "scheme_launch_date": "85"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 01, 2026",
+            "name": "Ms Chandni Gupta",
+            "qualification": "",
+            "total_exp": "19 Years"
+          },
+          {
+            "managing_fund_since": "Oct 10, 2024",
+            "name": "Rohan Maru",
+            "qualification": "",
+            "total_exp": "18 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Overnight Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.01"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.01"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.01"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "832.62 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "85",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ":  May 08, 2019   : NIFTY 1D Rate Index (w.e.f. Ap"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Money Market Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "91",
+            "benchmark_index": "91",
+            "count": 39,
+            "fund_manager_managing_fund_since": "91",
+            "fund_manager_name": "91",
+            "fund_manager_qualification": "91",
+            "fund_manager_total_exp": "91",
+            "load_exit": "91",
+            "main_scheme_name": "91",
+            "metrics_avg_maturity": "91",
+            "metrics_macaulay": "91",
+            "metrics_mod_duration": "91",
+            "min_addl_amt": "91",
+            "min_addl_amt_multiple": "91",
+            "min_amt": "91",
+            "min_amt_multiple": "91",
+            "monthly_aaum_date": "91",
+            "monthly_aaum_value": "91",
+            "mutual_fund_name": "91",
+            "riskometer": "91",
+            "riskometer_benchmark": "91",
+            "scheme_launch_date": "91"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 10, 2024",
+            "name": "Rohan Maru",
+            "qualification": "",
+            "total_exp": "18 Years"
+          },
+          {
+            "managing_fund_since": "Apr 30, 2024",
+            "name": "Ms Chandni Gupta",
+            "qualification": "",
+            "total_exp": "19 Years"
+          },
+          {
+            "managing_fund_since": "Oct 06, 2023",
+            "name": "Rahul Goswami",
+            "qualification": "",
+            "total_exp": "26 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Money Market Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.27"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.2"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.19"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "10000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "4101.13 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "91",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": Retail Option   Feb 11, 2002 Institutional Optio"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Short Duration Debt Index A-II (w.e.f. April 1, 2024)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "94",
+            "benchmark_index": "94",
+            "count": 39,
+            "fund_manager_managing_fund_since": "94",
+            "fund_manager_name": "94",
+            "fund_manager_qualification": "94",
+            "fund_manager_total_exp": "94",
+            "load_exit": "94",
+            "main_scheme_name": "94",
+            "metrics_avg_maturity": "94",
+            "metrics_macaulay": "94",
+            "metrics_mod_duration": "94",
+            "min_addl_amt": "94",
+            "min_addl_amt_multiple": "94",
+            "min_amt": "94",
+            "min_amt_multiple": "94",
+            "monthly_aaum_date": "94",
+            "monthly_aaum_value": "94",
+            "mutual_fund_name": "94",
+            "riskometer": "94",
+            "riskometer_benchmark": "94",
+            "scheme_launch_date": "94"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 01, 2026",
+            "name": "Anuj Tagra",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Oct 10, 2024",
+            "name": "Rohan Maru",
+            "qualification": "",
+            "total_exp": "18 Years"
+          },
+          {
+            "managing_fund_since": "Oct 18, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "16 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Floating Interest Rates Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.82"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.84"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.78"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "10000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "1355.75 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "94",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20010423"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Corporate Bond Index A-II (w.e.f. April 1, 2024)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "97",
+            "benchmark_index": "97",
+            "count": 39,
+            "fund_manager_managing_fund_since": "97",
+            "fund_manager_name": "97",
+            "fund_manager_qualification": "97",
+            "fund_manager_total_exp": "97",
+            "load_exit": "97",
+            "main_scheme_name": "97",
+            "metrics_avg_maturity": "97",
+            "metrics_macaulay": "97",
+            "metrics_mod_duration": "97",
+            "min_addl_amt": "97",
+            "min_addl_amt_multiple": "97",
+            "min_amt": "97",
+            "min_amt_multiple": "97",
+            "monthly_aaum_date": "97",
+            "monthly_aaum_value": "97",
+            "mutual_fund_name": "97",
+            "riskometer": "97",
+            "riskometer_benchmark": "97",
+            "scheme_launch_date": "97"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar 07, 2024",
+            "name": "Anuj Tagra",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Mar 07, 2024",
+            "name": "Ms Chandni Gupta",
+            "qualification": "",
+            "total_exp": "19 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Corporate Bond Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.58"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.35"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.25"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "10000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "1406.28 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "97",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19970623"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Banking PSU Debt Index A-II (w.e.f. April 1, 2024)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "100",
+            "benchmark_index": "100",
+            "count": 39,
+            "fund_manager_managing_fund_since": "100",
+            "fund_manager_name": "100",
+            "fund_manager_qualification": "100",
+            "fund_manager_total_exp": "100",
+            "load_exit": "100",
+            "main_scheme_name": "100",
+            "metrics_avg_maturity": "100",
+            "metrics_macaulay": "100",
+            "metrics_mod_duration": "100",
+            "min_addl_amt": "100",
+            "min_addl_amt_multiple": "100",
+            "min_amt": "100",
+            "min_amt_multiple": "100",
+            "monthly_aaum_date": "100",
+            "monthly_aaum_value": "100",
+            "mutual_fund_name": "100",
+            "riskometer": "100",
+            "riskometer_benchmark": "100",
+            "scheme_launch_date": "100"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar 07, 2024",
+            "name": "Anuj Tagra",
+            "qualification": "",
+            "total_exp": "19 Years"
+          },
+          {
+            "managing_fund_since": "Mar 07, 2024",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "21 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Banking & PSU Debt Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.58"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.27"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.18"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "563.39 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "100",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": April 25, 2014   : Nifty Banking   PSU Debt Inde"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY All Duration G-Sec Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "103",
+            "benchmark_index": "103",
+            "count": 39,
+            "fund_manager_managing_fund_since": "103",
+            "fund_manager_name": "103",
+            "fund_manager_qualification": "103",
+            "fund_manager_total_exp": "103",
+            "load_exit": "103",
+            "main_scheme_name": "103",
+            "metrics_avg_maturity": "103",
+            "metrics_macaulay": "103",
+            "metrics_mod_duration": "103",
+            "min_addl_amt": "103",
+            "min_addl_amt_multiple": "103",
+            "min_amt": "103",
+            "min_amt_multiple": "103",
+            "monthly_aaum_date": "103",
+            "monthly_aaum_value": "103",
+            "mutual_fund_name": "103",
+            "riskometer": "103",
+            "riskometer_benchmark": "103",
+            "scheme_launch_date": "103"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar 07, 2024",
+            "name": "Anuj Tagra",
+            "qualification": "",
+            "total_exp": "21 Years"
+          },
+          {
+            "managing_fund_since": "Oct 06, 2023",
+            "name": "Rahul Goswami",
+            "qualification": "",
+            "total_exp": "26 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil CDSC is treated similarly"
+          }
+        ],
+        "main_scheme_name": "Franklin India Gilt Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "7.29"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.53"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.42"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "10000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "144.40 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "103",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20011207"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "65% Nifty 500+ 20% Nifty Short Duration Index+ 5% Domestic price of gold+ 5% Domestic price of silver+ 5% iCOMDEX"
+        ],
+        "field_location": [
+          {
+            "amc_name": "106",
+            "benchmark_index": "106",
+            "count": 39,
+            "fund_manager_managing_fund_since": "106",
+            "fund_manager_name": "106",
+            "fund_manager_qualification": "106",
+            "fund_manager_total_exp": "106",
+            "load_exit": "106",
+            "main_scheme_name": "106",
+            "min_addl_amt": "106",
+            "min_addl_amt_multiple": "106",
+            "min_amt": "106",
+            "min_amt_multiple": "106",
+            "monthly_aaum_date": "106",
+            "monthly_aaum_value": "106",
+            "mutual_fund_name": "106",
+            "riskometer": "106",
+            "riskometer_benchmark": "106",
+            "scheme_launch_date": "106"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jul 11, 2025",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "29 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Upto 10% of the Units may be redeemed without any exit load within 1 year from the date of allotment. 0.50 % - if redeemed on or before 1 year from the date of allotment. NIL, if redeemed after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Multi Asset Allocation Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "2726.00 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "106",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": July 31, 2025   65% Nifty 500+ 20% Nifty Short D"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL Hybrid 85+15 - Conservative Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "114",
+            "benchmark_index": "114",
+            "count": 39,
+            "fund_manager_managing_fund_since": "114",
+            "fund_manager_name": "114",
+            "fund_manager_qualification": "114",
+            "fund_manager_total_exp": "114",
+            "load_exit": "114",
+            "main_scheme_name": "114",
+            "min_addl_amt": "114",
+            "min_addl_amt_multiple": "114",
+            "min_amt": "114",
+            "min_amt_multiple": "114",
+            "monthly_aaum_date": "114",
+            "monthly_aaum_value": "114",
+            "mutual_fund_name": "114",
+            "riskometer": "114",
+            "riskometer_benchmark": "114",
+            "scheme_launch_date": "114"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct 10, 2024",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "18 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil (effective October 11, 2021)"
+          }
+        ],
+        "main_scheme_name": "Franklin India Conservative Hybrid Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "10000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "186.85 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "114",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20000928"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Equity Savings Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "117",
+            "benchmark_index": "117",
+            "count": 39,
+            "fund_manager_managing_fund_since": "117",
+            "fund_manager_name": "117",
+            "fund_manager_qualification": "117",
+            "fund_manager_total_exp": "117",
+            "load_exit": "117",
+            "main_scheme_name": "117",
+            "min_addl_amt": "117",
+            "min_addl_amt_multiple": "117",
+            "min_amt": "117",
+            "min_amt_multiple": "117",
+            "monthly_aaum_date": "117",
+            "monthly_aaum_value": "117",
+            "mutual_fund_name": "117",
+            "riskometer": "117",
+            "riskometer_benchmark": "117",
+            "scheme_launch_date": "117"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep 06, 2021",
+            "name": "Sandeep Manam",
+            "qualification": "",
+            "total_exp": "18 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil (effective October 11, 2021)"
+          }
+        ],
+        "main_scheme_name": "Franklin India Equity Savings Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "553.86 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "117",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": August 27, 2018   : Nifty Equity Savings Index"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL Short Term Debt Hybrid 60+40 Index (The Benchmark has been changed from 40% Nifty 500+ 60% Crisil Composite Bond Index to CRISIL Short Term Debt Hybrid 60+40 Index w.e.f 12th August, 2024.)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "120",
+            "benchmark_index": "120",
+            "count": 39,
+            "load_exit": "120",
+            "main_scheme_name": "120",
+            "min_addl_amt": "120",
+            "min_addl_amt_multiple": "120",
+            "min_amt": "120",
+            "min_amt_multiple": "120",
+            "monthly_aaum_date": "120",
+            "monthly_aaum_value": "120",
+            "mutual_fund_name": "120",
+            "riskometer": "120",
+            "riskometer_benchmark": "120",
+            "scheme_launch_date": "120"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : 3%, if redeemed before the age of 58 years (subject to lock-in period) and target amount Nil, if redeemed after the age of 58 years"
+          }
+        ],
+        "main_scheme_name": "Franklin India Retirement Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "474.73 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "120",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19970331"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "65% NIFTY Short Duration Debt Index + 35% NIFTY 50 Arbitrage Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "123",
+            "benchmark_index": "123",
+            "count": 39,
+            "load_exit": "123",
+            "main_scheme_name": "123",
+            "min_addl_amt": "123",
+            "min_addl_amt_multiple": "123",
+            "min_amt": "123",
+            "min_amt_multiple": "123",
+            "monthly_aaum_date": "123",
+            "monthly_aaum_value": "123",
+            "mutual_fund_name": "123",
+            "riskometer": "123",
+            "riskometer_benchmark": "123",
+            "scheme_launch_date": "123"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Income Plus Arbitrage Active Fund of Funds",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "0",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "143.16 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "123",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": November 28, 2014   : 65% NIFTY Short Duration D"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL Hybrid 50+50 - Moderate Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "126",
+            "benchmark_index": "126",
+            "count": 39,
+            "load_exit": "126",
+            "main_scheme_name": "126",
+            "min_addl_amt": "126",
+            "min_addl_amt_multiple": "126",
+            "min_amt": "126",
+            "min_amt_multiple": "126",
+            "monthly_aaum_date": "126",
+            "monthly_aaum_value": "126",
+            "mutual_fund_name": "126",
+            "riskometer": "126",
+            "riskometer_benchmark": "126",
+            "scheme_launch_date": "126"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Nil"
+          }
+        ],
+        "main_scheme_name": "Franklin India Dynamic Asset Allocation Active Fund of Funds",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "1181.43 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "126",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20031031"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Franklin Templeton Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 50:50 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "132",
+            "benchmark_index": "132",
+            "count": 39,
+            "load_exit": "132",
+            "main_scheme_name": "132",
+            "min_addl_amt": "132",
+            "min_addl_amt_multiple": "132",
+            "min_amt": "132",
+            "min_amt_multiple": "132",
+            "monthly_aaum_date": "132",
+            "monthly_aaum_value": "132",
+            "mutual_fund_name": "132",
+            "riskometer": "132",
+            "riskometer_benchmark": "132",
+            "scheme_launch_date": "132"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "if any : Upto 10% of the Units may be redeemed without any exit load within 1 year from the date of allotment. Any redemption in excess of the above limit shall be subject to the following exit load: 1.00% - if redeemed on or before 1 year from the date of allotment Nil - if redeemed after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "Franklin India Balanced Advantage Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261031",
+        "monthly_aaum_value": "2638.87 crores",
+        "mutual_fund_name": "Franklin Templeton Mutual Fund",
+        "page_number": "132",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": ": September 06, 2022   :  NIFTY 50 Hybrid Composit"
+      }
+    }
+  ]
+}

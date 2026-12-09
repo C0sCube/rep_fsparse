@@ -1,143 +1,121 @@
 {
-  "AMC_NAME": "Hdfc Mutual Fund",
-  "CLONEKEYS": {
-    "before.benchmark_index": "benchmark_index"
+  AMC_NAME: "Hdfc Mutual Fund",
+  IMP_DATA: {
+    amc_name: "HDFC Asset Management Company Limited",
+    mutual_fund_name: "HDFC Mutual Fund",
+    min_addl_amt: "100",
+    min_amt: "100",
   },
-  "DUPLICATE_MUTUAL_FUNDS": {},
-  "IMP_DATA": {
-    "amc_name": "HDFC Asset Management Company Limited",
-    "mutual_fund_name": "HDFC Mutual Fund",
-    "min_addl_amt": "100",
-    "min_amt": "100"
+  MAIN_MAP: {
+    map: true,
+    select: true,
+    special: true,
   },
-  "MAIN_MAP": {
-    "map": true,
-    "select": true,
-    "special": true
-  },
-  "MERGEKEYS": {
-    "load": [
-      "exit_load"
+  PARAMS: {
+    clip_bbox: [
+      [0, 100, 190, 740],
+      [425, 210, 590, 740],
     ],
-    "metrics": [
+    content_size: [30, 10],
+    data: {
+      color: [666],
+      font: ["Taz-SemiBold", "Cambria-Bold"],
+      size: [5, 13],
+      update_size: 30,
+    },
+    line_side: "",
+    line_x: 200,
+    max_financial_index_highlight: 7,
+    method: "clip",
+    pdf_ocr: false,
+    sanitize_fund: false,
+    stop_words: [],
+    title: {
+      bbox: [0, 0, 455, 60],
+      ocr: false,
+      pattern: "(HDFC.*?(?:[Ss]aver|FUND|Fund|ETF|F[Oo]F|Index)\\s*(?:of Funds?|.+?Plan|Fund of Funds?|Fund)?)",
+    },
+    update_min_add: false,
+  },
+
+   REGEX: {
+    benchmark: "\\d{1,2}[\\s\\-]+[A-Za-z]+[\\s\\,\\-]+\\d{4}(.+$)",
+    min_amt: "([\\d,]+).*?([\\d,]+)",
+    date: "(\\d{1,2}\\s*(?:January|February|March|April|May|June|July|August|September|October|November|December)\\s*\\d{4})",
+    aum: "([\\d,.]+\\d+\\s*(?:[Cc]rores?|[Cc]rs?))",
+    scheme: [
+      "FUND\\s+DETAILS",
+      "Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)",
+      "Benchmark\\s+(?:Index|Name)",
+      "NAV.*?(?:[Aa]s\\s+[Oo]n)?",
+      "Assets\\s+Under",
+      "Average\\s+[Ff]or\\s+[Mm]onth",
+      "FUND\\s*MANAGER\\s*DETAILS",
+      "MINIMUM\\s+INVESTMENT",
+      "Lump\\s*[Ss]um\\s+(?:[Aa]mount)?",
+      "(Systematic\\s+[iI]nvestment\\s+[pP]lan|SIP)\\s+(?:Amount)?",
+      "EXIT\\s+LOAD",
+      "EXPENSE\\s+RATIO",
+      "EOL",
+      "Benchmark\\s+[rR]iskometer",
+      "EOL",
+    ],
+    metrics: "(R2|Tracking Error|R\\s+Squared|Equity\\s+Turnover|Gross\\s+(?:Exposure\\s+)?Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking\\s+Error\\s*(?:Regular|\\(Annuali[sz]ed\\))?|Modified\\s*Duration|YTM|Yield\\s*[Tt]o\\s*Maturity|Annualized\\s+Portfolio\\s+Yield|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\s*(?:[Dd]irect)?)\\s*((?:\\([^)]+\\)\\s*)?:?\\s*(?:NA|-?\\d+(?:\\.\\d+)?)\\s*(?:%|Days?|Months?|Years?)?)",
+    manager: {
+      name: "(Amit\\s+Ganatra|Bhagyesh\\s+Kagalkar|Amar Kalkundrikar|Rahul Baijal|Chirag Setalvad|(?:Arun|Gopal) Agrawal|Anupam Joshi|Nandita Menezes|Anil Bamboli|Anand Laddha|Priya Ranjan|Bhavyesh\\s+(?:Divecha)?|Swapnil\\s+(?:Janham)?|Praveen Jain|Rohan Pillai|Balakumar B|Anand Laddha|Nikhil Mathur|Ashish Shah|Ashish Shah|Rakesh Sethia|Ihab Dalwai)",
+      exp: "(?:Over|Around|About)\\s+(\\d{1,2})",
+      since: "((?:January|February|March|April|May|June|July|August|September|October|November|December).+?\\d{4})",
+      // pattern:"(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+).+?(\\d{1,2}\\s+[Yy]ears?).+?([iI]nception|\\d{1,2}\\s*(?:nd|rd|st|th)?\\s+[A-Za-z]+\\s+\\d{4}|[A-Za-z]+\\s+\\d{2}\\s*\\,\\s+\\d{4})",
+      // fields:["name","exp","since"]
+    },
+    escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+|\\(?TRI\\)?|\\(Total\\s+Returns?\\s+Index\\)|Allotment:?",
+  
+  },
+  PATTERN_TO_FUNCTION: {
+    "(before|dummy|DUMMY).*": ["_extract_scheme_data", "scheme"],
+  },
+  SECONDARY_PATTERN_TO_FUNCTION: {
+    ".*(lump_?sum|sip)": ["_extract_amt_data", "min_amt"],
+    ".*(major_risk_factors|expense_ratio|benchmark_riskometer)": [
+      "_extract_generic_data",
       "metrics",
-      "tracking_error",
-      ".*quantitative_data"
-    ]
-  },
-  "PARAMS": {
-    "clip_bbox": [
-      [
-        0,
-        70,
-        190,
-        812
-      ],
-      [
-        370,
-        100,
-        570,
-        812
-      ]
     ],
-    "content_size": [
-      30,
-      10
-    ],
-    "data": {
-      "color": [
-        666
-      ],
-      "font": [
-        "Taz-SemiBold",
-        "Cambria-Bold"
-      ],
-      "size": [
-        5,
-        13
-      ],
-      "update_size": 30
-    },
-    "line_side": "",
-    "line_x": 200,
-    "max_financial_index_highlight": 7,
-    "method": "clip",
-    "pdf_ocr": false,
-    "sanitize_fund": false,
-    "stop_words": [],
-    "title": {
-      "bbox": [
-        0,
-        0,
-        400,
-        60
-      ],
-      "ocr": false,
-      "pattern": "(HDFC.*?(?:[Ss]aver|FUND|Fund|ETF|F[Oo]F|Index)\\s*(?:of Funds?|.+?Plan|Fund of Funds?|Fund)?)"
-    },
-    "update_min_add": false
+    ".*average_for": ["_extract_generic_data", "aum"],
+    // ".*fund_manager(?:_details)?": ["_extract_manager_data", "manager"],
   },
-  "PATTERN_TO_FUNCTION": {
-    "(before|dummy.*)": [
-      "_extract_scheme_data",
-      "scheme"
-    ]
-  },
-  "PRE_DATA_SELECT": [],
-  "PROMOTE_KEYS": {},
-  "REGEX": {
-    "aum": "([\\d,.]+\\s*Cr)",
-    "escape": "[^A-Za-z0-9\\/\\s\\-\\(\\)\\.\\,\\+\\%\\&\\:]+|\\([tT]otal\\s*[rR]eturns?\\s*[iI]ndex\\)|\\(TRI\\)|TRI|Total\\s*Returns?\\s*Index",
-    "load": "",
-    "manager": "",
-    "metric": "(Total Turnover|Standard Deviation|Beta|Sharpe Ratio|Residual Maturity|Macaulay Duration|Modified Duration|Annualized Portfolio YTM)\\s*([\\d,.]+\\s*(?:years|days|months)?)",
-    "scheme": [
-      "INVESTMENT OBJECTIVE",
-      "FUND MANAGER",
-      "DATE OF ALLOTMENT.+?INCEPTION DATE",
-      "NAV",
-      "ASSETS UNDER MANAGEMENT",
-      "Average for Month",
-      "QUANTITATIVE DATA",
-      "TOTAL EXPENSE RATIO",
-      "BENCHMARK\\s*INDEX",
-      "ADDL.\\s+BENCHMARK\\s*INDEX",
-      "EXIT LOAD",
-      "EOL"
-    ],
-    "track": ".+?months\\s*(?:regular)?\\s*([\\d.]+)"
-  },
-  "SECONDARY_PATTERN_TO_FUNCTION": {
-    ".*average_for_month": [
-      "_extract_generic_data",
-      "aum"
-    ],
-    ".*quantitative_data": [
-      "_extract_generic_data",
-      "metric"
-    ],
-    "tracking_error": [
-      "_extract_generic_data",
-      "track"
-    ]
-  },
-  "SELECTKEYS": [
-    ".*fund_manager",
-    ".*average_for_month$",
+  TERTIARY_PATTERN_TO_FUNCTION: {},
+  SELECTKEYS: [
+    "benchmark_index",
+    "scheme_launch_date",
+    "monthly_aaum",
+    "load",
     "metrics",
-    "before.benchmark_index$",
-    "exit_load",
-    ".*inception_date$",
     "amc_name",
     "main_scheme_name",
     "monthly_aaum_date",
-    "page_number",
     "mutual_fund_name",
-    "tracking_error",
-    "load"
+    "fund_manager",
+    "page_number",
+    "min_amt",
+    "min_addl_amt",
   ],
-  "SPECIAL_FUNCTIONS": {
-    "fund_manager": "_update_manager_data"
+  MERGEKEYS: {
+    load: [".*(exit_?load|entry_?load)"],
+    metrics: [".*(major_risk_factor|benchmark_riskometer|expense_ratio)"],
   },
-  "TERTIARY_PATTERN_TO_FUNCTION": {}
+  CLONEKEYS: {
+    benchmark_index: ".*benchmark_(?:name|index)",
+    scheme_launch_date: ".*date_of",
+    monthly_aaum_value: ".*average_for",
+    fund_manager: ".*fund_manager_details",
+    min_amt: ".*lump_?sum(?:_amount)?",
+    min_addl_amt: ".*sip(?:_amount)?",
+  },
+  PROMOTE_KEYS: {},
+  SPECIAL_FUNCTIONS: {
+    fund_manager: "_update_manager_data",
+    // scheme_launch_date: "_update_date_data",
+    // benchmark_index: "_update_benchmark_data",
+  },
+  Z_MUTUAL_FUND_DATA: {},
 }

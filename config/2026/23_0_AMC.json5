@@ -49,8 +49,8 @@
     min_amt: "([\\d,]+)\\D+(\\d+|[Aa]ny)",
     escape: "[^A-Za-z0-9\\s\\-\\(\\).,\\+\\%\\:\\&]+|Allotment:?|\\(?TRI\\)?|Total\\s*Returns?\\s*Index",
     manager: {
-      // pattern: "(?:Mr|Mrs|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)\\s+Total\\s+Experience:?\\s+(\\d+)\\s+[Yy]ears?\\s+Managing\\s+[Ss]ince:?\\s+(\\d{2}\\-[A-Za-z]{3}\\-\\d{2})",
-      // fields: ["name", "exp", "since"],
+      pattern: "(?:Mr|Mrs|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)\\s+Total\\s+Experience\\s*\\:\\s+(\\d{1,2}\\s+[yY]ears?)\\s+Managing\\s+Since\\s*\\:\\s+(\\d{1,2}[\\s\\-]+[A-Za-z]+[\\s\\-]\\d{2,4})",
+      fields: ["name", "exp", "since"],
       name: "(?:Mr|Mrs|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)",
       exp: "\\d{1,2}\\s+[Yy]ears?",
       since: "\\d{2}\\s*\\-?\\s*9[A-Za-z]+\\s*\\-?\\*\\d{2,4}",
@@ -79,7 +79,7 @@
     ".*(lump_?sum|sip)": ["_extract_amt_data", "min_amt"],
     ".*(major_risk_factor|expense_ratio)": ["_extract_generic_data", "metrics"],
     ".*monthly_aaum": ["_extract_generic_data", "aum"],
-    // ".*fund_manager": ["_extract_manager_data", "manager"],
+    "before.fund_manager": ["_extract_manager_data", "manager"],
   },
   SELECTKEYS: [
     "benchmark_index",
@@ -104,13 +104,13 @@
     benchmark_index: ".*benchmark",
     scheme_launch_date: ".*date_of",
     monthly_aaum: ".*monthly_aaum$",
-    fund_manager: "^before.fund_manager",
+    fund_manager: "before.fund_?manager",
     min_amt: ".*lump_?sum",
     min_addl_amt: ".*sip",
   },
   TERTIARY_PATTERN_TO_FUNCTION: {},
   Z_MUTUAL_FUND_DATA: {},
   SPECIAL_FUNCTIONS: {
-    fund_manager: "_update_manager_data",
+    // fund_manager: "_update_manager_data",
   },
 }

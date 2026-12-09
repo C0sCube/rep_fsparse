@@ -9,12 +9,11 @@
     title: {
       ocr: false,
       pattern: "(?:MONARCH|Monarch).+?(?:FUND|Fund)",
-      bbox: [0, 60, 585, 112],
+      bbox: [10.54, 11.41, 461.83, 134.33],
     },
     clip_bbox: [
-      [204.82, 125.7, 382.38, 242.62],
-      [370.08, 6.15, 588.96, 239.1],
-      [0, 270, 240, 830],
+      [8.78, 241.45, 238.82, 811.27],
+      [14.93, 138.72, 581.23, 236.18],
     ],
     line_x: 200.0,
     data: {
@@ -26,7 +25,7 @@
     content_size: [30.0, 10.0],
     method: "clip",
     line_side: "",
-    max_financial_index_highlight: 2,
+    max_financial_index_highlight: 0,
     pdf_ocr: false,
     sanitize_fund: false,
     stop_words: [],

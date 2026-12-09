@@ -756,8 +756,16 @@ class JioBlackRock(BaseAMC): pass
 class Abbakkus(BaseAMC): pass
 
 class Canara(BaseAMC): pass
-    
 class LIC(BaseAMC):pass
+class HSBC(BaseAMC): pass
+class NJMF(BaseAMC): pass
+class SBI(BaseAMC): pass #OCR
+
+class SBIPassive(BaseAMC):  pass
+class AdityaBirla(BaseAMC): pass
+class AXISMF(BaseAMC):pass
+class AXISMFPassive(BaseAMC):pass
+class Unifi(BaseAMC):   pass
 
 class BajajFinServ(BaseAMC):  
     
@@ -902,40 +910,7 @@ class HDFCPassive(BaseAMC):
         
         return {main_key:final_list}    
 
-class HSBC(BaseAMC): pass
-class NJMF(BaseAMC): pass
-class SBI(BaseAMC): pass #OCR
 
-class SBIPassive(BaseAMC):  pass
-
-    
-class AdityaBirla(BaseAMC): pass
-class AXISMF(BaseAMC):pass
-    
-class AXISMFPassive(BaseAMC):
-           
-    def _extract_bench_data(self,main_key:str,data,pattern:str):
-        data = " ".join(data) if isinstance(data,list) else data
-        data = re.sub(r"Ni\s*y","Nifty",data, re.IGNORECASE)
-        return {main_key:data}
-        
-class Unifi(BaseAMC):   
-
-    def _update_manager_data(self,main_key:str,data):
-        final_list = []
-        manager_data = " ".join(data) if isinstance(data, list) else data
-        manager_data = re.sub(self.REGEX['escape'], "", manager_data).strip()
-        pattern_info = self.REGEX["manager"]
-        regex_pattern = pattern_info['pattern']
-        field_names = pattern_info['fields']
-        if matches := re.findall(regex_pattern, manager_data, re.IGNORECASE):
-            for match in matches:
-                if isinstance(match, str):
-                    match = (match,)
-                record = {field_names[i]: match[i] if i < len(match) else "" for i in range(len(field_names))} #kwargs
-                final_list.append(self._return_manager_data(**record))
-
-        return {main_key: final_list}
 
 
     

@@ -4,8 +4,8 @@
       "amc_name": "AXIS",
       "amc_website": "https://www.axismf.com",
       "fs_class": {
-        "0": "AXISMF",
-        "1": "AXISMFPassive"
+        "0": "BaseAMC",
+        "1": "BaseAMC"
       },
       "sid_class": "AXISMFSIDKIM"
     },
@@ -85,8 +85,8 @@
       "amc_name": "HDFC",
       "amc_website": "https://www.hdfcfund.com",
       "fs_class": {
-        "0": "HDFC",
-        "1": "HDFCPassive"
+        "0": "BaseAMC",
+        "1": "BaseAMC"
       },
       "sid_class": "HDFCSIDKIM"
     },
