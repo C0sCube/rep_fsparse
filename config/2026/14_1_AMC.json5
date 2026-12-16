@@ -1,177 +1,114 @@
 {
-  "AMC_NAME": "Icici Prudential Mutual Fund Passive",
-  "MAIN_MAP": {
-    "select": true,
-    "map": true,
-    "special": true
+  AMC_NAME: "Icici Prudential Mutual Fund Passive",
+  MAIN_MAP: {
+    select: true,
+    map: true,
+    special: true,
   },
-  "IMP_DATA": {
-    "amc_name": "ICICI Prudential Asset Management Company Limited",
-    "mutual_fund_name": "ICICI Prudential Mutual Fund"
+  IMP_DATA: {
+    amc_name: "ICICI Prudential Asset Management Company Ltd.",
+    mutual_fund_name: "ICICI Prudential Mutual Fund",
   },
-  "PARAMS": {
-    "title": {
-      "ocr": false,
-      "pattern": "((?:ICICI|BHARAT).*?)\\s*\\(",
-      "bbox": [
-        0,
-        0,
-        490,
-        60
-      ]
+  PARAMS: {
+    title: {
+      ocr: false,
+      pattern: "((?:ICICI|BHARAT).*?)\\s*\\(",
+      bbox: [0.84, 0.84, 485.8, 72.74],
     },
-    "clip_bbox": [
-      [
-        0,
-        115,
-        200,
-        700
-      ],
-      [
-        200,
-        135,
-        380,
-        700
-      ],
-      [
-        380,
-        135,
-        570,
-        700
-      ]
+    clip_bbox: [
+      [6.69, 136.29, 195.66, 812.73],
+      [423.09, 142.98, 587.81, 814.4],
     ],
-    "line_x": 175.0,
-    "data": {
-      "size": [
-        5,
-        9
-      ],
-      "color": [
-        -65794
-      ],
-      "update_size": 30.0,
-      "font": [
-        "Mulish-Regular"
-      ]
+    line_x: 175.0,
+    data: {
+      size: [5, 9],
+      color: [-65794],
+      update_size: 30.0,
+      font: ["Mulish-Regular"],
     },
-    "content_size": [
-      30.0,
-      10.0
-    ],
-    "method": "clip",
-    "line_side": "",
-    "max_financial_index_highlight": 7,
-    "pdf_ocr": false,
-    "sanitize_fund": false,
-    "stop_words": [],
-    "update_min_add": false
+    content_size: [30.0, 10.0],
+    method: "clip",
+    line_side: "",
+    max_financial_index_highlight: 7,
+    pdf_ocr: false,
+    sanitize_fund: false,
+    stop_words: [],
+    update_min_add: false,
   },
-  "DUPLICATE_MUTUAL_FUNDS": {},
-  "PRE_DATA_SELECT": [],
-  "REGEX": {
-    "aum": "([\\d,.]+\\s*crores)",
-    "date": "(\\d{2}\\-(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)?\\-\\d{2})",
-    "scheme": [
-      "Scheme",
-      "NAV.+?Per Unit",
-      "Fund Managers",
-      "Indicative Investment Horizon",
-      "Allotmen\\s*[Dd]ate",
+  REGEX: {
+    aum: "([\\d,.]+\\s*(?:[Cc]rs?|[Cc]rores?))",
+    load: "(?:Entry Load)?\\s*(Nil|.*?)\\s*Exit Load\\s*(.*)$",
+    min_amt: "([\\d,]+).*?([\\d,]+)",
+    scheme: [
+      "Fund\\s+Details?",
+      "[Dd]ate\\s+[Oo]f\\s+[Ii]nception",
+      "Benchmark\\s+Name",
+      "NAV\\s+(?:[Aa]s\\s+[Oo]n|.+?Per\\s+[Un]nit)",
+      "\\bAUM\\s*\\:?(?:as\\s*on)?",
+      "\\bAAUM\\s*\\:?(?:as\\s*on)?",
+      "Fund\\s+Manager\\s+[Dd]etails",
+      "Minimum\\s+[iI]nvestment",
+      "Lump\\s+[Ss]um\\s+(?:[Aa]mount)?",
+      "(Systematic\\s+[iI]nvestment\\s+[pP]lan|SIP)\\s+(?:Amount)?",
+      "Load\\s+Structure\\s+Exit\\s+Load",
+      "(?:Base)?\\s*Expense\\s+Ratio",
       "EOL",
-      "Monthly AAUM as",
-      "Closing AUM",
-      "Minimum\\s*[Aa]pplication\\s*[Aa]mount",
+      "Benchmark\\s+[rR]iskometer",
       "EOL",
-      "Min\\.?Addl\\.?Investment",
-      "Exit load",
-      "[Qq]uantitative\\s*[iI]ndicators?",
-      "EOL"
     ],
-    "manager": {
-      "pattern": "\\s*([\\w\\s]+)\\s\\(Managing this fund since\\s*([A-Za-z]+\\,?\\s*[0-9]+)\\s*overall\\s*([0-9]+ years).+?\\)",
-      "fields": [
-        "name",
-        "since",
-        "exp"
-      ]
+    metrics: "(R2|Tracking Error|R\\s+Squared|Equity\\s+Turnover|Gross\\s+(?:Exposure\\s+)?Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking\\s+Error\\s*(?:Regular|\\(Annuali[sz]ed\\))?|Modified\\s*Duration|YTM|Yield\\s*[Tt]o\\s*Maturity|Annualized\\s+Portfolio\\s+Yield|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\s*(?:[Dd]irect)?)\\s*((?:\\([^)]+\\)\\s*)?:?\\s*(?:NA|-?\\d+(?:\\.\\d+)?)\\s*(?:%|Days?|Months?|Years?)?)",
+    manager: {
+      name: "(?:Mr.|Mrs.|Ms.|M .)\\s+([A-Za-z]+\\s*[A-Za-z]+)",
+      exp: "(\\d+.?\\d*\\+?\\s*years?)",
+      since: "((?:Jan|Feb|Mar|Apri|Jun|Jul|Aug|Sept|Oct|Nove|Dece)[a-z]+\\s+\\d{1,2}\\s*,?.*?\\d{4})",
+      pattern: "([A-Za-z]+[\\s+|D]+[A-Za-z]+)\\s+(\\d{1,2}\\s+[Yy]ears?)\\s+([A-Za-z,]+\\s*\\d{4})",
+      fields: ["name", "exp", "since"],
     },
-    "metrics": {
-      "key": "(\\bP\\s+E\\b|\\bP\\s+B\\b|Portfolio Turnover|\\(Annualised\\)|Dividend Yield|Sharpe Ratio|Portfolio Beta|\\(1yr\\)\\s*\\|\\s*\\(3yr\\)|Average Maturity|Macaulay Duration|Modified Duration|YTM)",
-      "value": "\\b(-?\\d+\\.\\d+\\s*(?:[Dd]ays?|[Yy]ears?|[Mm]onths?|[Tt]imes?)?)\\b"
-    },
-    "min_amt": "([\\d,]+).+?thereafter()",
-    "min_amt2": "([\\d,]+).*?units()",
-    "escape": "[^a-zA-Z0-9\\.\\,\\+\\s\\-\\(\\)\\%]+"
+    escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+|Allotment|\\(?TRI\\)?|Total\\s*Returns?\\s*Index",
   },
-  "PATTERN_TO_FUNCTION": {
-    "^(before|dummy|scheme_Details).*": [
-      "_extract_scheme_data",
-      "scheme"
-    ],
-    "benchmark_index": [
-      "_extract_str_data",
-      null
-    ]
+  PATTERN_TO_FUNCTION: {
+    "(before|dummy|DUMMY).*": ["_extract_scheme_data", "scheme"],
   },
-  "SECONDARY_PATTERN_TO_FUNCTION": {
-    ".*quantitative_indicators": [
-      "_extract_metric_data",
-      "metrics"
-    ],
-    ".*indicative_investment_horizon": [
+  SECONDARY_PATTERN_TO_FUNCTION: {
+    ".*(lump_?sum|sip)": ["_extract_amt_data", "min_amt"],
+    ".*(major_risk_factors|expense_ratio|benchmark_riskometer)": [
       "_extract_generic_data",
-      "date"
+      "metrics",
     ],
-    ".*monthly_aaum_as": [
-      "_extract_generic_data",
-      "aum"
-    ],
-    ".*fund_managers": [
-      "_extract_manager_data",
-      "manager"
-    ],
-    ".*minaddlinvestment": [
-      "_extract_amt_data",
-      "min_amt"
-    ],
-    ".*minimum_application_amount": [
-      "_extract_amt_data",
-      "min_amt2"
-    ]
+    ".*aaum": ["_extract_generic_data", "aum"],
+    ".*fund_manager": ["_extract_manager_data", "manager"],
   },
-  "TERTIARY_PATTERN_TO_FUNCTION": {},
-  "SELECTKEYS": [
+  TERTIARY_PATTERN_TO_FUNCTION: {},
+  SELECTKEYS: [
+    "benchmark_index",
+    "scheme_launch_date",
+    "monthly_aaum",
+    "load",
+    "metrics",
     "amc_name",
     "main_scheme_name",
     "monthly_aaum_date",
-    "monthly_aaum_value",
     "mutual_fund_name",
+    "fund_manager",
     "page_number",
-    ".*exit_load",
-    ".*indicative_investment_horizon",
-    "inception_date",
-    ".*fund_managers",
-    "metrics",
-    "load",
-    ".*monthly_aaum_as",
-    "benchmark_index$",
-    ".*minimum_application_amount",
-    ".*minaddlinvestment"
+    "min_amt",
+    "min_addl_amt",
   ],
-  "MERGEKEYS": {
-    "load": [
-      ".*exit_load"
-    ],
-    "metrics": [
-      ".*exchange_listed_on$",
-      ".*quantitative_indicators$"
-    ]
+  MERGEKEYS: {
+    load: [".*(exit_?load|entry_?load)"],
+    metrics: [".*(major_risk_factor|benchmark_riskometer|expense_ratio)"],
   },
-  "CLONEKEYS": {
-    "inception_date": ".*indicative_investment_horizon",
-    "benchmark_index": ".*scheme$"
+  CLONEKEYS: {
+    benchmark_index: ".*benchmark_name",
+    scheme_launch_date: ".*date_of_inception",
+    monthly_aaum: ".*aaum",
+    fund_manager: ".*fund_manager",
+    min_amt: ".*lump_?sum(?:_amount)?",
+    min_addl_amt: ".*sip(?:_amount)?",
   },
-  "PROMOTE_KEYS": {},
-  "SPECIAL_FUNCTIONS": {},
-  "Z_MUTUAL_FUND_DATA": {}
+  PROMOTE_KEYS: {},
+  SPECIAL_FUNCTIONS: {
+    // fund_manager: "_update_manager_data",
+  },
+  Z_MUTUAL_FUND_DATA: {},
 }

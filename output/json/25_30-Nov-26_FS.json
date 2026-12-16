@@ -1,0 +1,3565 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 100"
+        ],
+        "field_location": [
+          {
+            "amc_name": "10",
+            "benchmark_index": "10",
+            "count": 43,
+            "fund_manager_managing_fund_since": "10",
+            "fund_manager_name": "10",
+            "fund_manager_qualification": "10",
+            "fund_manager_total_exp": "10",
+            "load_exit": "10",
+            "main_scheme_name": "10",
+            "metrics_beta": "10",
+            "metrics_information_ratio": "10",
+            "metrics_port_turnover_ratio": "10",
+            "metrics_sharpe": "10",
+            "metrics_std_dev": "10",
+            "min_addl_amt": "10",
+            "min_addl_amt_multiple": "10",
+            "min_amt": "10",
+            "min_amt_multiple": "10",
+            "monthly_aaum_date": "10",
+            "monthly_aaum_value": "10",
+            "mutual_fund_name": "10",
+            "riskometer": "10",
+            "riskometer_benchmark": "10",
+            "scheme_launch_date": "10"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 03, 2023",
+            "name": "Sumit Bhatnagar",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 3 months from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 3 months from the date of allotment of units. Nil, if redeemed or switched out after completion of 3 months from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Large Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.99"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.70"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "78"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.27"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  16.58"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,404.63 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "10",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19940901"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty LargeMidcap 250"
+        ],
+        "field_location": [
+          {
+            "amc_name": "12",
+            "benchmark_index": "12",
+            "count": 43,
+            "fund_manager_managing_fund_since": "12",
+            "fund_manager_name": "12",
+            "fund_manager_qualification": "12",
+            "fund_manager_total_exp": "12",
+            "load_exit": "12",
+            "main_scheme_name": "12",
+            "metrics_beta": "12",
+            "metrics_information_ratio": "12",
+            "metrics_port_turnover_ratio": "12",
+            "metrics_sharpe": "12",
+            "metrics_std_dev": "12",
+            "min_addl_amt": "12",
+            "min_addl_amt_multiple": "12",
+            "min_amt": "12",
+            "min_amt_multiple": "12",
+            "monthly_aaum_date": "12",
+            "monthly_aaum_value": "12",
+            "mutual_fund_name": "12",
+            "riskometer": "12",
+            "riskometer_benchmark": "12",
+            "scheme_launch_date": "12"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Sudhanshu",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 3 months from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 3 months from the date of allotment of units. Nil, if redeemed or switched out after completion of 3 months from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Large & Mid Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.99"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.26"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "151"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.38"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  17.98"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   3,077.64 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "12",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20150225"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "14",
+            "benchmark_index": "14",
+            "count": 43,
+            "fund_manager_managing_fund_since": "14",
+            "fund_manager_name": "14",
+            "fund_manager_qualification": "14",
+            "fund_manager_total_exp": "14",
+            "load_exit": "14",
+            "main_scheme_name": "14",
+            "metrics_beta": "14",
+            "metrics_information_ratio": "14",
+            "metrics_port_turnover_ratio": "14",
+            "metrics_sharpe": "14",
+            "metrics_std_dev": "14",
+            "min_addl_amt": "14",
+            "min_addl_amt_multiple": "14",
+            "min_amt": "14",
+            "min_amt_multiple": "14",
+            "monthly_aaum_date": "14",
+            "monthly_aaum_value": "14",
+            "mutual_fund_name": "14",
+            "riskometer": "14",
+            "riskometer_benchmark": "14",
+            "scheme_launch_date": "14"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Sudhanshu",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "16+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 3 months from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 3 months from the date of allotment of units. Nil, if redeemed or switched out after completion of 3 months from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Flexi Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.00"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.60"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "138"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.37"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  18.15"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,079.66 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "14",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19930415"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "NIFTY 500 Multicap 50:25:25"
+        ],
+        "field_location": [
+          {
+            "amc_name": "16",
+            "benchmark_index": "16",
+            "count": 43,
+            "fund_manager_managing_fund_since": "16",
+            "fund_manager_name": "16",
+            "fund_manager_qualification": "16",
+            "fund_manager_total_exp": "16",
+            "load_exit": "16",
+            "main_scheme_name": "16",
+            "metrics_beta": "16",
+            "metrics_information_ratio": "16",
+            "metrics_port_turnover_ratio": "16",
+            "metrics_sharpe": "16",
+            "metrics_std_dev": "16",
+            "min_addl_amt": "16",
+            "min_addl_amt_multiple": "16",
+            "min_amt": "16",
+            "min_amt_multiple": "16",
+            "monthly_aaum_date": "16",
+            "monthly_aaum_value": "16",
+            "mutual_fund_name": "16",
+            "riskometer": "16",
+            "riskometer_benchmark": "16",
+            "scheme_launch_date": "16"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 1, 2026",
+            "name": "Mahesh Bendre",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          },
+          {
+            "managing_fund_since": "September 1, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "16+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 12 months from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 12 months from the date of allotment of units Nil, if redeemed or switched out after completion of 12 months from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF MultiCap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.99"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.25"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "72"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.58"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  18.33"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   2,333.21 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "16",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221031"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty Midcap 150"
+        ],
+        "field_location": [
+          {
+            "amc_name": "18",
+            "benchmark_index": "18",
+            "count": 43,
+            "fund_manager_managing_fund_since": "18",
+            "fund_manager_name": "18",
+            "fund_manager_qualification": "18",
+            "fund_manager_total_exp": "18",
+            "load_exit": "18",
+            "main_scheme_name": "18",
+            "metrics_beta": "18",
+            "metrics_information_ratio": "18",
+            "metrics_port_turnover_ratio": "18",
+            "metrics_sharpe": "18",
+            "metrics_std_dev": "18",
+            "min_addl_amt": "18",
+            "min_addl_amt_multiple": "18",
+            "min_amt": "18",
+            "min_amt_multiple": "18",
+            "monthly_aaum_date": "18",
+            "monthly_aaum_value": "18",
+            "mutual_fund_name": "18",
+            "riskometer": "18",
+            "riskometer_benchmark": "18",
+            "scheme_launch_date": "18"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 1, Asthana 2026",
+            "name": "Sudhanshu",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 12 months from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 12 months from the date of allotment. Nil, If units of scheme are redeemed or switched out after 12 months from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Mid Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.01"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.58"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "128"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.42"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  19.87"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   381.57 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "18",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20170125"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty Smallcap 250 -"
+        ],
+        "field_location": [
+          {
+            "amc_name": "20",
+            "benchmark_index": "20",
+            "count": 43,
+            "fund_manager_managing_fund_since": "20",
+            "fund_manager_name": "20",
+            "fund_manager_qualification": "20",
+            "fund_manager_total_exp": "20",
+            "load_exit": "20",
+            "main_scheme_name": "20",
+            "metrics_beta": "20",
+            "metrics_information_ratio": "20",
+            "metrics_port_turnover_ratio": "20",
+            "metrics_sharpe": "20",
+            "metrics_std_dev": "20",
+            "min_addl_amt": "20",
+            "min_addl_amt_multiple": "20",
+            "min_amt": "20",
+            "min_amt_multiple": "20",
+            "monthly_aaum_date": "20",
+            "monthly_aaum_value": "20",
+            "mutual_fund_name": "20",
+            "riskometer": "20",
+            "riskometer_benchmark": "20",
+            "scheme_launch_date": "20"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 1, Asthana 2026",
+            "name": "Sudhanshu",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 12 months from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 12 months from the date of allotment. Nil, If units of scheme are redeemed or switched out after 12 months from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Small Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.95"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.72"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "99"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.47"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  22.36"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   861.68 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "20",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20170621"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "22",
+            "benchmark_index": "22",
+            "count": 43,
+            "fund_manager_managing_fund_since": "22",
+            "fund_manager_name": "22",
+            "fund_manager_qualification": "22",
+            "fund_manager_total_exp": "22",
+            "load_exit": "22",
+            "main_scheme_name": "22",
+            "metrics_beta": "22",
+            "metrics_information_ratio": "22",
+            "metrics_port_turnover_ratio": "22",
+            "metrics_sharpe": "22",
+            "metrics_std_dev": "22",
+            "min_addl_amt": "22",
+            "min_addl_amt_multiple": "22",
+            "min_amt": "22",
+            "min_amt_multiple": "22",
+            "monthly_aaum_date": "22",
+            "monthly_aaum_value": "22",
+            "mutual_fund_name": "22",
+            "riskometer": "22",
+            "riskometer_benchmark": "22",
+            "scheme_launch_date": "22"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 1, 2026",
+            "name": "Sumit Bhatnagar",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 12 months from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 12 months from the date of allotment. Nil, If units of scheme are redeemed or switched out after 12 months from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Dividend Yield Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.05"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.77"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "65"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.61"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  18.68"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   761.88 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "22",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20181221"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 500 -"
+        ],
+        "field_location": [
+          {
+            "amc_name": "24",
+            "benchmark_index": "24",
+            "count": 43,
+            "fund_manager_managing_fund_since": "24",
+            "fund_manager_name": "24",
+            "fund_manager_qualification": "24",
+            "fund_manager_total_exp": "24",
+            "load_exit": "24",
+            "main_scheme_name": "24",
+            "metrics_beta": "24",
+            "metrics_information_ratio": "24",
+            "metrics_port_turnover_ratio": "24",
+            "metrics_sharpe": "24",
+            "metrics_std_dev": "24",
+            "min_addl_amt": "24",
+            "min_addl_amt_multiple": "24",
+            "min_amt": "24",
+            "min_amt_multiple": "24",
+            "monthly_aaum_date": "24",
+            "monthly_aaum_value": "24",
+            "mutual_fund_name": "24",
+            "riskometer": "24",
+            "riskometer_benchmark": "24",
+            "scheme_launch_date": "24"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 01, 2024",
+            "name": "Mahesh Bendre",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 12 months from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 12 months from the date of allotment. Nil, If units of scheme are redeemed or switched out after 12 months from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Value Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.01"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.92"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "184"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.56"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  19.26"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   404.86 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "24",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20180820"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "26",
+            "benchmark_index": "26",
+            "count": 43,
+            "fund_manager_managing_fund_since": "26",
+            "fund_manager_name": "26",
+            "fund_manager_qualification": "26",
+            "fund_manager_total_exp": "26",
+            "load_exit": "26",
+            "main_scheme_name": "26",
+            "metrics_beta": "26",
+            "metrics_information_ratio": "26",
+            "metrics_port_turnover_ratio": "26",
+            "metrics_sharpe": "26",
+            "metrics_std_dev": "26",
+            "min_addl_amt": "26",
+            "min_addl_amt_multiple": "26",
+            "min_amt": "26",
+            "min_amt_multiple": "26",
+            "monthly_aaum_date": "26",
+            "monthly_aaum_value": "26",
+            "mutual_fund_name": "26",
+            "riskometer": "26",
+            "riskometer_benchmark": "26",
+            "scheme_launch_date": "26"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Mahesh Bendre",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 12 months from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 12 months from the date of allotment. Nil, If units of scheme are redeemed or switched out after 12 months from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Focused Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.88"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.02"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "198"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.23"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  16.31"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   172.96 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "26",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20171117"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty Infrastructure"
+        ],
+        "field_location": [
+          {
+            "amc_name": "28",
+            "benchmark_index": "28",
+            "count": 43,
+            "fund_manager_managing_fund_since": "28",
+            "fund_manager_name": "28",
+            "fund_manager_qualification": "28",
+            "fund_manager_total_exp": "28",
+            "load_exit": "28",
+            "main_scheme_name": "28",
+            "metrics_beta": "28",
+            "metrics_information_ratio": "28",
+            "metrics_port_turnover_ratio": "28",
+            "metrics_sharpe": "28",
+            "metrics_std_dev": "28",
+            "min_addl_amt": "28",
+            "min_addl_amt_multiple": "28",
+            "min_amt": "28",
+            "min_amt_multiple": "28",
+            "monthly_aaum_date": "28",
+            "monthly_aaum_value": "28",
+            "mutual_fund_name": "28",
+            "riskometer": "28",
+            "riskometer_benchmark": "28",
+            "scheme_launch_date": "28"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 01, 2024",
+            "name": "Mahesh Bendre",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 90 days from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 90 days from the date of allotment of units. Nil, if redeemed or switched out after completion of 90 days from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Infrastructure Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.00"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.03"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "108"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.65"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  23.21"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,169.81 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "28",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20080324"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty India Manufacturing Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "30",
+            "benchmark_index": "30",
+            "count": 43,
+            "fund_manager_managing_fund_since": "30",
+            "fund_manager_name": "30",
+            "fund_manager_qualification": "30",
+            "fund_manager_total_exp": "30",
+            "load_exit": "30",
+            "main_scheme_name": "30",
+            "metrics_beta": "30",
+            "metrics_information_ratio": "30",
+            "metrics_port_turnover_ratio": "30",
+            "metrics_sharpe": "30",
+            "metrics_std_dev": "30",
+            "min_addl_amt": "30",
+            "min_addl_amt_multiple": "30",
+            "min_amt": "30",
+            "min_amt_multiple": "30",
+            "monthly_aaum_date": "30",
+            "monthly_aaum_value": "30",
+            "mutual_fund_name": "30",
+            "riskometer": "30",
+            "riskometer_benchmark": "30",
+            "scheme_launch_date": "30"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 11, 2024",
+            "name": "Mahesh Bendre",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If units of the Scheme are redeemed switched-out within 90 days from the date of allotment: a) Upto 12% of the units: No exit load will be levied b) Above 12% of the units: exit load of 1% will be levied If units of the Scheme are redeemed switched- out after 90 days from the date of allotment: No exit load will be levied."
+          }
+        ],
+        "main_scheme_name": "LIC MF Manufacturing Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.08"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.66"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "140"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.16"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  22.36"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   757.11 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "30",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20241011"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty India Consumption"
+        ],
+        "field_location": [
+          {
+            "amc_name": "32",
+            "benchmark_index": "32",
+            "count": 43,
+            "fund_manager_managing_fund_since": "32",
+            "fund_manager_name": "32",
+            "fund_manager_qualification": "32",
+            "fund_manager_total_exp": "32",
+            "load_exit": "32",
+            "main_scheme_name": "32",
+            "metrics_beta": "32",
+            "metrics_information_ratio": "32",
+            "metrics_port_turnover_ratio": "32",
+            "metrics_sharpe": "32",
+            "metrics_std_dev": "32",
+            "min_addl_amt": "32",
+            "min_addl_amt_multiple": "32",
+            "min_amt": "32",
+            "min_amt_multiple": "32",
+            "monthly_aaum_date": "32",
+            "monthly_aaum_value": "32",
+            "mutual_fund_name": "32",
+            "riskometer": "32",
+            "riskometer_benchmark": "32",
+            "scheme_launch_date": "32"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "16+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "1. If units of the Scheme are redeemed switched-out within 90 days from the date of allotment: a. Upto 12% of the units: No exit load will be levied b. Above 12% of the units: exit load of 1% will be levied 2. If units of the Scheme are redeemed switched-out after 90 days from the date of allotment: No exit load will be levied."
+          }
+        ],
+        "main_scheme_name": "LIC MF Consumption Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.83"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.21"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "76"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  -0.14"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  21.66"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   434.20 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "32",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20251121"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "BSE TECk"
+        ],
+        "field_location": [
+          {
+            "amc_name": "34",
+            "benchmark_index": "34",
+            "count": 43,
+            "fund_manager_managing_fund_since": "34",
+            "fund_manager_name": "34",
+            "fund_manager_qualification": "34",
+            "fund_manager_total_exp": "34",
+            "load_exit": "34",
+            "main_scheme_name": "34",
+            "metrics_beta": "34",
+            "metrics_port_turnover_ratio": "34",
+            "metrics_sharpe": "34",
+            "metrics_std_dev": "34",
+            "min_addl_amt": "34",
+            "min_addl_amt_multiple": "34",
+            "min_amt": "34",
+            "min_amt_multiple": "34",
+            "monthly_aaum_date": "34",
+            "monthly_aaum_value": "34",
+            "mutual_fund_name": "34",
+            "riskometer": "34",
+            "riskometer_benchmark": "34",
+            "scheme_launch_date": "34"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 1, 2026",
+            "name": "Siddharth",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "1. If units of the Scheme are redeemed switched out within 90 days from the date of allotment: a. Upto 12% of the units: No exit load will be levied b. Above 12% of the units: exit load of 1% will be levied 2. If units of the Scheme are redeemed switched out after 90 days from the date of allotment: No exit load will be levied."
+          }
+        ],
+        "main_scheme_name": "LIC MF Technology Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.40"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "35"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  1.37"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  15.74"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "1000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   98.60 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "34",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260313"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty Financial Services"
+        ],
+        "field_location": [
+          {
+            "amc_name": "36",
+            "benchmark_index": "36",
+            "count": 43,
+            "fund_manager_managing_fund_since": "36",
+            "fund_manager_name": "36",
+            "fund_manager_qualification": "36",
+            "fund_manager_total_exp": "36",
+            "load_exit": "36",
+            "main_scheme_name": "36",
+            "metrics_beta": "36",
+            "metrics_information_ratio": "36",
+            "metrics_port_turnover_ratio": "36",
+            "metrics_sharpe": "36",
+            "metrics_std_dev": "36",
+            "min_addl_amt": "36",
+            "min_addl_amt_multiple": "36",
+            "min_amt": "36",
+            "min_amt_multiple": "36",
+            "monthly_aaum_date": "36",
+            "monthly_aaum_value": "36",
+            "mutual_fund_name": "36",
+            "riskometer": "36",
+            "riskometer_benchmark": "36",
+            "scheme_launch_date": "36"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Sudhanshu",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 90 days from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 90 days from the date of allotment of units. Nil, if redeemed or switched out after completion of 90 days from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Banking & Financial Services Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.92"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.14"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "75"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.16"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  18.61"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   270.97 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "36",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20150327"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "BSE Healthcare-"
+        ],
+        "field_location": [
+          {
+            "amc_name": "38",
+            "benchmark_index": "38",
+            "count": 43,
+            "fund_manager_managing_fund_since": "38",
+            "fund_manager_name": "38",
+            "fund_manager_qualification": "38",
+            "fund_manager_total_exp": "38",
+            "load_exit": "38",
+            "main_scheme_name": "38",
+            "metrics_beta": "38",
+            "metrics_information_ratio": "38",
+            "metrics_port_turnover_ratio": "38",
+            "metrics_sharpe": "38",
+            "metrics_std_dev": "38",
+            "min_addl_amt": "38",
+            "min_addl_amt_multiple": "38",
+            "min_amt": "38",
+            "min_amt_multiple": "38",
+            "monthly_aaum_date": "38",
+            "monthly_aaum_value": "38",
+            "mutual_fund_name": "38",
+            "riskometer": "38",
+            "riskometer_benchmark": "38",
+            "scheme_launch_date": "38"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Sudhanshu",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          },
+          {
+            "managing_fund_since": "September 1, 2026",
+            "name": "Dhaval Sangoi",
+            "qualification": "",
+            "total_exp": "12+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 90 days from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 90 days from the date of allotment. Nil, If units of scheme are redeemed or switched out after 90 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Healthcare Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.94"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.25"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "62"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.89"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  15.92"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   101.74 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "38",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20190228"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "40",
+            "benchmark_index": "40",
+            "count": 43,
+            "fund_manager_managing_fund_since": "40",
+            "fund_manager_name": "40",
+            "fund_manager_qualification": "40",
+            "fund_manager_total_exp": "40",
+            "load_exit": "40",
+            "main_scheme_name": "40",
+            "metrics_beta": "40",
+            "metrics_information_ratio": "40",
+            "metrics_port_turnover_ratio": "40",
+            "metrics_sharpe": "40",
+            "metrics_std_dev": "40",
+            "min_addl_amt": "40",
+            "min_addl_amt_multiple": "40",
+            "min_amt": "40",
+            "min_amt_multiple": "40",
+            "monthly_aaum_date": "40",
+            "monthly_aaum_value": "40",
+            "mutual_fund_name": "40",
+            "riskometer": "40",
+            "riskometer_benchmark": "40",
+            "scheme_launch_date": "40"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Sumit Bhatnagar",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "16+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil (Subject to lock-in period of 3 years)"
+          }
+        ],
+        "main_scheme_name": "LIC MF ELSS Tax Saver Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.94"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.23"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "51"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.32"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  16.59"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "500",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,019.10 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "40",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260331"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Crisil Hybrid 35 + 65 - Aggressive Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "42",
+            "benchmark_index": "42",
+            "count": 43,
+            "fund_manager_managing_fund_since": "42",
+            "fund_manager_name": "42",
+            "fund_manager_qualification": "42",
+            "fund_manager_total_exp": "42",
+            "load_exit": "42",
+            "main_scheme_name": "42",
+            "metrics_avg_maturity": "42",
+            "metrics_beta": "42",
+            "metrics_macaulay": "42",
+            "metrics_mod_duration": "42",
+            "metrics_port_turnover_ratio": "42",
+            "metrics_sharpe": "42",
+            "metrics_std_dev": "42",
+            "metrics_ytm": "42",
+            "min_addl_amt": "42",
+            "min_addl_amt_multiple": "42",
+            "min_amt": "42",
+            "min_amt_multiple": "42",
+            "monthly_aaum_date": "42",
+            "monthly_aaum_value": "42",
+            "mutual_fund_name": "42",
+            "riskometer": "42",
+            "riskometer_benchmark": "42",
+            "scheme_launch_date": "42"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 01, (Equity) 2026",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 3 months from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 3 months from the date of allotment of units. Nil, if redeemed or switched out after completion of 3 months from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Aggressive Hybrid Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "8.57"
+          },
+          {
+            "name": "beta",
+            "value": "1.07"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.94"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.72"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "104"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.37"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  13.00"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.85"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   573.45 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "42",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19910101"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 50:50 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "44",
+            "benchmark_index": "44",
+            "count": 43,
+            "fund_manager_managing_fund_since": "44",
+            "fund_manager_name": "44",
+            "fund_manager_qualification": "44",
+            "fund_manager_total_exp": "44",
+            "load_exit": "44",
+            "main_scheme_name": "44",
+            "metrics_avg_maturity": "44",
+            "metrics_beta": "44",
+            "metrics_macaulay": "44",
+            "metrics_mod_duration": "44",
+            "metrics_port_turnover_ratio": "44",
+            "metrics_sharpe": "44",
+            "metrics_std_dev": "44",
+            "metrics_ytm": "44",
+            "min_addl_amt": "44",
+            "min_addl_amt_multiple": "44",
+            "min_amt": "44",
+            "min_amt_multiple": "44",
+            "monthly_aaum_date": "44",
+            "monthly_aaum_value": "44",
+            "mutual_fund_name": "44",
+            "riskometer": "44",
+            "riskometer_benchmark": "44",
+            "scheme_launch_date": "44"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 27, (Equity) 2026",
+            "name": "Siddharth Panjwani",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          },
+          {
+            "managing_fund_since": "November 12, 2021",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 3 months from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 3 months from the date of allotment of units. Nil, if redeemed or switched out after completion of 3 months from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Balanced Advantage Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "9.64"
+          },
+          {
+            "name": "beta",
+            "value": "1.13"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.37"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.12"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "107"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.25"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  10.78"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.34"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   667.73 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "44",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20211112"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty Equity Savings Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "46",
+            "benchmark_index": "46",
+            "count": 43,
+            "fund_manager_managing_fund_since": "46",
+            "fund_manager_name": "46",
+            "fund_manager_qualification": "46",
+            "fund_manager_total_exp": "46",
+            "load_exit": "46",
+            "main_scheme_name": "46",
+            "metrics_beta": "46",
+            "metrics_port_turnover_ratio": "46",
+            "metrics_sharpe": "46",
+            "metrics_std_dev": "46",
+            "min_addl_amt": "46",
+            "min_addl_amt_multiple": "46",
+            "min_amt": "46",
+            "min_amt_multiple": "46",
+            "monthly_aaum_date": "46",
+            "monthly_aaum_value": "46",
+            "mutual_fund_name": "46",
+            "riskometer": "46",
+            "riskometer_benchmark": "46",
+            "scheme_launch_date": "46"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Siddharth Panjwani",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          },
+          {
+            "managing_fund_since": "September 26, 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 3 months from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 3 months from the date of allotment. Nil, If units of scheme are redeemed or switched out after 3 months from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Equity Savings Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.08"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "51"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.28"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  7.50"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   38.85 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "46",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20110307"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Crisil Hybrid 85 + 15 - Conservative Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "48",
+            "benchmark_index": "48",
+            "count": 43,
+            "fund_manager_managing_fund_since": "48",
+            "fund_manager_name": "48",
+            "fund_manager_qualification": "48",
+            "fund_manager_total_exp": "48",
+            "load_exit": "48",
+            "main_scheme_name": "48",
+            "metrics_avg_maturity": "48",
+            "metrics_macaulay": "48",
+            "metrics_mod_duration": "48",
+            "metrics_port_turnover_ratio": "48",
+            "metrics_ytm": "48",
+            "min_addl_amt": "48",
+            "min_addl_amt_multiple": "48",
+            "min_amt": "48",
+            "min_amt_multiple": "48",
+            "monthly_aaum_date": "48",
+            "monthly_aaum_value": "48",
+            "mutual_fund_name": "48",
+            "riskometer": "48",
+            "riskometer_benchmark": "48",
+            "scheme_launch_date": "48"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Siddharth Panjwani",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          },
+          {
+            "managing_fund_since": "September 26, 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 90 days from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 90 days from the date of allotment of units Nil, if redeemed or switched out after completion of 90 days from the date of allotment of units."
+          }
+        ],
+        "main_scheme_name": "LIC MF Conservative Hybrid Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "3.52"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.97"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.86"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "21"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.11"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   45.75 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "48",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19980601"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 50 Arbitrage Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "50",
+            "benchmark_index": "50",
+            "count": 43,
+            "fund_manager_managing_fund_since": "50",
+            "fund_manager_name": "50",
+            "fund_manager_qualification": "50",
+            "fund_manager_total_exp": "50",
+            "load_exit": "50",
+            "main_scheme_name": "50",
+            "metrics_beta": "50",
+            "metrics_port_turnover_ratio": "50",
+            "metrics_sharpe": "50",
+            "metrics_std_dev": "50",
+            "min_addl_amt": "50",
+            "min_addl_amt_multiple": "50",
+            "min_amt": "50",
+            "min_amt_multiple": "50",
+            "monthly_aaum_date": "50",
+            "monthly_aaum_value": "50",
+            "mutual_fund_name": "50",
+            "riskometer": "50",
+            "riskometer_benchmark": "50",
+            "scheme_launch_date": "50"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 03, 2023",
+            "name": "Sumit Bhatnagar",
+            "qualification": "",
+            "total_exp": "26+ Years"
+          },
+          {
+            "managing_fund_since": "September 26, (Debt) 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "For redemption switch out of units on or before 1 month from the date of allotment: 0.25% of applicable NAV . For redemption switch out of units after 1 month from the date of allotment: Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Arbitrage Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.52"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "126"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  1.17"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  0.44"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   299.97 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "50",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20190125"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "65% Nifty 500 + 25% Nifty Composite Debt Index + 10% Price of Domestic Gold."
+        ],
+        "field_location": [
+          {
+            "amc_name": "52",
+            "benchmark_index": "52",
+            "count": 43,
+            "fund_manager_managing_fund_since": "52",
+            "fund_manager_name": "52",
+            "fund_manager_qualification": "52",
+            "fund_manager_total_exp": "52",
+            "load_exit": "52",
+            "main_scheme_name": "52",
+            "metrics_beta": "52",
+            "metrics_port_turnover_ratio": "52",
+            "metrics_sharpe": "52",
+            "metrics_std_dev": "52",
+            "min_addl_amt": "52",
+            "min_addl_amt_multiple": "52",
+            "min_amt": "52",
+            "min_amt_multiple": "52",
+            "monthly_aaum_date": "52",
+            "monthly_aaum_value": "52",
+            "mutual_fund_name": "52",
+            "riskometer": "52",
+            "riskometer_benchmark": "52",
+            "scheme_launch_date": "52"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 14, 2025",
+            "name": "Sumit",
+            "qualification": "",
+            "total_exp": "25+ Years"
+          },
+          {
+            "managing_fund_since": "February 14, 2025",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "1) If units redeemed switched out within 3 months from allotment date: For upto 12% of units held - Nil Remaining 88% of units held - 1% of applicable NAV 2) If units redeemed switched out after 3 months from allotment date: Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Multi Asset Allocation Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.68"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "86"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.55"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  14.00"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   963.77 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "52",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250214"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Crisil Hybrid 35 + 65 - Aggressive Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "54",
+            "benchmark_index": "54",
+            "count": 43,
+            "fund_manager_managing_fund_since": "54",
+            "fund_manager_name": "54",
+            "fund_manager_qualification": "54",
+            "fund_manager_total_exp": "54",
+            "load_exit": "54",
+            "main_scheme_name": "54",
+            "metrics_beta": "54",
+            "metrics_port_turnover_ratio": "54",
+            "metrics_sharpe": "54",
+            "metrics_std_dev": "54",
+            "min_addl_amt": "54",
+            "min_addl_amt_multiple": "54",
+            "min_amt": "54",
+            "min_amt_multiple": "54",
+            "monthly_aaum_date": "54",
+            "monthly_aaum_value": "54",
+            "mutual_fund_name": "54",
+            "riskometer": "54",
+            "riskometer_benchmark": "54",
+            "scheme_launch_date": "54"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Siddharth",
+            "qualification": "",
+            "total_exp": "20+ Years"
+          },
+          {
+            "managing_fund_since": "September 26, (Debt) 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "NIL (3 years lock-in period) Liquidity: Repurchase after lock-in period of 3 years from the date of Investment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Unit Linked Insurance Scheme",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.05"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "78"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.13"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  12.51"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "10000",
+        "min_amt_multiple": "1000",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   432.00 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "54",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19890619"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "NIFTY 1D Rate Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "56",
+            "benchmark_index": "56",
+            "count": 43,
+            "fund_manager_managing_fund_since": "56",
+            "fund_manager_name": "56",
+            "fund_manager_qualification": "56",
+            "fund_manager_total_exp": "56",
+            "load_exit": "56",
+            "main_scheme_name": "56",
+            "metrics_avg_maturity": "56",
+            "metrics_macaulay": "56",
+            "metrics_mod_duration": "56",
+            "metrics_ytm": "56",
+            "min_addl_amt": "56",
+            "min_addl_amt_multiple": "56",
+            "min_amt": "56",
+            "min_amt_multiple": "56",
+            "monthly_aaum_date": "56",
+            "monthly_aaum_value": "56",
+            "mutual_fund_name": "56",
+            "riskometer": "56",
+            "riskometer_benchmark": "56",
+            "scheme_launch_date": "56"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 18, 2019",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          },
+          {
+            "managing_fund_since": "September 01, 2025",
+            "name": "Aakash Dhulia",
+            "qualification": "",
+            "total_exp": "9+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Overnight Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.01"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.01"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.01"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  5.73"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,094.79 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "56",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20190718"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "CRISIL Liquid Debt A-I Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "58",
+            "benchmark_index": "58",
+            "count": 43,
+            "fund_manager_managing_fund_since": "58",
+            "fund_manager_name": "58",
+            "fund_manager_qualification": "58",
+            "fund_manager_total_exp": "58",
+            "load_exit": "58",
+            "main_scheme_name": "58",
+            "metrics_avg_maturity": "58",
+            "metrics_macaulay": "58",
+            "metrics_mod_duration": "58",
+            "metrics_ytm": "58",
+            "min_addl_amt": "58",
+            "min_addl_amt_multiple": "58",
+            "min_amt": "58",
+            "min_amt_multiple": "58",
+            "monthly_aaum_date": "58",
+            "monthly_aaum_value": "58",
+            "mutual_fund_name": "58",
+            "riskometer": "58",
+            "riskometer_benchmark": "58",
+            "scheme_launch_date": "58"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 18, 2019",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          },
+          {
+            "managing_fund_since": "September 01, 2025",
+            "name": "Aakash Dhulia",
+            "qualification": "",
+            "total_exp": "9+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Investor exit upon Exit load as a % of Subscription redemption switch out proceeds Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 onwards 0.0000%"
+          }
+        ],
+        "main_scheme_name": "LIC MF Liquid Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.1"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.1"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.1"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.09"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   14,131.52 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "58",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20020318"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "CRISIL Ultra Short Duration Debt A-I Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "60",
+            "benchmark_index": "60",
+            "count": 43,
+            "fund_manager_managing_fund_since": "60",
+            "fund_manager_name": "60",
+            "fund_manager_qualification": "60",
+            "fund_manager_total_exp": "60",
+            "load_exit": "60",
+            "main_scheme_name": "60",
+            "metrics_avg_maturity": "60",
+            "metrics_macaulay": "60",
+            "metrics_mod_duration": "60",
+            "metrics_ytm": "60",
+            "min_addl_amt": "60",
+            "min_addl_amt_multiple": "60",
+            "min_amt": "60",
+            "min_amt_multiple": "60",
+            "monthly_aaum_date": "60",
+            "monthly_aaum_value": "60",
+            "mutual_fund_name": "60",
+            "riskometer": "60",
+            "riskometer_benchmark": "60",
+            "scheme_launch_date": "60"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "November 27, 2019",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Ultra Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.3"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.3"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.3"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.90"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,234.55 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "60",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20191127"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "NIFTY Money Market Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "62",
+            "benchmark_index": "62",
+            "count": 43,
+            "fund_manager_managing_fund_since": "62",
+            "fund_manager_name": "62",
+            "fund_manager_qualification": "62",
+            "fund_manager_total_exp": "62",
+            "load_exit": "62",
+            "main_scheme_name": "62",
+            "metrics_avg_maturity": "62",
+            "metrics_macaulay": "62",
+            "metrics_mod_duration": "62",
+            "metrics_ytm": "62",
+            "min_addl_amt": "62",
+            "min_addl_amt_multiple": "62",
+            "min_amt": "62",
+            "min_amt_multiple": "62",
+            "monthly_aaum_date": "62",
+            "monthly_aaum_value": "62",
+            "mutual_fund_name": "62",
+            "riskometer": "62",
+            "riskometer_benchmark": "62",
+            "scheme_launch_date": "62"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 01, 2022",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Money Market Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.26"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.26"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.26"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.80"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   3,960.66 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "62",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220801"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "CRISIL Low Duration Debt A-I Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "64",
+            "benchmark_index": "64",
+            "count": 43,
+            "fund_manager_managing_fund_since": "64",
+            "fund_manager_name": "64",
+            "fund_manager_qualification": "64",
+            "fund_manager_total_exp": "64",
+            "load_exit": "64",
+            "main_scheme_name": "64",
+            "metrics_avg_maturity": "64",
+            "metrics_macaulay": "64",
+            "metrics_mod_duration": "64",
+            "metrics_ytm": "64",
+            "min_addl_amt": "64",
+            "min_addl_amt_multiple": "64",
+            "min_amt": "64",
+            "min_amt_multiple": "64",
+            "monthly_aaum_date": "64",
+            "monthly_aaum_value": "64",
+            "mutual_fund_name": "64",
+            "riskometer": "64",
+            "riskometer_benchmark": "64",
+            "scheme_launch_date": "64"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 07, 2015",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Ultra Short to Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.69"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.68"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.65"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.87"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,721.56 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "64",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20030609"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "CRISIL Medium to Long Duration Debt A-III Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "66",
+            "benchmark_index": "66",
+            "count": 43,
+            "fund_manager_managing_fund_since": "66",
+            "fund_manager_name": "66",
+            "fund_manager_qualification": "66",
+            "fund_manager_total_exp": "66",
+            "load_exit": "66",
+            "main_scheme_name": "66",
+            "metrics_avg_maturity": "66",
+            "metrics_macaulay": "66",
+            "metrics_mod_duration": "66",
+            "metrics_ytm": "66",
+            "min_addl_amt": "66",
+            "min_addl_amt_multiple": "66",
+            "min_amt": "66",
+            "min_amt_multiple": "66",
+            "monthly_aaum_date": "66",
+            "monthly_aaum_value": "66",
+            "mutual_fund_name": "66",
+            "riskometer": "66",
+            "riskometer_benchmark": "66",
+            "scheme_launch_date": "66"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 26, 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "0.25% if redeemed or switched out on or before completion of 15 days from the date of allotment of units. No Exit Load is payable if units are redeemed switched-out after 15 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Medium to Long Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "10.46"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.68"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.46"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.70"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   172.82 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "66",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260623"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "NIFTY Banking PSU Debt Index A-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "68",
+            "benchmark_index": "68",
+            "count": 43,
+            "fund_manager_managing_fund_since": "68",
+            "fund_manager_name": "68",
+            "fund_manager_qualification": "68",
+            "fund_manager_total_exp": "68",
+            "load_exit": "68",
+            "main_scheme_name": "68",
+            "metrics_avg_maturity": "68",
+            "metrics_macaulay": "68",
+            "metrics_mod_duration": "68",
+            "metrics_ytm": "68",
+            "min_addl_amt": "68",
+            "min_addl_amt_multiple": "68",
+            "min_amt": "68",
+            "min_amt_multiple": "68",
+            "monthly_aaum_date": "68",
+            "monthly_aaum_value": "68",
+            "mutual_fund_name": "68",
+            "riskometer": "68",
+            "riskometer_benchmark": "68",
+            "scheme_launch_date": "68"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 26, 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Banking & PSU Debt Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.69"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.95"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.84"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.76"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,604.37 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "68",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20070531"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "CRISIL Short Duration Debt A-II Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "70",
+            "benchmark_index": "70",
+            "count": 43,
+            "fund_manager_managing_fund_since": "70",
+            "fund_manager_name": "70",
+            "fund_manager_qualification": "70",
+            "fund_manager_total_exp": "70",
+            "load_exit": "70",
+            "main_scheme_name": "70",
+            "metrics_avg_maturity": "70",
+            "metrics_macaulay": "70",
+            "metrics_mod_duration": "70",
+            "metrics_ytm": "70",
+            "min_addl_amt": "70",
+            "min_addl_amt_multiple": "70",
+            "min_amt": "70",
+            "min_amt_multiple": "70",
+            "monthly_aaum_date": "70",
+            "monthly_aaum_value": "70",
+            "mutual_fund_name": "70",
+            "riskometer": "70",
+            "riskometer_benchmark": "70",
+            "scheme_launch_date": "70"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 26, 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "1.81"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.69"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.58"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.90"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   118.38 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "70",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20190201"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "NIFTY All Duration G-Sec Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "72",
+            "benchmark_index": "72",
+            "count": 43,
+            "fund_manager_managing_fund_since": "72",
+            "fund_manager_name": "72",
+            "fund_manager_qualification": "72",
+            "fund_manager_total_exp": "72",
+            "load_exit": "72",
+            "main_scheme_name": "72",
+            "metrics_avg_maturity": "72",
+            "metrics_macaulay": "72",
+            "metrics_mod_duration": "72",
+            "metrics_ytm": "72",
+            "min_addl_amt": "72",
+            "min_addl_amt_multiple": "72",
+            "min_amt": "72",
+            "min_amt_multiple": "72",
+            "monthly_aaum_date": "72",
+            "monthly_aaum_value": "72",
+            "mutual_fund_name": "72",
+            "riskometer": "72",
+            "riskometer_benchmark": "72",
+            "scheme_launch_date": "72"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 26, 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "0.25% if exit within 30 days from date of allotment of units"
+          }
+        ],
+        "main_scheme_name": "LIC MF Gilt Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "14.88"
+          },
+          {
+            "name": "macaulay",
+            "value": "5.95"
+          },
+          {
+            "name": "mod_duration",
+            "value": "5.73"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  6.75"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "10000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   43.38 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "72",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19991210"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Crisil Hybrid 35 + 65 - Aggressive Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "74",
+            "benchmark_index": "74",
+            "count": 43,
+            "fund_manager_managing_fund_since": "74",
+            "fund_manager_name": "74",
+            "fund_manager_qualification": "74",
+            "fund_manager_total_exp": "74",
+            "load_exit": "74",
+            "main_scheme_name": "74",
+            "metrics_beta": "74",
+            "metrics_port_turnover_ratio": "74",
+            "metrics_sharpe": "74",
+            "metrics_std_dev": "74",
+            "min_addl_amt": "74",
+            "min_addl_amt_multiple": "74",
+            "min_amt": "74",
+            "min_amt_multiple": "74",
+            "monthly_aaum_date": "74",
+            "monthly_aaum_value": "74",
+            "mutual_fund_name": "74",
+            "riskometer": "74",
+            "riskometer_benchmark": "74",
+            "scheme_launch_date": "74"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Siddharth",
+            "qualification": "",
+            "total_exp": "20 Years"
+          },
+          {
+            "managing_fund_since": "September 26, (Debt) 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil Lock-in Period: Lock-in-period for at least 5 years or till the child attains age of majority whichever is earlier."
+          }
+        ],
+        "main_scheme_name": "LIC MF Childrens Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.22"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "100"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) :  0.18"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) :  15.64"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   15.83 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "74",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20011112"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "BSE Sensex"
+        ],
+        "field_location": [
+          {
+            "amc_name": "76",
+            "benchmark_index": "76",
+            "count": 43,
+            "fund_manager_managing_fund_since": "76",
+            "fund_manager_name": "76",
+            "fund_manager_qualification": "76",
+            "fund_manager_total_exp": "76",
+            "load_exit": "76",
+            "main_scheme_name": "76",
+            "metrics_port_turnover_ratio": "76",
+            "min_addl_amt": "76",
+            "min_addl_amt_multiple": "76",
+            "min_amt": "76",
+            "min_amt_multiple": "76",
+            "monthly_aaum_date": "76",
+            "monthly_aaum_value": "76",
+            "mutual_fund_name": "76",
+            "riskometer": "76",
+            "riskometer_benchmark": "76",
+            "scheme_launch_date": "76"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "15+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil Liquidity: The Units of the scheme are listed on National Stock Exchange(NSE) Bombay Stock Exchange Ltd.(BSE). NSE Disclaimer: Refer next page BSE Disclaimer: Refer next page"
+          }
+        ],
+        "main_scheme_name": "LIC MF BSE Sensex ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "5"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "25",
+        "min_amt_multiple": "2000",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   746.43 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "76",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20151130"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "78",
+            "benchmark_index": "78",
+            "count": 43,
+            "fund_manager_managing_fund_since": "78",
+            "fund_manager_name": "78",
+            "fund_manager_qualification": "78",
+            "fund_manager_total_exp": "78",
+            "load_exit": "78",
+            "main_scheme_name": "78",
+            "metrics_port_turnover_ratio": "78",
+            "min_addl_amt": "78",
+            "min_addl_amt_multiple": "78",
+            "min_amt": "78",
+            "min_amt_multiple": "78",
+            "monthly_aaum_date": "78",
+            "monthly_aaum_value": "78",
+            "mutual_fund_name": "78",
+            "riskometer": "78",
+            "riskometer_benchmark": "78",
+            "scheme_launch_date": "78"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "15+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil Liquidity: The Units of the scheme are listed on National Stock Exchange(NSE) Bombay Stock Exchange Ltd.(BSE). NSE Disclaimer: Refer next page BSE Disclaimer: Refer next page"
+          }
+        ],
+        "main_scheme_name": "LIC MF NIFTY 50 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "3"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "25",
+        "min_amt_multiple": "10000",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   906.00 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "78",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20151120"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 100"
+        ],
+        "field_location": [
+          {
+            "amc_name": "80",
+            "benchmark_index": "80",
+            "count": 43,
+            "fund_manager_managing_fund_since": "80",
+            "fund_manager_name": "80",
+            "fund_manager_qualification": "80",
+            "fund_manager_total_exp": "80",
+            "load_exit": "80",
+            "main_scheme_name": "80",
+            "metrics_port_turnover_ratio": "80",
+            "min_addl_amt": "80",
+            "min_addl_amt_multiple": "80",
+            "min_amt": "80",
+            "min_amt_multiple": "80",
+            "monthly_aaum_date": "80",
+            "monthly_aaum_value": "80",
+            "mutual_fund_name": "80",
+            "riskometer": "80",
+            "riskometer_benchmark": "80",
+            "scheme_launch_date": "80"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "15+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil Liquidity: The Units of the scheme are listed on National Stock Exchange(NSE) Bombay Stock Exchange Ltd.(BSE). NSE Disclaimer: Refer next page BSE Disclaimer: Refer next page"
+          }
+        ],
+        "main_scheme_name": "LIC MF NIFTY 100 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "7"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "25",
+        "min_amt_multiple": "40000",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   765.51 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "80",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20160317"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty Midcap 100 -"
+        ],
+        "field_location": [
+          {
+            "amc_name": "82",
+            "benchmark_index": "82",
+            "count": 43,
+            "fund_manager_managing_fund_since": "82",
+            "fund_manager_name": "82",
+            "fund_manager_qualification": "82",
+            "fund_manager_total_exp": "82",
+            "load_exit": "82",
+            "main_scheme_name": "82",
+            "metrics_port_turnover_ratio": "82",
+            "min_addl_amt": "82",
+            "min_addl_amt_multiple": "82",
+            "min_amt": "82",
+            "min_amt_multiple": "82",
+            "monthly_aaum_date": "82",
+            "monthly_aaum_value": "82",
+            "mutual_fund_name": "82",
+            "riskometer": "82",
+            "riskometer_benchmark": "82",
+            "scheme_launch_date": "82"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "15+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil Liquidity: The Units of the scheme are listed on National Stock Exchange(NSE) Bombay Stock Exchange Ltd.(BSE). NSE Disclaimer: Refer next page BSE Disclaimer: Refer next page"
+          }
+        ],
+        "main_scheme_name": "LIC MF Nifty Midcap 100 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "26"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "25",
+        "min_amt_multiple": "200000",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   648.76 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "82",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240214"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 8-13 yr G-Sec Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "84",
+            "benchmark_index": "84",
+            "count": 43,
+            "fund_manager_managing_fund_since": "84",
+            "fund_manager_name": "84",
+            "fund_manager_qualification": "84",
+            "fund_manager_total_exp": "84",
+            "load_exit": "84",
+            "main_scheme_name": "84",
+            "metrics_avg_maturity": "84",
+            "metrics_macaulay": "84",
+            "metrics_mod_duration": "84",
+            "metrics_ytm": "84",
+            "min_addl_amt": "84",
+            "min_addl_amt_multiple": "84",
+            "min_amt": "84",
+            "min_amt_multiple": "84",
+            "monthly_aaum_date": "84",
+            "monthly_aaum_value": "84",
+            "mutual_fund_name": "84",
+            "riskometer": "84",
+            "riskometer_benchmark": "84",
+            "scheme_launch_date": "84"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 26, 2023",
+            "name": "Pratik Shroff",
+            "qualification": "",
+            "total_exp": "19+ Years"
+          },
+          {
+            "managing_fund_since": "October 01, 2025",
+            "name": "Rahul Singh",
+            "qualification": "",
+            "total_exp": "22+ Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil Liquidity: The Units of the scheme are listed on National Stock Exchange(NSE). NSE Disclaimer: Refer next page"
+          }
+        ],
+        "main_scheme_name": "LIC MF Nifty 8-13 yr G-Sec ETF",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "9.3"
+          },
+          {
+            "name": "macaulay",
+            "value": "7.02"
+          },
+          {
+            "name": "mod_duration",
+            "value": "6.77"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) :  7.42"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "25",
+        "min_amt_multiple": "100000",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,706.94 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "84",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20141224"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "BSE Sensex"
+        ],
+        "field_location": [
+          {
+            "amc_name": "86",
+            "benchmark_index": "86",
+            "count": 43,
+            "fund_manager_managing_fund_since": "86",
+            "fund_manager_name": "86",
+            "fund_manager_qualification": "86",
+            "fund_manager_total_exp": "86",
+            "load_exit": "86",
+            "main_scheme_name": "86",
+            "metrics_port_turnover_ratio": "86",
+            "min_addl_amt": "86",
+            "min_addl_amt_multiple": "86",
+            "min_amt": "86",
+            "min_amt_multiple": "86",
+            "monthly_aaum_date": "86",
+            "monthly_aaum_value": "86",
+            "mutual_fund_name": "86",
+            "riskometer": "86",
+            "riskometer_benchmark": "86",
+            "scheme_launch_date": "86"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "15+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "0.25% if redeemed or switch out on or before completion of 7 Days from the date of allotment of units Nil after 7 days"
+          }
+        ],
+        "main_scheme_name": "LIC MF BSE Sensex Index Fund",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "5"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   97.36 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "86",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20021205"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "88",
+            "benchmark_index": "88",
+            "count": 43,
+            "fund_manager_managing_fund_since": "88",
+            "fund_manager_name": "88",
+            "fund_manager_qualification": "88",
+            "fund_manager_total_exp": "88",
+            "load_exit": "88",
+            "main_scheme_name": "88",
+            "metrics_port_turnover_ratio": "88",
+            "min_addl_amt": "88",
+            "min_addl_amt_multiple": "88",
+            "min_amt": "88",
+            "min_amt_multiple": "88",
+            "monthly_aaum_date": "88",
+            "monthly_aaum_value": "88",
+            "mutual_fund_name": "88",
+            "riskometer": "88",
+            "riskometer_benchmark": "88",
+            "scheme_launch_date": "88"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "15+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "0.25% if redeemed or switch out on or before completion of 7 Days from the date of allotment of units Nil after 7 days"
+          }
+        ],
+        "main_scheme_name": "LIC MF NIFTY 50 Index Fund",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "5"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   384.33 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "88",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20021205"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Nifty Next 50 -"
+        ],
+        "field_location": [
+          {
+            "amc_name": "90",
+            "benchmark_index": "90",
+            "count": 43,
+            "fund_manager_managing_fund_since": "90",
+            "fund_manager_name": "90",
+            "fund_manager_qualification": "90",
+            "fund_manager_total_exp": "90",
+            "load_exit": "90",
+            "main_scheme_name": "90",
+            "metrics_port_turnover_ratio": "90",
+            "min_addl_amt": "90",
+            "min_addl_amt_multiple": "90",
+            "min_amt": "90",
+            "min_amt_multiple": "90",
+            "monthly_aaum_date": "90",
+            "monthly_aaum_value": "90",
+            "mutual_fund_name": "90",
+            "riskometer": "90",
+            "riskometer_benchmark": "90",
+            "scheme_launch_date": "90"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 07, 2026",
+            "name": "Nikhil Kapoor",
+            "qualification": "",
+            "total_exp": "15+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "LIC MF Nifty Next 50 Index Fund",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "31"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   114.56 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "90",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20100920"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Domestic Price of Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "92",
+            "benchmark_index": "92",
+            "count": 43,
+            "fund_manager_managing_fund_since": "92",
+            "fund_manager_name": "92",
+            "fund_manager_qualification": "92",
+            "fund_manager_total_exp": "92",
+            "load_exit": "92",
+            "main_scheme_name": "92",
+            "min_addl_amt": "92",
+            "min_addl_amt_multiple": "92",
+            "min_amt": "92",
+            "min_amt_multiple": "92",
+            "monthly_aaum_date": "92",
+            "monthly_aaum_value": "92",
+            "mutual_fund_name": "92",
+            "riskometer": "92",
+            "riskometer_benchmark": "92",
+            "scheme_launch_date": "92"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "June 01, 2024",
+            "name": "Sumit Bhatnagar",
+            "qualification": "",
+            "total_exp": "25+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil Liquidity: The Units of the scheme are listed on National Stock Exchange(NSE) Bombay Stock Exchange Ltd.(BSE). NSE Disclaimer: Refer next page BSE Disclaimer: Refer next page"
+          }
+        ],
+        "main_scheme_name": "LIC MF Gold Exchange Traded Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "120000",
+        "min_amt_multiple": "120000",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   1,306.79 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "92",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20111109"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "LIC Mutual Fund Asset Management Limited",
+        "benchmark_index": [
+          "Domestic Price of Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "94",
+            "benchmark_index": "94",
+            "count": 43,
+            "fund_manager_managing_fund_since": "94",
+            "fund_manager_name": "94",
+            "fund_manager_qualification": "94",
+            "fund_manager_total_exp": "94",
+            "load_exit": "94",
+            "main_scheme_name": "94",
+            "min_addl_amt": "94",
+            "min_addl_amt_multiple": "94",
+            "min_amt": "94",
+            "min_amt_multiple": "94",
+            "monthly_aaum_date": "94",
+            "monthly_aaum_value": "94",
+            "mutual_fund_name": "94",
+            "riskometer": "94",
+            "riskometer_benchmark": "94",
+            "scheme_launch_date": "94"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "June 01, 2024",
+            "name": "Sumit Bhatnagar",
+            "qualification": "",
+            "total_exp": "25+ Years"
+          },
+          {
+            "managing_fund_since": "July 01, 2026",
+            "name": "Sasikant",
+            "qualification": "",
+            "total_exp": "20 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "1% for exit (redemption switchout transfer SWP) within 15 days from the date of allotment. Nil, if units of scheme are redeemed or switched out after 15 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "LIC MF Gold ETF",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ":   759.50 Cr",
+        "mutual_fund_name": "LIC Mutual Fund",
+        "page_number": "94",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20120814"
+      }
+    }
+  ]
+}

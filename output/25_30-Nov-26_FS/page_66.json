@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_66.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Medium to Long Term Fund (Erstwhile LIC MF Medium to Long Duration Fund)",
+        "scheme_launch_date": "19990623",
+        "benchmark_index": [
+          "CRISIL Medium to Long Duration Debt A-III Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Pratik Shroff",
+            "managing_fund_since": "20230926",
+            "total_exp": "19+ years"
+          },
+          {
+            "name": "Mr. Rahul Singh",
+            "managing_fund_since": "20251001",
+            "total_exp": "22+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "172.82",
+        "load": "0.25% if redeemed or switched out on or before completion of 15 days from the date of allotment of units. No Exit Load is payable if units are redeemed/switched-out after 15 days from the date of allotment.",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "Moderate",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "10.46",
+          "macaulay_duration": "4.68",
+          "mod_duration": "4.46",
+          "ytm": "7.70",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

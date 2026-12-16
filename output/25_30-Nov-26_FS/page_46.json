@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_46.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Equity Savings Fund",
+        "scheme_launch_date": "20110707",
+        "benchmark_index": [
+          "Nifty Equity Savings Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Siddharth Panjiwani",
+            "managing_fund_since": "20260701",
+            "total_exp": "20+ years"
+          },
+          {
+            "name": "Mr. Pratik Shroff (Debt)",
+            "managing_fund_since": "20230926",
+            "total_exp": "19+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "38885000000",
+        "load": "Nil, If units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 3 months from the date of allotment. 1% of the applicable NAV, If units of the scheme are redeemed or switched out in excess of the limit within 3 months from the date of allotment. Nil, If units of scheme are redeemed or switched out after 3 months from the date of allotment.",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "Moderate",
+        "metrics": {
+          "std_dev": 7.5,
+          "beta": 1.08,
+          "sharpe": 0.28,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": 4.79,
+          "equity_port_turnover_ratio": 0.51,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

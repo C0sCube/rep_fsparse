@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_86.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF BSE Sensex Index Fund",
+        "scheme_launch_date": "20020505",
+        "benchmark_index": [
+          "BSE Sensex TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Nikhil Kapoor",
+            "managing_fund_since": "20260407",
+            "total_exp": "15 years"
+          },
+          {
+            "name": "Mr. Sasikant Aravamuthan",
+            "managing_fund_since": "20260701",
+            "total_exp": "20 years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "97360000000",
+        "load": "0.25% if redeemed or switch out on or before completion of 7 Days from the date of allotment of units; Nil after 7 days",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": 0.05,
+          "equity_port_turnover_ratio": 0.05,
+          "tracking_error": 0.16,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": -0.93,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

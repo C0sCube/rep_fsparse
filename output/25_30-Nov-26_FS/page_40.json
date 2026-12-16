@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_40.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF ELSS Tax Saver Fund (Erstwhile LIC MF ELSS Tax Saver)",
+        "scheme_launch_date": "19970331",
+        "benchmark_index": [
+          "Nifty 500 TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Sumit Bhatnagar",
+            "managing_fund_since": "20260407",
+            "total_exp": "26+ years"
+          },
+          {
+            "name": "Mr. Nikhil Kapoor",
+            "managing_fund_since": "20260701",
+            "total_exp": "16+ years"
+          }
+        ],
+        "min_amt": "500",
+        "min_amt_multiple": "500",
+        "monthly_aaum_value": "101910000000",
+        "load": "Nil (Subject to lock-in period of 3 years)",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": 16.59,
+          "beta": 0.94,
+          "sharpe": 0.32,
+          "information_ratio": {
+            "Regular": -0.23,
+            "Direct": 0.08
+          },
+          "gross_port_turnover_ratio": 0.51,
+          "equity_port_turnover_ratio": 0.51,
+          "tracking_error": "NA",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": "NA",
+          "yield": "NA"
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

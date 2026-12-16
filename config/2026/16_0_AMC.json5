@@ -1,7 +1,7 @@
 {
   AMC_NAME: "Bandhan Mutual Fund",
   CLONEKEYS: {
-    fund_manager: ".*fund_manager",
+    fund_manager: ".*fund_manager_details",
     min_amt: ".*minimum_investment$",
     min_addl_amt: ".*sip$",
     scheme_launch_date: ".*fund_details",
@@ -11,7 +11,7 @@
   },
   DUPLICATE_MUTUAL_FUNDS: {},
   IMP_DATA: {
-    amc_name: "Bandhan Asset Management Company Limited",
+    amc_name: "Bandhan AMC Ltd.",
     mutual_fund_name: "Bandhan Mutual Fund",
   },
   MAIN_MAP: {

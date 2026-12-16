@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_31.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Aggressive Hybrid Fund",
+        "scheme_launch_date": "20160720",
+        "benchmark_index": [
+          "NIFTY MidSmallcap",
+          "400 Total Return Index",
+          "(TRI): 70%",
+          "CRISIL",
+          "Short Term Bond Index: 30%"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Alok Singh",
+            "managing_fund_since": "20170216",
+            "total_exp": "20+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "of ₹1/-",
+        "monthly_aaum_value": "2482.35",
+        "load": "If redeemed/ switched-out within 3 months from the date of allotment: For 10% of investments: Nil; For remaining investments:1%; If redeemed/ switched-out after 3 months from the date of allotment: Nil",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "High",
+        "metrics": {
+          "std_dev": "15.67%",
+          "beta": "1.09",
+          "sharpe": "0.46",
+          "information_ratio": "NA",
+          "gross_port_turnover_ratio": "1.03 Times",
+          "equity_port_turnover_ratio": "0.43 Times",
+          "tracking_error": "NA",
+          "r_squared": "NA",
+          "alpha": "NA",
+          "treynor_ratio": "NA",
+          "sortino_ratio": "NA",
+          "avg_maturity": "1.17 Years",
+          "macaulay_duration": "1.01 Years",
+          "mod_duration": "0.95 Years",
+          "ytm": "7.56%",
+          "duration": "1.01 Years",
+          "effective_duration": "0.95 Years",
+          "equity_turnover": "0.43 Times",
+          "gross_turnover": "1.03 Times",
+          "portfolio_beta": "1.09",
+          "downside_deviation": "NA",
+          "tracking_difference": "NA",
+          "yield": "7.56%"
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_34.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Multi Asset Allocation Fund",
+        "scheme_launch_date": "20240228",
+        "benchmark_index": [
+          "Nifty500 TRI(40%)+Nifty Composite Debt Index",
+          "Domestic Prices of Gold(15%)+Domestic Prices of Silver(5%)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Mithram Bharucha",
+            "managing_fund_since": "20240228",
+            "total_exp": "15+"
+          },
+          {
+            "name": "Mr. Nilesh Jethani",
+            "managing_fund_since": "20240228",
+            "total_exp": "09+"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1/-",
+        "monthly_aaum_value": "365.52",
+        "load": "If redeemed/ switched-out within 3 months from the date of allotment: For 10% of investments: Nil; For remaining investments:1%; If redeemed/ switched-out after 3 months from the date of allotment: Nil",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "metrics": {
+          "std_dev": "10.77%",
+          "beta": "1.08",
+          "sharpe": "-0.10",
+          "information_ratio": "NA",
+          "gross_port_turnover_ratio": "NA",
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": "NA",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "4.37 Years",
+          "macaulay_duration": "3.43 Years",
+          "mod_duration": "3.21 Years",
+          "ytm": "7.91%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": "NA",
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

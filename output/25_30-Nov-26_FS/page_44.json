@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_44.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Balanced Advantage Fund",
+        "scheme_launch_date": "20211112",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 50:50 Index",
+          "NIFTY 50 Hybrid Composite Debt 50:50 Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Siddharth Panjwani (Equity)",
+            "managing_fund_since": "20261027",
+            "total_exp": "20+ years"
+          },
+          {
+            "name": "Mr. Rahul Singh (Debt)",
+            "managing_fund_since": "20211112",
+            "total_exp": "22+ years"
+          }
+        ],
+        "min_amt": "₹ 5000/-",
+        "min_amt_multiple": "₹ 1 thereafter",
+        "monthly_aaum_value": "₹ 667.73 Cr",
+        "load": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 3 months from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 3 months from the date of allotment of units. NIL, if redeemed or switched out after completion of 3 months from the date of allotment of units.",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "High",
+        "metrics": {
+          "std_dev": 10.78,
+          "beta": 1.13,
+          "sharpe": 0.25,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": 2.54,
+          "equity_port_turnover_ratio": 1.07,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": 9.64,
+          "macaulay_duration": 4.37,
+          "mod_duration": 4.12,
+          "ytm": 7.34,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": 7.34
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

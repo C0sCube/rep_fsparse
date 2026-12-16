@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_23.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Consumption Fund",
+        "scheme_launch_date": "20241220",
+        "benchmark_index": [
+          "Nifty India",
+          "Consumption TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Nitin Gosar",
+            "managing_fund_since": "20241220",
+            "total_exp": "16+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1/-",
+        "monthly_aaum_value": "359.87",
+        "load": "If redeemed/switched-out within 3 months from the date of allotment: For 10% of investments: Nil For remaining investments: 1% If redeemed/switched-out after 3 months from the date of allotment: Nil",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "The level of the benchmark is very high.",
+        "metrics": {
+          "std_dev": "20.48%",
+          "beta": "0.87",
+          "sharpe": "-0.14",
+          "information_ratio": "0.30",
+          "gross_port_turnover_ratio": "0.55 Times",
+          "equity_port_turnover_ratio": "0.55 Times",
+          "tracking_error": "NA",
+          "r_squared": "NA",
+          "alpha": "NA",
+          "treynor_ratio": "NA",
+          "sortino_ratio": "NA",
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "NA",
+          "gross_turnover": "NA",
+          "portfolio_beta": "NA",
+          "downside_deviation": "NA",
+          "tracking_difference": "NA",
+          "yield": "NA"
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

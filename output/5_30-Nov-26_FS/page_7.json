@@ -1,0 +1,62 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_7.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Flexi Cap Fund",
+        "scheme_launch_date": "20200629",
+        "benchmark_index": [
+          "BSE 500 TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Alok Singh",
+            "managing_fund_since": "20200629",
+            "total_exp": "20+ years"
+          }
+        ],
+        "min_amt": "₹5,000/-",
+        "min_amt_multiple": "in multiples of ₹1/-",
+        "monthly_aaum_value": "₹ 3,434.56 Crore",
+        "load": "If redeemed/ switched-out within 3 months from the date of allotment: Nil; For 10% of investments: 1%; If redeemed/ switched-out after 3 months from the date of allotment: Nil",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": "18.41%",
+          "beta": "1.01",
+          "sharpe": "0.54",
+          "information_ratio": {
+            "1 Year": "1.44",
+            "3 Years": "0.59",
+            "5 Years": "0.60"
+          },
+          "gross_port_turnover_ratio": "1.02 Times",
+          "equity_port_turnover_ratio": "0.79 Times",
+          "tracking_error": "NA",
+          "r_squared": "NA",
+          "alpha": "NA",
+          "treynor_ratio": "NA",
+          "sortino_ratio": "NA",
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "NA",
+          "gross_turnover": "NA",
+          "portfolio_beta": "NA",
+          "downside_deviation": "NA",
+          "tracking_difference": "NA",
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

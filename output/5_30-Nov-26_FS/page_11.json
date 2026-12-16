@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_11.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India ELSS Tax Saver Fund",
+        "scheme_launch_date": "20090225",
+        "benchmark_index": [
+          "BSE 500 TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Alok Singh",
+            "managing_fund_since": "20220427",
+            "total_exp": "20+ years"
+          }
+        ],
+        "min_amt": "500",
+        "min_amt_multiple": "500/- thereafter",
+        "monthly_aaum_value": "1416.79",
+        "load": "Nil",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Moderate",
+        "metrics": {
+          "std_dev": "17.85%",
+          "beta": "1.01",
+          "sharpe": "0.30",
+          "information_ratio": {
+            "1 Year": "0.82",
+            "3 Years": "0.03",
+            "5 Years": "0.08",
+            "10 Years": "0.28"
+          },
+          "gross_port_turnover_ratio": "0.67",
+          "equity_port_turnover_ratio": "0.67",
+          "tracking_error": "NA",
+          "r_squared": "NA",
+          "alpha": "NA",
+          "treynor_ratio": "NA",
+          "sortino_ratio": "NA",
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "NA",
+          "gross_turnover": "NA",
+          "portfolio_beta": "NA",
+          "downside_deviation": "NA",
+          "tracking_difference": "NA",
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

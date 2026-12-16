@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_30.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Manufacturing Fund",
+        "scheme_launch_date": "20241011",
+        "benchmark_index": [
+          "Nifty India Manufacturing Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Mahesh Bendre",
+            "managing_fund_since": "20241011",
+            "total_exp": "20+ years"
+          }
+        ],
+        "min_amt": "5000/-",
+        "min_amt_multiple": "1 thereafter",
+        "monthly_aaum_value": "757.11 Cr",
+        "load": "If units of the Scheme are redeemed / switched-out within 90 days from the date of allotment: a) Upto 12% of the units: No exit load will be levied b) Above 12% of the units: exit load of 1% will be levied If units of the Scheme are redeemed / switched-out after 90 days from the date of allotment: No exit load will be levied.",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": 22.36,
+          "beta": 1.08,
+          "sharpe": 0.16,
+          "information_ratio": {
+            "Regular": 0.66,
+            "Direct": 0.84
+          },
+          "gross_port_turnover_ratio": 1.4,
+          "equity_port_turnover_ratio": 1.4,
+          "tracking_error": "NA",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": "NA",
+          "yield": "NA"
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

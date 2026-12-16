@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_82.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Nifty Midcap 100 ETF",
+        "scheme_launch_date": "20240214",
+        "benchmark_index": [
+          "Nifty Midcap 100 - TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Nikhil Kapoor",
+            "managing_fund_since": "20260407",
+            "total_exp": "15 years"
+          },
+          {
+            "name": "Mr. Sasikant Aravamuthan",
+            "managing_fund_since": "20260701",
+            "total_exp": "20 years"
+          }
+        ],
+        "min_amt": "200000",
+        "min_amt_multiple": "INR 25 Cr",
+        "monthly_aaum_value": "648.76",
+        "load": "Nil",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": 0.26,
+          "equity_port_turnover_ratio": 0.26,
+          "tracking_error": 0.35,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": -0.56,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

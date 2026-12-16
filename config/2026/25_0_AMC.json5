@@ -2,7 +2,7 @@
   AMC_NAME: "Lic Mutual Fund",
   MAIN_MAP: { select: true, map: true, special: true },
   IMP_DATA: {
-    amc_name: "LIC Mutual Fund Asset Management Limited",
+    amc_name: "LIC Mutual Fund Asset Management Ltd.",
     mutual_fund_name: "LIC Mutual Fund",
   },
   PARAMS: {
@@ -12,8 +12,8 @@
       bbox: [0, 0, 585, 45],
     },
     clip_bbox: [
-      [0, 90, 195, 820],
-      [435, 205, 605, 655],
+      [5, 110, 180, 815],
+      [422.13, 115.83, 604.03, 807.3],
     ],
     line_x: 210.0,
     data: {
@@ -39,12 +39,11 @@
     min_amt: "([\\d,]+).*?([\\d,]+)",
     scheme: [
       "Fund\\s+Details?",
+      "Date\\s+[Oo]f\\s+Inception:?",
+      "Benchmark\\s+Name:?",
       "NAV\\s+[Aa]s\\s+[Oo]n",
-      "Date\\s+[Oo]f\\s+[iI]nception",
-      "Benchmark\\s+[nN]ame",
-      "NAV\\s+[Aa]s\\s+[Oo]n",
-      "AUM\\s*\\:?(?:as\\s*on)?",
-      "AAUM\\s*\\:?(?:as\\s*on)?",
+      "\\bAUM\\s*\\:?(?:as\\s*on)?",
+      "\\bAAUM\\s*\\:?(?:as\\s*on)?",
       "Fund\\s+Manager\\s+[Dd]etails",
       "Minimum\\s+[iI]nvestment",
       "Lump\\s+[Ss]um\\s+(?:[Aa]mount)?",
@@ -55,7 +54,7 @@
       "Benchmark\\s+[rR]iskometer",
       "EOL",
     ],
-    metrics: "(R2|Equity\\s+Turnover|Gross\\s+(?:Exposure)?\\s+Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking Error\\s*(?:Regular)?|Modified\\s*Duration|YTM\\D*|Yield\\s*[Tt]o\\s*Maturity|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\D*)\\s*[\\:\\-]?\\s*(\\(?\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?\\s*\\)?\\s*[\\:\\-]?\\s*-?\\d+\\.?\\d+\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?)",
+    metrics: "(R2|Equity\\s+Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking Error\\s*(?:Regular)?|Modified\\s*Duration|YTM\\D*|Yield\\s*[Tt]o\\s*Maturity|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio\\D*)\\s*[\\:\\-]?\\s*(\\(?\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?\\s*\\)?\\s*[\\:\\-]?\\s*-?\\d+\\.?\\d+\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?)",
     manager: {
       name: "(?:Mr.|Mrs.|Ms.|M .)\\s+([A-Za-z]+\\s*[A-Za-z]+)",
       exp: "(\\d+.?\\d*\\+?\\s*years?)",

@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_14.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Multi Cap Fund",
+        "scheme_launch_date": null,
+        "benchmark_index": [],
+        "fund_manager": [
+          {
+            "name": "Mr. Nitin Gosar",
+            "managing_fund_since": null,
+            "total_exp": null
+          }
+        ],
+        "min_amt": null,
+        "min_amt_multiple": null,
+        "monthly_aaum_value": null,
+        "load": null,
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

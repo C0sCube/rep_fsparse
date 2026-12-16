@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_26.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Focused Fund",
+        "scheme_launch_date": "20171117",
+        "benchmark_index": [
+          "Nifty 500 TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Mahesh Bendre",
+            "managing_fund_since": "20260407",
+            "total_exp": "20+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "172.96",
+        "load": "Nil, if units of scheme are redeemed or switched out after 12 months from the date of allotment.",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": 16.31,
+          "beta": 0.88,
+          "sharpe": 0.23,
+          "information_ratio": {
+            "Regular": 0.02,
+            "Direct": 0.21
+          },
+          "gross_port_turnover_ratio": 1.98,
+          "equity_port_turnover_ratio": 1.98,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

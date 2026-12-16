@@ -2,7 +2,7 @@
   AMC_NAME: "Icici Prudential Mutual Fund",
   MAIN_MAP: { select: true, map: true, special: true },
   IMP_DATA: {
-    amc_name: "ICICI Prudential Asset Management Company Limited",
+    amc_name: "ICICI Prudential Asset Management Company Ltd.",
     mutual_fund_name: "ICICI Prudential Mutual Fund",
   },
   PARAMS: {

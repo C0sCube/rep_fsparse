@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_9.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Small Cap Fund",
+        "scheme_launch_date": "20181219",
+        "benchmark_index": [
+          "NIFTY Smallcap 250",
+          "TRI (Tier 1)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Alok Singh",
+            "managing_fund_since": "20241001",
+            "total_exp": "20+ years"
+          },
+          {
+            "name": "Mr. Nav Bhardwaj",
+            "managing_fund_since": "20250714",
+            "total_exp": "18+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1/-",
+        "monthly_aaum_value": null,
+        "load": "If redeemed/ switched-out within 3 months from the date of allotment: For 10% of investments: Nil; For remaining investments:1% If redeemed/ switched-out after 3 months from the date of allotment: Nil",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Moderate",
+        "metrics": {
+          "std_dev": "22.16%",
+          "beta": "0.96",
+          "sharpe": "0.46",
+          "information_ratio": {
+            "1 Year": "2.52",
+            "3 Years": "0.68",
+            "5 Years": "0.39"
+          },
+          "gross_port_turnover_ratio": "0.83 Times",
+          "equity_port_turnover_ratio": "0.56 Times",
+          "tracking_error": "NA",
+          "r_squared": "NA",
+          "alpha": "NA",
+          "treynor_ratio": "NA",
+          "sortino_ratio": "NA",
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "0.56 Times",
+          "gross_turnover": "0.83 Times",
+          "portfolio_beta": "NA",
+          "downside_deviation": "NA",
+          "tracking_difference": "NA",
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

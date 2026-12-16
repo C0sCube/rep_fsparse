@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_36.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Banking & Financial Services Fund",
+        "scheme_launch_date": "20150327",
+        "benchmark_index": [
+          "Nifty Financial Services TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Sudhanshu Asthana",
+            "managing_fund_since": "20260407",
+            "total_exp": "26+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "270.97",
+        "load": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 90 days from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 90 days from the date of allotment of units. Nil, if redeemed or switched out after completion of 90 days from the date of allotment of units.",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": 18.61,
+          "beta": 0.92,
+          "sharpe": 0.16,
+          "information_ratio": {
+            "Regular": -1.14,
+            "Direct": -0.95
+          },
+          "gross_port_turnover_ratio": 0.75,
+          "equity_port_turnover_ratio": 0.75,
+          "tracking_error": {
+            "1 Year": "NA",
+            "3 Years": "NA",
+            "5 Years": "NA",
+            "Since Inception": "NA"
+          },
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

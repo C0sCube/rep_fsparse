@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_48.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Conservative Hybrid Fund",
+        "scheme_launch_date": "19980601",
+        "benchmark_index": [
+          "Crisil Hybrid 85 + 15 - Conservative Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Siddharth Panjwani (Equity & Arbitrage)",
+            "managing_fund_since": "20260701",
+            "total_exp": "20+ years"
+          },
+          {
+            "name": "Mr. Pratik Shroff (Debt)",
+            "managing_fund_since": "20230926",
+            "total_exp": "19+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "45750000000",
+        "load": "12% of the units allotted shall be redeemed or switched out without any exit load, on or before completion of 90 days from the date of allotment of units. 1% on remaining units if redeemed or switched out on or before completion of 90 days from the date of allotment of units. Nil, if redeemed or switched out after completion of 90 days from the date of allotment of units.",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "Moderately High",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": 0.61,
+          "equity_port_turnover_ratio": 0.21,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": 3.52,
+          "macaulay_duration": 2.97,
+          "mod_duration": 2.86,
+          "ytm": 7.11,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

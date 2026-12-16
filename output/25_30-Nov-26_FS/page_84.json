@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_84.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Nifty 8-13 yr G-Sec ETF",
+        "scheme_launch_date": "20141224",
+        "benchmark_index": [
+          "Nifty 8-13 yr G-Sec Index",
+          "Nifty 8-13 yr G-Sec Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Pratik Shroff",
+            "managing_fund_since": "20230926",
+            "total_exp": "19+ years"
+          },
+          {
+            "name": "Mr. Rahul Singh",
+            "managing_fund_since": "20251001",
+            "total_exp": "22+ years"
+          }
+        ],
+        "min_amt": null,
+        "min_amt_multiple": null,
+        "monthly_aaum_value": null,
+        "load": "Nil",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "Moderate",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": 0.29,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": 9.3,
+          "macaulay_duration": 7.02,
+          "mod_duration": 6.77,
+          "ytm": 7.42,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": -0.17,
+          "yield": 7.42
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

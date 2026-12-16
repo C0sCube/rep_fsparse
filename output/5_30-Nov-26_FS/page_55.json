@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_55.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Money Market Fund",
+        "scheme_launch_date": "20250204",
+        "benchmark_index": [
+          "CRISIL Money Market A-1 Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Mithraem Bharucha",
+            "managing_fund_since": "20250204",
+            "total_exp": "15+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1/-",
+        "monthly_aaum_value": "287.60",
+        "load": "Nil",
+        "riskometer": "Low to Moderate",
+        "riskometer_benchmark": "Low to Moderate",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "0.26",
+          "macaulay_duration": "0.26",
+          "mod_duration": "0.26",
+          "ytm": "7.72",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

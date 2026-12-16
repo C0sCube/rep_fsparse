@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_56.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Overnight Fund",
+        "scheme_launch_date": "20190718",
+        "benchmark_index": [
+          "NIFTY 1D Rate Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Rahul Singh",
+            "managing_fund_since": "20190718",
+            "total_exp": "22+ years"
+          },
+          {
+            "name": "Mr. Aakash Dhulia",
+            "managing_fund_since": "20250901",
+            "total_exp": "9+ years"
+          }
+        ],
+        "min_amt": "5000/-",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "987.54 Cr",
+        "load": "Nil",
+        "riskometer": "Low",
+        "riskometer_benchmark": "Low",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "1.90",
+          "macaulay_duration": "1.90",
+          "mod_duration": "1.90",
+          "ytm": "5.73",
+          "duration": "1.90",
+          "effective_duration": "1.90",
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "5.73"
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

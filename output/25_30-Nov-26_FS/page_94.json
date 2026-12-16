@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_94.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Gold ETF Fund of Fund",
+        "scheme_launch_date": "20120814",
+        "benchmark_index": [
+          "Domestic Price of Gold",
+          "Domestic Price of Gold"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Sumit Bhatnagar",
+            "managing_fund_since": "20240601",
+            "total_exp": "25 years"
+          },
+          {
+            "name": "Mr. Sasikant Aravamuthan",
+            "managing_fund_since": "20260701",
+            "total_exp": "20 years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "759.50",
+        "load": "1% for exit (redemption / switchout / transfer / SWP) within 15 days from the date of allotment. NIL, if units of scheme are redeemed or switched out after 15 days from the date of allotment.",
+        "riskometer": "High",
+        "riskometer_benchmark": "High",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "extraction_schema": {
+    "main_scheme_name": {
+      "type": "string",
+      "description": "Complete mutual fund scheme name"
+    },
+    "scheme_launch_date": {
+      "type": "date",
+      "description": "Date of inception or allotment"
+    },
+    "benchmark_index": {
+      "type": "array",
+      "description": "Benchmark index names"
+    },
+    "fund_manager": {
+      "type": "array",
+      "fields": {
+        "name": "Fund manager name",
+        "managing_fund_since": "Date managing this scheme",
+        "total_exp": "Total professional experience"
+      }
+    },
+    "min_amt": {
+      "type": "string",
+      "description": "Minimum initial lump sum investment"
+    },
+    "min_amt_multiple": {
+      "type": "string",
+      "description": "Investment amount multiple"
+    },
+    "monthly_aaum_value": {
+      "type": "string",
+      "description": "Monthly average assets under management"
+    },
+    "load": {
+      "type": "string",
+      "description": "Complete exit load conditions in one sentence"
+    },
+    "riskometer": {
+      "type": "string",
+      "description": "Scheme riskometer level"
+    },
+    "riskometer_benchmark": {
+      "type": "string",
+      "description": "Benchmark riskometer level"
+    },
+    "metrics": {
+      "type": "object",
+      "description": "Extract visible quantitative measures",
+      "fields": [
+        "std_dev",
+        "beta",
+        "sharpe",
+        "information_ratio",
+        "gross_port_turnover_ratio",
+        "equity_port_turnover_ratio",
+        "tracking_error",
+        "r_squared",
+        "alpha",
+        "treynor_ratio",
+        "sortino_ratio",
+        "avg_maturity",
+        "macaulay_duration",
+        "mod_duration",
+        "ytm",
+        "duration",
+        "effective_duration",
+        "equity_turnover",
+        "gross_turnover",
+        "portfolio_beta",
+        "downside_deviation",
+        "tracking_difference",
+        "yield"
+      ]
+    }
+  }
+}

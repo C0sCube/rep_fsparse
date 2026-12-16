@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_64.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Ultra Short to Short Term Fund (Erstwhile LIC MF Low Duration Fund)",
+        "scheme_launch_date": "20030609",
+        "benchmark_index": [
+          "CRISIL Low Duration Debt A-I Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Rahul Singh",
+            "managing_fund_since": "20150907",
+            "total_exp": "22+ years"
+          },
+          {
+            "name": "Mr. Pratik Shroff",
+            "managing_fund_since": "20251001",
+            "total_exp": "19+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "1721.56",
+        "load": "Nil",
+        "riskometer": "Low to Moderate",
+        "riskometer_benchmark": "Low to Moderate",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "252.18",
+          "macaulay_duration": "247.43",
+          "mod_duration": "235.76",
+          "ytm": "7.87",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}

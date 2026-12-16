@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_49.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Short Term Fund",
+        "scheme_launch_date": "20081218",
+        "benchmark_index": [
+          "CRISIL Short Duration Debt A-II Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Mithraam Bharucha",
+            "managing_fund_since": "20210817",
+            "total_exp": "15+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_value": "253.64",
+        "load": "Nil",
+        "riskometer": "moderate",
+        "riskometer_benchmark": "low to moderate",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "2.99",
+          "macaulay_duration": "2.39",
+          "mod_duration": "2.28",
+          "ytm": "8.04",
+          "duration": "8.73",
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "8.04"
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

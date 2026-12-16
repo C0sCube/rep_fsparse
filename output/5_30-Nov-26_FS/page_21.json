@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_21.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Large & Mid Cap Fund",
+        "scheme_launch_date": "20081021",
+        "benchmark_index": [
+          "BSE 250 LargeMidCap",
+          "TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Nitin Gosar",
+            "managing_fund_since": "20220727",
+            "total_exp": "16+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1/-",
+        "monthly_aaum_value": "555.25",
+        "load": "If redeemed/ switched-out within 3 months from the date of allotment: For 10% of investments: Nil; For remaining investments:1%; If redeemed/ switched-out after 3 months from the date of allotment: Nil",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "metrics": {
+          "std_dev": "16.48%",
+          "beta": "0.98",
+          "sharpe": "0.43",
+          "information_ratio": {
+            "1 Year": "1.16",
+            "3 Years": "0.25",
+            "5 Years": "0.23",
+            "10 Years": "-0.14"
+          },
+          "gross_port_turnover_ratio": "0.65",
+          "equity_port_turnover_ratio": "0.65",
+          "tracking_error": "NA",
+          "r_squared": "NA",
+          "alpha": "NA",
+          "treynor_ratio": "NA",
+          "sortino_ratio": "NA",
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "0.65",
+          "gross_turnover": "0.65",
+          "portfolio_beta": "0.98",
+          "downside_deviation": "NA",
+          "tracking_difference": "NA",
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

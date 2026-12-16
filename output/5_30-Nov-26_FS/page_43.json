@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_43.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Arbitrage Fund",
+        "scheme_launch_date": "20180618",
+        "benchmark_index": [
+          "NIFTY 50 Arbitrage Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Nilesh Jethani",
+            "managing_fund_since": "20250414",
+            "total_exp": "09+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1/-",
+        "monthly_aaum_value": "128.85",
+        "load": "Any Redemption/Switch out - would be subject to an exit load of 0.50%, if the units are redeemed/switched out within 15 days from the date of allotment of units. If the units are redeemed/ switched out after 15 days from the date of allotment of units - \"NIL\"",
+        "riskometer": "Low",
+        "riskometer_benchmark": "Low",
+        "metrics": {
+          "std_dev": "0.52%",
+          "beta": "0.64",
+          "sharpe": "1.29",
+          "information_ratio": "NA",
+          "gross_port_turnover_ratio": "11.92 Times",
+          "equity_port_turnover_ratio": "1.94 Times",
+          "tracking_error": "NA",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "0.09 Years",
+          "macaulay_duration": "0.09 Years",
+          "mod_duration": "0.09 Years",
+          "ytm": "6.74%",
+          "duration": "0.09 Years",
+          "effective_duration": null,
+          "equity_turnover": "1.94 Times",
+          "gross_turnover": "11.92 Times",
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": "NA",
+          "yield": null
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

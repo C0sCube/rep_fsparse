@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "document_name": "5_30-Nov-26_FS.pdf",
+    "source_image": "page_40.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "Bank of India Conservative Hybrid Fund",
+        "scheme_launch_date": "20090318",
+        "benchmark_index": [
+          "CRISIL Hybrid 85 + 15 - Conservative Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Alok Singh",
+            "managing_fund_since": "20090318",
+            "total_exp": "20+ years"
+          }
+        ],
+        "min_amt": "5000",
+        "min_amt_multiple": "1/-",
+        "monthly_aaum_value": "70.59",
+        "load": "If redeemed/switched-out within 3 months from the date of allotment: Nil; For 10% of investments: Nil; For remaining investments:1%; If redeemed/switched-out after 3 months from the date of allotment: Nil",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "Moderately High",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": "NA",
+          "gross_port_turnover_ratio": "NA",
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": "NA",
+          "r_squared": "NA",
+          "alpha": "NA",
+          "treynor_ratio": "NA",
+          "sortino_ratio": "NA",
+          "avg_maturity": "2.41",
+          "macaulay_duration": "1.98",
+          "mod_duration": "1.89",
+          "ytm": "7.67",
+          "duration": "1.98",
+          "effective_duration": "1.89",
+          "equity_turnover": "NA",
+          "gross_turnover": "NA",
+          "portfolio_beta": "NA",
+          "downside_deviation": "NA",
+          "tracking_difference": "NA",
+          "yield": "7.67"
+        },
+        "amc_name": "Bank Of India Investment Managers Pvt Ltd.",
+        "mutual_fund_name": "Bank of India Mutual Fund"
+      }
+    }
+  ]
+}

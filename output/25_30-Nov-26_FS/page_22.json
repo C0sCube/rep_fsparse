@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "document_name": "25_30-Nov-26_FS.pdf",
+    "source_image": "page_22.jpg",
+    "process_date": "20261215"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "LIC MF Dividend Yield Fund",
+        "scheme_launch_date": "20181221",
+        "benchmark_index": [
+          "Nifty 500 TRI"
+        ],
+        "fund_manager": [
+          {
+            "name": "Mr. Sumit Bhatnagar",
+            "managing_fund_since": "20260901",
+            "total_exp": "20+ years"
+          }
+        ],
+        "min_amt": "₹ 5000/-",
+        "min_amt_multiple": "₹ 1 thereafter",
+        "monthly_aaum_value": "₹ 761.88 Cr",
+        "load": "Nil, if units of the Scheme are redeemed or switched out up to 12% of the units (the limit) within 12 months from the date of allotment. 1% of the applicable NAV, if units of the scheme are redeemed or switched out in excess of the limit within 12 months from the date of allotment. Nil, if units of scheme are redeemed or switched out after 12 months from the date of allotment.",
+        "riskometer": "Very High",
+        "riskometer_benchmark": "Very High",
+        "metrics": {
+          "std_dev": 18.68,
+          "beta": 1.05,
+          "sharpe": 0.61,
+          "information_ratio": {
+            "Regular": 0.77,
+            "Direct": 1.08
+          },
+          "gross_port_turnover_ratio": 0.65,
+          "equity_port_turnover_ratio": 0.65,
+          "tracking_error": "NA",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": "NA",
+          "yield": null
+        },
+        "amc_name": "LIC Mutual Fund Asset Management Ltd.",
+        "mutual_fund_name": "LIC Mutual Fund"
+      }
+    }
+  ]
+}
