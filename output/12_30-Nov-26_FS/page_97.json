@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_97.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Arbitrage Fund",
+        "scheme_launch_date": "20070723",
+        "benchmark_index": [
+          "NIFTY 50 Arbitrage Index (Total Returns Index)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Arun Agarwal (Arbitrage Assets)",
+            "managing_fund_since": "20200824",
+            "total_exp": "Over 28 years"
+          },
+          {
+            "name": "Nandita Meneses (Arbitrage Assets)",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Anil Bamboli (Debt Assets)",
+            "managing_fund_since": "20220101",
+            "total_exp": "Over 31 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "2618089",
+        "load": "In respect of each purchase / switch-in of Units, an Exit load of 0.25% is payable if Units are redeemed / switched-out within 15 days from the date of allotment of units. No Exit Load is payable if Units are redeemed/switched-out after 15 days from the date of allotment.",
+        "riskometer": "low",
+        "riskometer_benchmark": "low",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "1082.62%",
+          "equity_port_turnover_ratio": "245.25%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "73 Days",
+          "macaulay_duration": "72 Days",
+          "mod_duration": "67 Days",
+          "ytm": "7.56%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

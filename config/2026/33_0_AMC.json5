@@ -2,7 +2,7 @@
   AMC_NAME: "Nippon India Mutual Fund",
   MAIN_MAP: { select: true, map: true, special: true },
   IMP_DATA: {
-    amc_name: "Nippon Life India Asset Management Limited",
+    amc_name: "Nippon Life India Asset Management Ltd.",
     mutual_fund_name: "Nippon India Mutual Fund",
   },
   PARAMS: {
@@ -44,10 +44,10 @@
     aum: "([\\d,.]+\\s+Cr\\.?)",
     scheme: [
       "Fund\\s+Details?",
-      "NAV\\s+[Aa]s\\s+[Oo]n",
-      "AUM:?",
-      "AAUM:?",
-      "Name\\s*[Oo]f\\s*Fund\\s+Managers",
+      "NAV\\s*[Aa]s\\s+[Oo]n",
+      "\\bAUM:?",
+      "\\bAAUM:?",
+      "Fund\\s*[mM]anager\\s*[dD]etails?",
       "Minimum\\s+[iI]nvestment",
       "Lumpsum\\s*Amount",
       "(Systematic\\s+[iI]nvestment\\s+[pP]lan|SIP)\\s*(?:Amount)?",
@@ -112,14 +112,14 @@
     benchmark_index: ".*fund_details$",
     scheme_launch_date: ".*fund_details$",
     "monthly_aaum":".*aaum$",
-    fund_manager:".*fund_manager",
+    fund_manager:".*fund_?manager_?details",
     min_amt:".*lumpsum_amount$",
     min_addl_amt:".*sip_amount$"
   },
   PROMOTE_KEYS: {},
   SPECIAL_FUNCTIONS: {
-    // scheme_launch_date: "_update_date_data",
-    // benchmark_index: "_update_benchmark_data",
+    scheme_launch_date: "_update_date_data",
+    benchmark_index: "_update_benchmark_data",
     fund_manager:"_update_manager_data"
   },
   Z_MUTUAL_FUND_DATA: {},

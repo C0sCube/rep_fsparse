@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_45.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Manufacturing Fund",
+        "scheme_launch_date": "20240516",
+        "benchmark_index": [
+          "NIFTY India Manufacturing Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Rakesh Sethia",
+            "managing_fund_since": "20240516",
+            "total_exp": "Over 18 years"
+          },
+          {
+            "name": "Bhagyesh Kagalkar (Gold/Silver Instruments)",
+            "managing_fund_since": "20260826",
+            "total_exp": "Over 32 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹10,402.67Cr.",
+        "load": "In respect of each purchase/switch-in of units, an Exit load of 1% is payable if units are redeemed/switched-out within 1 month from the date of allotment. No Exit Load is payable if units are redeemed / switched-out after 1 month from the date of allotment. In respect of Systematic Transactions such as SIP, STPS etc., Exit Load, if any, prevailing on the date of registration / enrolment shall be levied.",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": {
+            "Regular": 0.49,
+            "Direct": 0.73
+          },
+          "gross_port_turnover_ratio": "21.95%",
+          "equity_port_turnover_ratio": "21.70%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

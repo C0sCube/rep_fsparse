@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "document_name": "122_30-Nov-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "ASK Asset Management Pvt Ltd.",
+        "benchmark_index": [
+          "CRISIL Liquid Debt A-I Name:"
+        ],
+        "field_location": [
+          {
+            "amc_name": "3",
+            "benchmark_index": "3",
+            "count": 1,
+            "fund_manager_managing_fund_since": "3",
+            "fund_manager_name": "3",
+            "fund_manager_qualification": "3",
+            "fund_manager_total_exp": "3",
+            "load_exit": "3",
+            "main_scheme_name": "3",
+            "metrics_annualized_portfolio_yield": "3",
+            "metrics_avg_maturity": "3",
+            "metrics_macaulay": "3",
+            "metrics_mod_duration": "3",
+            "metrics_port_turnover_ratio": "3",
+            "metrics_ytm": "3",
+            "min_addl_amt": "3",
+            "min_addl_amt_multiple": "3",
+            "min_amt": "3",
+            "min_amt_multiple": "3",
+            "monthly_aaum_date": "3",
+            "mutual_fund_name": "3",
+            "riskometer": "3",
+            "riskometer_benchmark": "3",
+            "scheme_launch_date": "3"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "01 September 2026",
+            "name": "Dinesh Ahuja",
+            "qualification": "",
+            "total_exp": "27 Years"
+          },
+          {
+            "managing_fund_since": "01 September 2026",
+            "name": "Yash Sanghvi",
+            "qualification": "",
+            "total_exp": "08 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Investor exit upon Exit load as a % of subscription redemption proceeds Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 onwards 0.0000% Ideal Investment Horizon - 7 days + Base"
+          }
+        ],
+        "main_scheme_name": "ASK LIQUID FUND",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.13%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.1"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.1"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.1"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          },
+          {
+            "name": "ytm",
+            "value": ": 7.13"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "mutual_fund_name": "ASK Mutual Fund",
+        "page_number": "3",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260901"
+      }
+    }
+  ]
+}

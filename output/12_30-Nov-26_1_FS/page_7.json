@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_1_FS.pdf",
+    "source_image": "page_7.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Nifty 50 Index Fund",
+        "scheme_launch_date": "20020717",
+        "benchmark_index": [
+          "Nifty 50 Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Meneses",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20200824",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "Rs. 100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹24,772.99Cr.",
+        "load": "In respect of each purchase / switch-in of Units, an Exit Load of 0.25% is payable if Units are redeemed / switched-out within 3 days from the date of allotment. No Exit load is payable if units are redeemed / switched-out after 3 days from the date of allotment",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "6.07%",
+          "equity_port_turnover_ratio": "6.07%",
+          "tracking_error": "0.02%",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity - convert days, months to years": null,
+          "macaulay_duration - convert days, months to years": null,
+          "mod_duration - convert days, months to years": null,
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "6.07%",
+          "gross_turnover": "6.07%",
+          "portfolio_beta": "NA",
+          "downside_deviation": null,
+          "tracking_difference": "-0.28, -0.44",
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund"
+      }
+    }
+  ]
+}

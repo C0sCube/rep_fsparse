@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_71.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Children's Fund",
+        "scheme_launch_date": "20010203",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 65:35 Index (Total Returns Index)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Chirag Setalvad (Equity Portfolio)",
+            "managing_fund_since": "20070402",
+            "total_exp": "Over 29 years"
+          },
+          {
+            "name": "Anil Bamboli (Debt Portfolio)",
+            "managing_fund_since": "20221006",
+            "total_exp": "Over 31 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "1073884",
+        "load": "(i) For existing investments by investors including SIP/ SWAP (SWP) registrations, etc. (until May 22, 2018) In respect of units subject to lock-in period: Nil In respect of units not subject to lock-in period:- In respect of each purchase/ Switch-in of units, an exit load of 3% is payable if units are redeemed / switched-out within 1 year from the date of allotment. In respect of each purchase/ Switch-in of units, an exit load of 2% is payable if units are redeemed / switched-out between 1st and 2nd year of the date of allotment. In respect of each purchase/ Switch-in of units, an exit load of 1% is payable if units are redeemed / switched-out between 2nd and 3rd year of the date of allotment. No exit load is payable, if units are redeemed / switched-out after 3rd year from the date of allotment. (ii) Fresh investments by investors including SIP/ SWAP (SWP) registrations, etc (effective May 23, 2018): NIL",
+        "riskometer": "The risk of the benchmark is high",
+        "riskometer_benchmark": "Benchmark and Scheme Riskometer as on November 30, 2026",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "11.01%",
+          "equity_port_turnover_ratio": "11.01%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "7.06 Years",
+          "macaulay_duration": "4.81 Years",
+          "mod_duration": "4.56 Years",
+          "ytm": "7.81%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

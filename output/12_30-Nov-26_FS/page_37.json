@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_37.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Housing Opportunities Fund",
+        "scheme_launch_date": "20171206",
+        "benchmark_index": [
+          "Nifty Housing Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Ashish Shah",
+            "managing_fund_since": "20260911",
+            "total_exp": "Over 20 years"
+          },
+          {
+            "name": "Bhagyesh Kagalkar (Gold/Silver Instruments)",
+            "managing_fund_since": "20260826",
+            "total_exp": "Over 32 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹1,144.91Cr.",
+        "load": "(Applicable only for units allotted after conversion of scheme into open-ended scheme i.e. on or after January 19, 2021) • In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 30 days from the date of allotment. • No Exit Load is payable if Units are redeemed / switched-out after 30 days from the date of allotment. Note: To clarify, Unitholders who acquired units on or before January 18, 2021, will not be charged exit load in respect of those units. In respect of Systematic Transactions such as SIP, STPsetc., Exit Load, if any, prevailing on the date of registration / enrolment shall be levied.",
+        "riskometer": "The risk of the benchmark is very high",
+        "riskometer_benchmark": "Benchmark and Scheme Riskometer as on November 30, 2026",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "19.17%",
+          "equity_port_turnover_ratio": "19.17%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "19.17%",
+          "gross_turnover": "19.17%",
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

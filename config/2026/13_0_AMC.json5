@@ -6,7 +6,7 @@
     special: true,
   },
   IMP_DATA: {
-    amc_name: "HSBC Asset Management (India) Private Limited",
+    amc_name: "HSBC Asset Management (India) Pvt Ltd.",
     mutual_fund_name: "HSBC Mutual Fund",
   },
   PARAMS: {
@@ -60,7 +60,7 @@
     aum: "\\D+([\\d,.]+\\s*cr)",
     metrics: "(R2|Equity\\s+Turnover|Gross\\s+(?:Exposure)?\\s+Turnover|Average\\s*Maturity|Macaulay\\s*Duration|Tracking Error\\s*(?:Regular)?|Modified\\s*Duration|YTM\\D*|Yield\\s*[Tt]o\\s*Maturity|Portfolio\\s*Turnover\\s*Ratio|Standard\\s*Deviation|Beta|Sharpe\\s*Ratio|Tracking\\s*Error\\s*Direct|Information\\s*Ratio)\\s*[\\:\\-]?\\s*(\\(?\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?\\s*\\)?\\s*[\\:\\-]?\\s*-?\\d+\\.?\\d+\\s*(?:[Yy]ears?|[Mm]onths?|[Dd]ays?|%|[Tt]imes?)?)",
     manager: {
-      name: "(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+)\\s+",
+      name: "(?:Mrs?|Ms)\\.?\\s+([A-Za-z\\.]+\\s*(?:Chaturvedi|S\\.?\\s+Parikh|Sahai|Chhabria|Nair|Asif\\s+Rizvi|Totla|Iyer|Ramanathan|.+?Sahai|.+?Bhupal|.+?Banka|.+?Ayathan)?)\\s+",
       exp: "(?<=\\s)\\d{1,2}\\s+[Yy]rs?(?=\\s)",
       since: "([A-Za-z]{3}\\s*\\-\\s*\\d{4})",
     },
@@ -75,7 +75,7 @@
       "_extract_generic_data",
       "metrics",
     ],
-    ".*aaum": ["_extract_generic_data", "aum"],
+    ".*aaum$": ["_extract_generic_data", "aum"],
   },
   TERTIARY_PATTERN_TO_FUNCTION: {},
   SELECTKEYS: [

@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_1_FS.pdf",
+    "source_image": "page_25.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Nifty LargeMidcap 250 Index Fund",
+        "scheme_launch_date": "20241009",
+        "benchmark_index": [
+          "Nifty LargeMidcap 250 Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Meneses",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20241009",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "49890",
+        "load": "Nil",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "21.50%",
+          "equity_port_turnover_ratio": "21.50%",
+          "tracking_error": "0.04%",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity - convert days, months to years": null,
+          "macaulay_duration - convert days, months to years": null,
+          "mod_duration - convert days, months to years": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": "21.50%",
+          "gross_turnover": "21.50%",
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": "-0.29",
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund"
+      }
+    }
+  ]
+}

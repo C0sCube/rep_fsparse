@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_56.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Equity Savings Fund",
+        "scheme_launch_date": "20040917",
+        "benchmark_index": [
+          "NIFTY Equity Savings Index (Total Returns Index)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Anand Laddha (Equity Assets)",
+            "managing_fund_since": "20260911",
+            "total_exp": "Over 22 years"
+          },
+          {
+            "name": "Anil Bamboli (Debt Portfolio)",
+            "managing_fund_since": "20040917",
+            "total_exp": "Over 31 years"
+          },
+          {
+            "name": "Arun Agarwal (Arbitrage Assets)",
+            "managing_fund_since": "20240824",
+            "total_exp": "Over 28 years"
+          },
+          {
+            "name": "Nandita Menenez (Arbitrage Assets)",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Bhagyesh Kagalkar (Gold/Silver Instruments)",
+            "managing_fund_since": "20260826",
+            "total_exp": "Over 32 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "560543000000",
+        "load": "In respect of each purchase / switch-in of Units, upto 15% of the units may be redeemed without any exit load from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed / switched-out within 1 month from the date of allotment of units. No Exit Load is payable if Units are redeemed / switched-out after 1 month from the date of allotment",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "Moderate",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "380.86%",
+          "equity_port_turnover_ratio": "37.78%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "3.53 Years",
+          "macaulay_duration": "2.96 Years",
+          "mod_duration": "2.80 Years",
+          "ytm": "8.02%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

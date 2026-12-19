@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_67.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Silver ETF Fund of Fund",
+        "scheme_launch_date": "20221028",
+        "benchmark_index": [
+          "Domestic Prices of physical Silver (derived as per regulatory norms)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Menezes",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20230215",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹3,553.33Cr.",
+        "load": "In respect of each purchase/switch-in of units • an Exit Load of 1% is payable if Units are redeemed/ switched-out within 15 days from the date of allotment • No Exit Load is payable if Units are redeemed/ switched-out on or after 15 days from the date of allotment",
+        "riskometer": "The risk of the benchmark is very high",
+        "riskometer_benchmark": "Benchmark Riskometer",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "NA",
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

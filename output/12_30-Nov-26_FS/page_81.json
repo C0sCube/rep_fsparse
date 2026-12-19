@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_81.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Liquid Fund",
+        "scheme_launch_date": "20001017",
+        "benchmark_index": [
+          "CRISIL Liquid Debt A-I Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Rohan Pillai",
+            "managing_fund_since": "20250101",
+            "total_exp": "Over 8 years"
+          },
+          {
+            "name": "Swapnil Jangam",
+            "managing_fund_since": "20220606",
+            "total_exp": "Over 15 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "5,000",
+        "addl_amt": "100",
+        "addl_amt_multiple": "5,000",
+        "monthly_aaum_value": "77802.69Cr.",
+        "load": "On investments made on or before October 19, 2019: NIL; On investments (including through existing systematic plan registrations) made on or after October 20, 2019, as follows: Day 1 0.0070%, Day 2 0.0065%, Day 3 0.0060%, Day 4 0.0055%, Day 5 0.0050%, Day 6 0.0045%, Day 7 onwards Nil",
+        "riskometer": "low to moderate",
+        "riskometer_benchmark": "low to moderate",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "NA",
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "35 Days",
+          "macaulay_duration": "34 Days",
+          "mod_duration": "32 Days",
+          "ytm": "7.13%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

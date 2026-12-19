@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_1_FS.pdf",
+    "source_image": "page_35.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Nifty Auto Index Fund",
+        "scheme_launch_date": "20260707",
+        "benchmark_index": [
+          "Nifty Auto Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Menezes",
+            "managing_fund_since": "20260707",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20260707",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "Rs. 100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹151.35Cr.",
+        "load": "Nil",
+        "riskometer": "The risk of the scheme is very high",
+        "riskometer_benchmark": "The risk of the benchmark is very high",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": {
+            "Regular": "0.08%",
+            "Direct": "0.09%"
+          },
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity - convert days, months to years": null,
+          "macaulay_duration - convert days, months to years": null,
+          "mod_duration - convert days, months to years": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund"
+      }
+    }
+  ]
+}

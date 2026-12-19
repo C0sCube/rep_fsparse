@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_1_FS.pdf",
+    "source_image": "page_17.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC BSE REITS and Commercial Real Estate Index Fund",
+        "scheme_launch_date": "20260922",
+        "benchmark_index": [
+          "BSE REITS and Commercial Real Estate Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Meneses",
+            "managing_fund_since": "20260922",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20260922",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "Rs. 100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹40.43Cr.",
+        "load": "In respect of each purchase/switch-in of units – an Exit Load of 0.50% is payable if Units are redeemed/ switched out within 3 months from the date of allotment. No Exit Load is payable if Units are redeemed/ switched-out on or after 3 months from the date of allotment. In respect of Systematic Transactions such as SIP, STPS etc., Exit Load, if any, prevailing on the date of registration / enrolment shall be levied. No Exit Load shall be levied on bonus units and on units allotted on reinvestment of IDCW.",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": "0.14%",
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "NA",
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": "0.14%",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity - convert days, months to years": null,
+          "macaulay_duration - convert days, months to years": null,
+          "mod_duration - convert days, months to years": null,
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "NA",
+          "gross_turnover": "NA",
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund"
+      }
+    }
+  ]
+}

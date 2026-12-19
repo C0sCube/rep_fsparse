@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_65.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Gold ETF Fund of Fund",
+        "scheme_launch_date": "20110101",
+        "benchmark_index": [
+          "Domestic Price of Physical Gold"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Menezes",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20230215",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": null,
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹10,865.73Cr.",
+        "load": "In respect of each purchase/switch-in of units • An Exit Load of 1% is payable if Units are redeemed/ switched-out within 15 days from the date of allotment. • No Exit Load is payable if Units are redeemed/ switched-out on or after 15 days from the date of allotment",
+        "riskometer": "The risk of the benchmark is high",
+        "riskometer_benchmark": "Benchmark and Scheme Riskometer as on November 30, 2026",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

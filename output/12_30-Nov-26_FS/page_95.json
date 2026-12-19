@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_95.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Long Term Fund",
+        "scheme_launch_date": "20230120",
+        "benchmark_index": [
+          "NIFTY Long Duration Debt Index - A-III"
+        ],
+        "fund_manager": [
+          {
+            "name": "Anupam Joshi",
+            "managing_fund_since": "20230307",
+            "total_exp": "Over 20 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹2,476.22Cr.",
+        "load": "Nil",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "NIFTY Long Duration Debt Index - A-III",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "27.94 Years",
+          "macaulay_duration": "11.40 Years",
+          "mod_duration": "10.97 Years",
+          "ytm": "7.94%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

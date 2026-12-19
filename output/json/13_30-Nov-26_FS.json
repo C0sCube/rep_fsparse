@@ -1,0 +1,4102 @@
+{
+  "metadata": {
+    "document_name": "13_30-Nov-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 100"
+        ],
+        "field_location": [
+          {
+            "amc_name": "13",
+            "benchmark_index": "13",
+            "count": 45,
+            "fund_manager_managing_fund_since": "13",
+            "fund_manager_name": "13",
+            "fund_manager_qualification": "13",
+            "fund_manager_total_exp": "13",
+            "load_exit": "13",
+            "main_scheme_name": "13",
+            "metrics_beta": "13",
+            "metrics_information_ratio": "13",
+            "metrics_port_turnover_ratio": "13",
+            "metrics_r_squared_ratio": "13",
+            "metrics_sharpe": "13",
+            "metrics_std_dev": "13",
+            "min_addl_amt": "13",
+            "min_addl_amt_multiple": "13",
+            "min_amt": "13",
+            "min_amt_multiple": "13",
+            "monthly_aaum_date": "13",
+            "monthly_aaum_value": "13",
+            "mutual_fund_name": "13",
+            "riskometer": "13",
+            "riskometer_benchmark": "13",
+            "scheme_launch_date": "13"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May-2013",
+            "name": "Neelotpal Yrs May Sahai",
+            "qualification": "",
+            "total_exp": "31 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Large Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.90"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.66"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "52"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.94"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.39"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 15.26"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,893.11 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "13",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20021210"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Large Midcap 250"
+        ],
+        "field_location": [
+          {
+            "amc_name": "16",
+            "benchmark_index": "16",
+            "count": 45,
+            "fund_manager_managing_fund_since": "16",
+            "fund_manager_name": "16",
+            "fund_manager_qualification": "16",
+            "fund_manager_total_exp": "16",
+            "load_exit": "16",
+            "main_scheme_name": "16",
+            "metrics_beta": "16",
+            "metrics_information_ratio": "16",
+            "metrics_port_turnover_ratio": "16",
+            "metrics_r_squared_ratio": "16",
+            "metrics_sharpe": "16",
+            "metrics_std_dev": "16",
+            "min_addl_amt": "16",
+            "min_addl_amt_multiple": "16",
+            "min_amt": "16",
+            "min_amt_multiple": "16",
+            "monthly_aaum_date": "16",
+            "monthly_aaum_value": "16",
+            "mutual_fund_name": "16",
+            "riskometer": "16",
+            "riskometer_benchmark": "16",
+            "scheme_launch_date": "16"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Cheenu",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Large & Mid Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.99"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.53"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "150"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.82"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.62"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 19.02"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "6,272.10 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "16",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20190328"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Midcap 150"
+        ],
+        "field_location": [
+          {
+            "amc_name": "20",
+            "benchmark_index": "20",
+            "count": 45,
+            "fund_manager_managing_fund_since": "20",
+            "fund_manager_name": "20",
+            "fund_manager_qualification": "20",
+            "fund_manager_total_exp": "20",
+            "load_exit": "20",
+            "main_scheme_name": "20",
+            "metrics_beta": "20",
+            "metrics_information_ratio": "20",
+            "metrics_port_turnover_ratio": "20",
+            "metrics_r_squared_ratio": "20",
+            "metrics_sharpe": "20",
+            "metrics_std_dev": "20",
+            "min_addl_amt": "20",
+            "min_addl_amt_multiple": "20",
+            "min_amt": "20",
+            "min_amt_multiple": "20",
+            "monthly_aaum_date": "20",
+            "monthly_aaum_value": "20",
+            "mutual_fund_name": "20",
+            "riskometer": "20",
+            "riskometer_benchmark": "20",
+            "scheme_launch_date": "20"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Cheenu",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment - Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment- 1% If units are redeemed or switched out on or after 1 year from the date of allotment - Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Midcap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.00"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.81"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "120"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.87"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.71"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 20.54"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "17,852.24 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "20",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20040809"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "24",
+            "benchmark_index": "24",
+            "count": 45,
+            "fund_manager_managing_fund_since": "24",
+            "fund_manager_name": "24",
+            "fund_manager_qualification": "24",
+            "fund_manager_total_exp": "24",
+            "load_exit": "24",
+            "main_scheme_name": "24",
+            "metrics_beta": "24",
+            "metrics_information_ratio": "24",
+            "metrics_port_turnover_ratio": "24",
+            "metrics_r_squared_ratio": "24",
+            "metrics_sharpe": "24",
+            "metrics_std_dev": "24",
+            "min_addl_amt": "24",
+            "min_addl_amt_multiple": "24",
+            "min_amt": "24",
+            "min_amt_multiple": "24",
+            "monthly_aaum_date": "24",
+            "monthly_aaum_value": "24",
+            "mutual_fund_name": "24",
+            "riskometer": "24",
+            "riskometer_benchmark": "24",
+            "scheme_launch_date": "24"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar-2024",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Flexi Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.01"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.18"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "51"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.90"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.55"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 17.90"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "6,017.27 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "24",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20040224"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 500 Multicap 50:25:25"
+        ],
+        "field_location": [
+          {
+            "amc_name": "28",
+            "benchmark_index": "28",
+            "count": 45,
+            "fund_manager_managing_fund_since": "28",
+            "fund_manager_name": "28",
+            "fund_manager_qualification": "28",
+            "fund_manager_total_exp": "28",
+            "load_exit": "28",
+            "main_scheme_name": "28",
+            "metrics_beta": "28",
+            "metrics_information_ratio": "28",
+            "metrics_port_turnover_ratio": "28",
+            "metrics_r_squared_ratio": "28",
+            "metrics_sharpe": "28",
+            "metrics_std_dev": "28",
+            "min_addl_amt": "28",
+            "min_addl_amt_multiple": "28",
+            "min_amt": "28",
+            "min_amt_multiple": "28",
+            "monthly_aaum_date": "28",
+            "monthly_aaum_value": "28",
+            "mutual_fund_name": "28",
+            "riskometer": "28",
+            "riskometer_benchmark": "28",
+            "scheme_launch_date": "28"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jan-2023",
+            "name": "Venugopal",
+            "qualification": "",
+            "total_exp": "32 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If units redeemed or switched out are upto 10% of the units purchased or switched in within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment 1% If units are redeemed or switched out on or after 1 year from the date of allotment. Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Multi Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.97"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.98"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "51"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.93"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.54"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 17.83"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "6,747.50 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "28",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230130"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Smallcap 250"
+        ],
+        "field_location": [
+          {
+            "amc_name": "32",
+            "benchmark_index": "32",
+            "count": 45,
+            "fund_manager_managing_fund_since": "32",
+            "fund_manager_name": "32",
+            "fund_manager_qualification": "32",
+            "fund_manager_total_exp": "32",
+            "load_exit": "32",
+            "main_scheme_name": "32",
+            "metrics_beta": "32",
+            "metrics_information_ratio": "32",
+            "metrics_port_turnover_ratio": "32",
+            "metrics_r_squared_ratio": "32",
+            "metrics_sharpe": "32",
+            "metrics_std_dev": "32",
+            "min_addl_amt": "32",
+            "min_addl_amt_multiple": "32",
+            "min_amt": "32",
+            "min_amt_multiple": "32",
+            "monthly_aaum_date": "32",
+            "monthly_aaum_value": "32",
+            "mutual_fund_name": "32",
+            "riskometer": "32",
+            "riskometer_benchmark": "32",
+            "scheme_launch_date": "32"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Dec-2019",
+            "name": "Venugopal",
+            "qualification": "",
+            "total_exp": "32 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Small Cap Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.97"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.52"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "34"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.94"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.32"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 22.54"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "18,526.02 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "32",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140512"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "36",
+            "benchmark_index": "36",
+            "count": 45,
+            "fund_manager_managing_fund_since": "36",
+            "fund_manager_name": "36",
+            "fund_manager_qualification": "36",
+            "fund_manager_total_exp": "36",
+            "load_exit": "36",
+            "main_scheme_name": "36",
+            "metrics_beta": "36",
+            "metrics_information_ratio": "36",
+            "metrics_port_turnover_ratio": "36",
+            "metrics_r_squared_ratio": "36",
+            "metrics_sharpe": "36",
+            "metrics_std_dev": "36",
+            "min_addl_amt": "36",
+            "min_addl_amt_multiple": "36",
+            "min_amt": "36",
+            "min_amt_multiple": "36",
+            "monthly_aaum_date": "36",
+            "monthly_aaum_value": "36",
+            "mutual_fund_name": "36",
+            "riskometer": "36",
+            "riskometer_benchmark": "36",
+            "scheme_launch_date": "36"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jul-2020",
+            "name": "Neelotpal Yrs Jul Sahai",
+            "qualification": "",
+            "total_exp": "31 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Focused Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.97"
+          },
+          {
+            "name": "information_ratio",
+            "value": "1.21"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "49"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.87"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.46"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 17.56"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,821.44 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "36",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20200722"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Infrastructure"
+        ],
+        "field_location": [
+          {
+            "amc_name": "39",
+            "benchmark_index": "39",
+            "count": 45,
+            "fund_manager_managing_fund_since": "39",
+            "fund_manager_name": "39",
+            "fund_manager_qualification": "39",
+            "fund_manager_total_exp": "39",
+            "load_exit": "39",
+            "main_scheme_name": "39",
+            "metrics_beta": "39",
+            "metrics_information_ratio": "39",
+            "metrics_port_turnover_ratio": "39",
+            "metrics_r_squared_ratio": "39",
+            "metrics_sharpe": "39",
+            "metrics_std_dev": "39",
+            "min_addl_amt": "39",
+            "min_addl_amt_multiple": "39",
+            "min_amt": "39",
+            "min_amt_multiple": "39",
+            "monthly_aaum_date": "39",
+            "monthly_aaum_value": "39",
+            "mutual_fund_name": "39",
+            "riskometer": "39",
+            "riskometer_benchmark": "39",
+            "scheme_launch_date": "39"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Dec-2019",
+            "name": "Venugopal Yrs Dec Manghat Gautam Bhupal",
+            "qualification": "",
+            "total_exp": "32 Yrs"
+          },
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 90 days from the date of allotment Nil If units redeemed or switched out are over and above the limit within 90 days from the date of allotment 1% If units are redeemed or switched out on or after 90 days from the date of allotment Nil."
+          }
+        ],
+        "main_scheme_name": "HSBC Infrastructure Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.94"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.65"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "26"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.66"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.41"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 21.25"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,345.03 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "39",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20070927"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "42",
+            "benchmark_index": "42",
+            "count": 45,
+            "fund_manager_managing_fund_since": "42",
+            "fund_manager_name": "42",
+            "fund_manager_qualification": "42",
+            "fund_manager_total_exp": "42",
+            "load_exit": "42",
+            "main_scheme_name": "42",
+            "metrics_beta": "42",
+            "metrics_information_ratio": "42",
+            "metrics_port_turnover_ratio": "42",
+            "metrics_r_squared_ratio": "42",
+            "metrics_sharpe": "42",
+            "metrics_std_dev": "42",
+            "min_addl_amt": "42",
+            "min_addl_amt_multiple": "42",
+            "min_amt": "42",
+            "min_amt_multiple": "42",
+            "monthly_aaum_date": "42",
+            "monthly_aaum_value": "42",
+            "mutual_fund_name": "42",
+            "riskometer": "42",
+            "riskometer_benchmark": "42",
+            "scheme_launch_date": "42"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2012",
+            "name": "Venugopal",
+            "qualification": "",
+            "total_exp": "32 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment - Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment - Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Value Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.98"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.32"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "37"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.92"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.52"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 17.24"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "15,473.61 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "42",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20100108"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "46",
+            "benchmark_index": "46",
+            "count": 45,
+            "fund_manager_managing_fund_since": "46",
+            "fund_manager_name": "46",
+            "fund_manager_qualification": "46",
+            "fund_manager_total_exp": "46",
+            "load_exit": "46",
+            "main_scheme_name": "46",
+            "metrics_beta": "46",
+            "metrics_information_ratio": "46",
+            "metrics_port_turnover_ratio": "46",
+            "metrics_r_squared_ratio": "46",
+            "metrics_sharpe": "46",
+            "metrics_std_dev": "46",
+            "min_addl_amt": "46",
+            "min_addl_amt_multiple": "46",
+            "min_amt": "46",
+            "min_amt_multiple": "46",
+            "monthly_aaum_date": "46",
+            "monthly_aaum_value": "46",
+            "mutual_fund_name": "46",
+            "riskometer": "46",
+            "riskometer_benchmark": "46",
+            "scheme_launch_date": "46"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jun-2023",
+            "name": "Gautam Yrs Jun Bhupal",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Business Cycles Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.11"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.42"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "34"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.81"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.46"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 20.88"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,201.07 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "46",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140820"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty India Consumption Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "50",
+            "benchmark_index": "50",
+            "count": 45,
+            "fund_manager_managing_fund_since": "50",
+            "fund_manager_name": "50",
+            "fund_manager_qualification": "50",
+            "fund_manager_total_exp": "50",
+            "load_exit": "50",
+            "main_scheme_name": "50",
+            "metrics_beta": "50",
+            "metrics_information_ratio": "50",
+            "metrics_port_turnover_ratio": "50",
+            "metrics_r_squared_ratio": "50",
+            "metrics_sharpe": "50",
+            "metrics_std_dev": "50",
+            "min_addl_amt": "50",
+            "min_addl_amt_multiple": "50",
+            "min_amt": "50",
+            "min_amt_multiple": "50",
+            "monthly_aaum_date": "50",
+            "monthly_aaum_value": "50",
+            "mutual_fund_name": "50",
+            "riskometer": "50",
+            "riskometer_benchmark": "50",
+            "scheme_launch_date": "50"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct-2023",
+            "name": "Anish",
+            "qualification": "",
+            "total_exp": "13 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 90 days from the date of allotment Nil If units redeemed or switched out are over and above the limit within 90 days from the date of allotment 1% If units are redeemed or switched out on or after 90 days from the date of allotment Nil."
+          }
+        ],
+        "main_scheme_name": "HSBC Consumption Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.89"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.86"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "19"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.78"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.48"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 18.49"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,764.17 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "50",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230831"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "53",
+            "benchmark_index": "53",
+            "count": 45,
+            "fund_manager_managing_fund_since": "53",
+            "fund_manager_name": "53",
+            "fund_manager_qualification": "53",
+            "fund_manager_total_exp": "53",
+            "load_exit": "53",
+            "main_scheme_name": "53",
+            "metrics_information_ratio": "53",
+            "metrics_port_turnover_ratio": "53",
+            "min_addl_amt": "53",
+            "min_addl_amt_multiple": "53",
+            "min_amt": "53",
+            "min_amt_multiple": "53",
+            "monthly_aaum_date": "53",
+            "monthly_aaum_value": "53",
+            "mutual_fund_name": "53",
+            "riskometer": "53",
+            "riskometer_benchmark": "53",
+            "scheme_launch_date": "53"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep-2024",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2024",
+            "name": "Siddharth",
+            "qualification": "",
+            "total_exp": "12 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil."
+          }
+        ],
+        "main_scheme_name": "HSBC India Export Opportunities Fund",
+        "metrics": [
+          {
+            "name": "information_ratio",
+            "value": "2.14"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "40"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,351.33 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "53",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240925"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "BSE Financial Services Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "56",
+            "benchmark_index": "56",
+            "count": 45,
+            "fund_manager_managing_fund_since": "56",
+            "fund_manager_name": "56",
+            "fund_manager_qualification": "56",
+            "fund_manager_total_exp": "56",
+            "load_exit": "56",
+            "main_scheme_name": "56",
+            "metrics_information_ratio": "56",
+            "metrics_port_turnover_ratio": "56",
+            "min_addl_amt": "56",
+            "min_addl_amt_multiple": "56",
+            "min_amt": "56",
+            "min_amt_multiple": "56",
+            "monthly_aaum_date": "56",
+            "monthly_aaum_value": "56",
+            "mutual_fund_name": "56",
+            "riskometer": "56",
+            "riskometer_benchmark": "56",
+            "scheme_launch_date": "56"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Gautam Yrs Feb Bhupal",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 90 days from the date of allotment Nil If units redeemed or switched out are over and above the limit within 90 days from the date of allotment 1% If units are redeemed or switched out on or after 90 days from the date of allotment Nil."
+          }
+        ],
+        "main_scheme_name": "HSBC Financial Services Fund",
+        "metrics": [
+          {
+            "name": "information_ratio",
+            "value": "1.01"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "19"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "979.91 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "56",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250227"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "59",
+            "benchmark_index": "59",
+            "count": 45,
+            "fund_manager_managing_fund_since": "59",
+            "fund_manager_name": "59",
+            "fund_manager_qualification": "59",
+            "fund_manager_total_exp": "59",
+            "load_exit": "59",
+            "main_scheme_name": "59",
+            "metrics_beta": "59",
+            "metrics_information_ratio": "59",
+            "metrics_port_turnover_ratio": "59",
+            "metrics_r_squared_ratio": "59",
+            "metrics_sharpe": "59",
+            "metrics_std_dev": "59",
+            "min_addl_amt": "59",
+            "min_addl_amt_multiple": "59",
+            "min_amt": "59",
+            "min_amt_multiple": "59",
+            "monthly_aaum_date": "59",
+            "monthly_aaum_value": "59",
+            "mutual_fund_name": "59",
+            "riskometer": "59",
+            "riskometer_benchmark": "59",
+            "scheme_launch_date": "59"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar-2024",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC ELSS Tax saver Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.98"
+          },
+          {
+            "name": "information_ratio",
+            "value": "0.79"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "13"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.90"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.59"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 17.34"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "500",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "4,110.05 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "59",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20060227"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "63",
+            "benchmark_index": "63",
+            "count": 45,
+            "fund_manager_managing_fund_since": "63",
+            "fund_manager_name": "63",
+            "fund_manager_qualification": "63",
+            "fund_manager_total_exp": "63",
+            "load_exit": "63",
+            "main_scheme_name": "63",
+            "metrics_port_turnover_ratio": "63",
+            "min_addl_amt": "63",
+            "min_addl_amt_multiple": "63",
+            "min_amt": "63",
+            "min_amt_multiple": "63",
+            "monthly_aaum_date": "63",
+            "monthly_aaum_value": "63",
+            "mutual_fund_name": "63",
+            "riskometer": "63",
+            "riskometer_benchmark": "63",
+            "scheme_launch_date": "63"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Apr-2020",
+            "name": "Praveen Yrs Apr Ayathan",
+            "qualification": "",
+            "total_exp": "33 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2023",
+            "name": "Rajeesh Nair",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 Month from the date of allotment - Nil If units redeemed or switched out are over and above the limit within 1 Month from the date of allotment - 1% If units are redeemed or switched out on or after 1 Month from the date of allotment - Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Nifty 50 Index Fund",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "8"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "418.45 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "63",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20200415"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Next 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "66",
+            "benchmark_index": "66",
+            "count": 45,
+            "fund_manager_managing_fund_since": "66",
+            "fund_manager_name": "66",
+            "fund_manager_qualification": "66",
+            "fund_manager_total_exp": "66",
+            "load_exit": "66",
+            "main_scheme_name": "66",
+            "metrics_port_turnover_ratio": "66",
+            "min_addl_amt": "66",
+            "min_addl_amt_multiple": "66",
+            "min_amt": "66",
+            "min_amt_multiple": "66",
+            "monthly_aaum_date": "66",
+            "monthly_aaum_value": "66",
+            "mutual_fund_name": "66",
+            "riskometer": "66",
+            "riskometer_benchmark": "66",
+            "scheme_launch_date": "66"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Apr-2020",
+            "name": "Praveen Yrs Apr Ayathan",
+            "qualification": "",
+            "total_exp": "33 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2023",
+            "name": "Rajeesh Nair",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 Month from the date of allotment - Nil If units redeemed or switched out are over and above the limit within 1 Month from the date of allotment - 1% If units are redeemed or switched out on or after 1 Month from the date of allotment - Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Nifty Next 50 Index Fund",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "28"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "197.39 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "66",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20200415"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Domestic Price of Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "69",
+            "benchmark_index": "69",
+            "count": 45,
+            "fund_manager_managing_fund_since": "69",
+            "fund_manager_name": "69",
+            "fund_manager_qualification": "69",
+            "fund_manager_total_exp": "69",
+            "load_exit": "69",
+            "main_scheme_name": "69",
+            "metrics_port_turnover_ratio": "69",
+            "min_addl_amt": "69",
+            "min_addl_amt_multiple": "69",
+            "min_amt": "69",
+            "min_amt_multiple": "69",
+            "monthly_aaum_date": "69",
+            "monthly_aaum_value": "69",
+            "mutual_fund_name": "69",
+            "riskometer": "69",
+            "riskometer_benchmark": "69",
+            "scheme_launch_date": "69"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Gold ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "3"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "694.91 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "69",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260323"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 65:35 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "72",
+            "benchmark_index": "72",
+            "count": 45,
+            "fund_manager_managing_fund_since": "72",
+            "fund_manager_name": "72",
+            "fund_manager_qualification": "72",
+            "fund_manager_total_exp": "72",
+            "load_exit": "72",
+            "main_scheme_name": "72",
+            "metrics_avg_maturity": "72",
+            "metrics_beta": "72",
+            "metrics_macaulay": "72",
+            "metrics_mod_duration": "72",
+            "metrics_port_turnover_ratio": "72",
+            "metrics_r_squared_ratio": "72",
+            "metrics_sharpe": "72",
+            "metrics_std_dev": "72",
+            "metrics_ytm": "72",
+            "min_addl_amt": "72",
+            "min_addl_amt_multiple": "72",
+            "min_amt": "72",
+            "min_amt_multiple": "72",
+            "monthly_aaum_date": "72",
+            "monthly_aaum_value": "72",
+            "mutual_fund_name": "72",
+            "riskometer": "72",
+            "riskometer_benchmark": "72",
+            "scheme_launch_date": "72"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct-2023",
+            "name": "Gautam Yrs Oct Bhupal",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          },
+          {
+            "managing_fund_since": "May-2016",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          },
+          {
+            "managing_fund_since": "May-2024",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Any redemption switch-out of units within 1 year from the date of allotment shall be subject to exit load as under: a. For 10% of the units redeemed switched-out: Nil b. For remaining units redeemed or switched-out: 1.00% No Exit Load will be charged, if Units are redeemed switchedout after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HSBC Aggressive Hybrid Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.01"
+          },
+          {
+            "name": "beta",
+            "value": "1.06"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.67"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.58"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "50"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.65"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.51"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 14.35"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.14"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "5,846.65 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "72",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20110207"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "BSE 200 (65%) + NIFTY Short Duration Debt Index (20%) +Domestic Price of Gold (10%)+Domestic Price of Silver (5%)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "76",
+            "benchmark_index": "76",
+            "count": 45,
+            "fund_manager_managing_fund_since": "76",
+            "fund_manager_name": "76",
+            "fund_manager_qualification": "76",
+            "fund_manager_total_exp": "76",
+            "load_exit": "76",
+            "main_scheme_name": "76",
+            "metrics_avg_maturity": "76",
+            "metrics_macaulay": "76",
+            "metrics_mod_duration": "76",
+            "metrics_port_turnover_ratio": "76",
+            "metrics_ytm": "76",
+            "min_addl_amt": "76",
+            "min_addl_amt_multiple": "76",
+            "min_amt": "76",
+            "min_amt_multiple": "76",
+            "monthly_aaum_date": "76",
+            "monthly_aaum_value": "76",
+            "mutual_fund_name": "76",
+            "riskometer": "76",
+            "riskometer_benchmark": "76",
+            "scheme_launch_date": "76"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb-2024",
+            "name": "Cheenu Yrs Feb Gupta Mahesh Chhabria Mohd Asif Rizwi Dipan Parikh Mayank Chaturvedi Oct Praveen Mar ",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If units redeemed or switched out are upto 10% of the units purchased or switched in within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment 1% If units are redeemed or switched out on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Multi Asset Allocation Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "4.17"
+          },
+          {
+            "name": "macaulay",
+            "value": "3.23"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.04"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "162"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.22"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,283.36 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "76",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240228"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 50 Hybrid composite debt 50:50 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "80",
+            "benchmark_index": "80",
+            "count": 45,
+            "fund_manager_managing_fund_since": "80",
+            "fund_manager_name": "80",
+            "fund_manager_qualification": "80",
+            "fund_manager_total_exp": "80",
+            "load_exit": "80",
+            "main_scheme_name": "80",
+            "metrics_avg_maturity": "80",
+            "metrics_beta": "80",
+            "metrics_macaulay": "80",
+            "metrics_mod_duration": "80",
+            "metrics_port_turnover_ratio": "80",
+            "metrics_r_squared_ratio": "80",
+            "metrics_sharpe": "80",
+            "metrics_std_dev": "80",
+            "metrics_ytm": "80",
+            "min_addl_amt": "80",
+            "min_addl_amt_multiple": "80",
+            "min_amt": "80",
+            "min_amt_multiple": "80",
+            "monthly_aaum_date": "80",
+            "monthly_aaum_value": "80",
+            "mutual_fund_name": "80",
+            "riskometer": "80",
+            "riskometer_benchmark": "80",
+            "scheme_launch_date": "80"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Neelotpal Yrs Sahai",
+            "qualification": "",
+            "total_exp": "31 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Prakriti Yrs Oct Banka",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Jul-2023",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mohd Asif Rizwi Yrs Feb Praveen Oct Ayathan",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2023",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "33 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Exit Load: If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil If units redeemed or switched out are over and above the limit within 1 year from the date of allotment - 1% If units are redeemed or switched out on or after 1 year from the date of allotment. Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Balanced Advantage Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "3.13"
+          },
+          {
+            "name": "beta",
+            "value": "0.87"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.52"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.4"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "338"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.81"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.33"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 8.46"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.50"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,499.63 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "80",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20110207"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Equity Savings Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "84",
+            "benchmark_index": "84",
+            "count": 45,
+            "fund_manager_managing_fund_since": "84",
+            "fund_manager_name": "84",
+            "fund_manager_qualification": "84",
+            "fund_manager_total_exp": "84",
+            "load_exit": "84",
+            "main_scheme_name": "84",
+            "metrics_avg_maturity": "84",
+            "metrics_beta": "84",
+            "metrics_macaulay": "84",
+            "metrics_mod_duration": "84",
+            "metrics_port_turnover_ratio": "84",
+            "metrics_r_squared_ratio": "84",
+            "metrics_sharpe": "84",
+            "metrics_std_dev": "84",
+            "metrics_ytm": "84",
+            "min_addl_amt": "84",
+            "min_addl_amt_multiple": "84",
+            "min_amt": "84",
+            "min_amt_multiple": "84",
+            "monthly_aaum_date": "84",
+            "monthly_aaum_value": "84",
+            "mutual_fund_name": "84",
+            "riskometer": "84",
+            "riskometer_benchmark": "84",
+            "scheme_launch_date": "84"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jul-2021",
+            "name": "Cheenu Yrs Jul Gupta Etcds Mahesh Chhabria Mohd Asif Rizwi Feb Praveen Oct Ayathan",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Jul-2023",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "If the units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 Month from the date of allotment Nil If redeemed or switched out units are over and above the limit i.e beyond 10% of the allotted units within 1 month exit load applicable - 0.50% If units are redeemed or switched out on or after 1 Month from the date of Purchase Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Equity Savings Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "1.69"
+          },
+          {
+            "name": "beta",
+            "value": "0.93"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.53"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.47"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "580"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.42"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.75"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 8.32"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.36"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,680.97 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "84",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20111018"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty 50 Arbitrage Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "88",
+            "benchmark_index": "88",
+            "count": 45,
+            "fund_manager_managing_fund_since": "88",
+            "fund_manager_name": "88",
+            "fund_manager_qualification": "88",
+            "fund_manager_total_exp": "88",
+            "load_exit": "88",
+            "main_scheme_name": "88",
+            "metrics_avg_maturity": "88",
+            "metrics_beta": "88",
+            "metrics_macaulay": "88",
+            "metrics_mod_duration": "88",
+            "metrics_port_turnover_ratio": "88",
+            "metrics_r_squared_ratio": "88",
+            "metrics_sharpe": "88",
+            "metrics_std_dev": "88",
+            "metrics_ytm": "88",
+            "min_addl_amt": "88",
+            "min_addl_amt_multiple": "88",
+            "min_amt": "88",
+            "min_amt_multiple": "88",
+            "monthly_aaum_date": "88",
+            "monthly_aaum_value": "88",
+            "mutual_fund_name": "88",
+            "riskometer": "88",
+            "riskometer_benchmark": "88",
+            "scheme_launch_date": "88"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jun-2014",
+            "name": "Praveen Yrs Jun Ayathan",
+            "qualification": "",
+            "total_exp": "33 Yrs"
+          },
+          {
+            "managing_fund_since": "Jul-2023",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Any redemption switch-out of units on or before 15 days from the date of allotment: 0.25% If units are redeemed or switched out after 15 days from the date of allotment: NIL (Effective date: October 27, 2026)"
+          }
+        ],
+        "main_scheme_name": "HSBC Arbitrage Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.36"
+          },
+          {
+            "name": "beta",
+            "value": "0.66"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.36"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.34"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "1212"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.59"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 1.41"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 0.54"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.79"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,838.96 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "88",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140630"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "MSCI Emerging Markets Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "93",
+            "benchmark_index": "93",
+            "count": 45,
+            "fund_manager_managing_fund_since": "93",
+            "fund_manager_name": "93",
+            "fund_manager_qualification": "93",
+            "fund_manager_total_exp": "93",
+            "load_exit": "93",
+            "main_scheme_name": "93",
+            "metrics_beta": "93",
+            "metrics_port_turnover_ratio": "93",
+            "metrics_r_squared_ratio": "93",
+            "metrics_sharpe": "93",
+            "metrics_std_dev": "93",
+            "min_addl_amt": "93",
+            "min_addl_amt_multiple": "93",
+            "min_amt": "93",
+            "min_amt_multiple": "93",
+            "monthly_aaum_date": "93",
+            "monthly_aaum_value": "93",
+            "mutual_fund_name": "93",
+            "riskometer": "93",
+            "riskometer_benchmark": "93",
+            "scheme_launch_date": "93"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep-2026",
+            "name": "Prakriti Yrs Sep Banka",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "1% if redeemed switched out within 1 year from date of allotment, else nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Global Emerging Markets Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.05"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "8"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.95"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.77"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 19.90"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "416.40 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "93",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20080317"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "MSCI AC Asia Pacific ex Japan"
+        ],
+        "field_location": [
+          {
+            "amc_name": "96",
+            "benchmark_index": "96",
+            "count": 45,
+            "fund_manager_managing_fund_since": "96",
+            "fund_manager_name": "96",
+            "fund_manager_qualification": "96",
+            "fund_manager_total_exp": "96",
+            "load_exit": "96",
+            "main_scheme_name": "96",
+            "metrics_beta": "96",
+            "metrics_port_turnover_ratio": "96",
+            "metrics_r_squared_ratio": "96",
+            "metrics_sharpe": "96",
+            "metrics_std_dev": "96",
+            "min_addl_amt": "96",
+            "min_addl_amt_multiple": "96",
+            "min_amt": "96",
+            "min_amt_multiple": "96",
+            "monthly_aaum_date": "96",
+            "monthly_aaum_value": "96",
+            "mutual_fund_name": "96",
+            "riskometer": "96",
+            "riskometer_benchmark": "96",
+            "scheme_launch_date": "96"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep-2026",
+            "name": "Prakriti Yrs Sep Banka",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "(i) In respect of each purchase switch- in of units, an Exit Load of 1% is payable if Units are redeemed switched-out within 1 year from the date of allotment. (ii) No Exit Load will be charged, if units are redeemed switched-out after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HSBC Asia Pacific (Ex Japan) Dividend Yield Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.82"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "18"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.94"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.94"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 15.68"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "76.42 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "96",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140224"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "MSCI Brazil 10 40 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "99",
+            "benchmark_index": "99",
+            "count": 45,
+            "fund_manager_managing_fund_since": "99",
+            "fund_manager_name": "99",
+            "fund_manager_qualification": "99",
+            "fund_manager_total_exp": "99",
+            "load_exit": "99",
+            "main_scheme_name": "99",
+            "metrics_beta": "99",
+            "metrics_port_turnover_ratio": "99",
+            "metrics_r_squared_ratio": "99",
+            "metrics_sharpe": "99",
+            "metrics_std_dev": "99",
+            "min_addl_amt": "99",
+            "min_addl_amt_multiple": "99",
+            "min_amt": "99",
+            "min_amt_multiple": "99",
+            "monthly_aaum_date": "99",
+            "monthly_aaum_value": "99",
+            "mutual_fund_name": "99",
+            "riskometer": "99",
+            "riskometer_benchmark": "99",
+            "scheme_launch_date": "99"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Sep-2026",
+            "name": "Prakriti Yrs Sep Banka",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "i) In respect of each purchase switch- in of Units, an Exit Load of 1% is payable if Units are redeemed switched-out within 1 year from the date of allotment. ii) No Exit Load will be charged, if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HSBC Brazil Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.95"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "16"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.98"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.18"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 23.81"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "262.34 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "99",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20110506"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL Hybrid 35+65- Aggressive Index -"
+        ],
+        "field_location": [
+          {
+            "amc_name": "102",
+            "benchmark_index": "102",
+            "count": 45,
+            "fund_manager_managing_fund_since": "102",
+            "fund_manager_name": "102",
+            "fund_manager_qualification": "102",
+            "fund_manager_total_exp": "102",
+            "load_exit": "102",
+            "main_scheme_name": "102",
+            "metrics_beta": "102",
+            "metrics_port_turnover_ratio": "102",
+            "metrics_r_squared_ratio": "102",
+            "metrics_sharpe": "102",
+            "metrics_std_dev": "102",
+            "min_addl_amt": "102",
+            "min_addl_amt_multiple": "102",
+            "min_amt": "102",
+            "min_amt_multiple": "102",
+            "monthly_aaum_date": "102",
+            "monthly_aaum_value": "102",
+            "mutual_fund_name": "102",
+            "riskometer": "102",
+            "riskometer_benchmark": "102",
+            "scheme_launch_date": "102"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct-2015",
+            "name": "Gautam Yrs Oct Bhupal",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switching of Units, an Exit Load of 1% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load will be charged, if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HSBC Aggressive Hybrid Active FOF",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.07"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "1"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.87"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.45"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 12.84"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "50.54 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "102",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140430"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "BSE 200 (65%) + NIFTY Short Duration Debt Index (20%) +Domestic Price of Gold (10%) +Domestic Price of Silver (5%)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "105",
+            "benchmark_index": "105",
+            "count": 45,
+            "fund_manager_managing_fund_since": "105",
+            "fund_manager_name": "105",
+            "fund_manager_qualification": "105",
+            "fund_manager_total_exp": "105",
+            "load_exit": "105",
+            "main_scheme_name": "105",
+            "metrics_beta": "105",
+            "metrics_port_turnover_ratio": "105",
+            "metrics_r_squared_ratio": "105",
+            "metrics_sharpe": "105",
+            "metrics_std_dev": "105",
+            "min_addl_amt": "105",
+            "min_addl_amt_multiple": "105",
+            "min_amt": "105",
+            "min_amt_multiple": "105",
+            "monthly_aaum_date": "105",
+            "monthly_aaum_value": "105",
+            "mutual_fund_name": "105",
+            "riskometer": "105",
+            "riskometer_benchmark": "105",
+            "scheme_launch_date": "105"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Oct-2015",
+            "name": "Gautam Yrs Oct Bhupal",
+            "qualification": "",
+            "total_exp": "21 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switching of Units, an Exit Load of 1% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load will be charged, if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HSBC Multi Asset Active FOF",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "0.97"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "2"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.87"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 0.65"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 11.62"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "119.25 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "105",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140430"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "65% NIFTY Short Duration Debt Index + 35% NIFTY 50 Arbitrage Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "108",
+            "benchmark_index": "108",
+            "count": 45,
+            "fund_manager_managing_fund_since": "108",
+            "fund_manager_name": "108",
+            "fund_manager_qualification": "108",
+            "fund_manager_total_exp": "108",
+            "load_exit": "108",
+            "main_scheme_name": "108",
+            "metrics_avg_maturity": "108",
+            "metrics_macaulay": "108",
+            "metrics_mod_duration": "108",
+            "metrics_ytm": "108",
+            "min_addl_amt": "108",
+            "min_addl_amt_multiple": "108",
+            "min_amt": "108",
+            "min_amt_multiple": "108",
+            "monthly_aaum_date": "108",
+            "monthly_aaum_value": "108",
+            "mutual_fund_name": "108",
+            "riskometer": "108",
+            "riskometer_benchmark": "108",
+            "scheme_launch_date": "108"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar-2025",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "Mar-2025",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Income Plus Arbitrage Active FOF",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.25"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.96"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.84"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.16"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "529.44 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "108",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140430"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Domestic Price of Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "111",
+            "benchmark_index": "111",
+            "count": 45,
+            "fund_manager_managing_fund_since": "111",
+            "fund_manager_name": "111",
+            "fund_manager_qualification": "111",
+            "fund_manager_total_exp": "111",
+            "load_exit": "111",
+            "main_scheme_name": "111",
+            "metrics_port_turnover_ratio": "111",
+            "min_addl_amt": "111",
+            "min_addl_amt_multiple": "111",
+            "min_amt": "111",
+            "min_amt_multiple": "111",
+            "monthly_aaum_date": "111",
+            "monthly_aaum_value": "111",
+            "mutual_fund_name": "111",
+            "riskometer": "111",
+            "riskometer_benchmark": "111",
+            "scheme_launch_date": "111"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Mar-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1% is payable if Units are redeemed switched- out within 15 days from the date of allotment. No Exit Load will be charged, if Units are redeemed switched-out after 15 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HSBC Gold ETF Fund of Fund",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": "3"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "345.89 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "111",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260330"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 1D Rate Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "114",
+            "benchmark_index": "114",
+            "count": 45,
+            "fund_manager_managing_fund_since": "114",
+            "fund_manager_name": "114",
+            "fund_manager_qualification": "114",
+            "fund_manager_total_exp": "114",
+            "load_exit": "114",
+            "main_scheme_name": "114",
+            "metrics_avg_maturity": "114",
+            "metrics_macaulay": "114",
+            "metrics_mod_duration": "114",
+            "metrics_ytm": "114",
+            "min_addl_amt": "114",
+            "min_addl_amt_multiple": "114",
+            "min_amt": "114",
+            "min_amt_multiple": "114",
+            "monthly_aaum_date": "114",
+            "monthly_aaum_value": "114",
+            "mutual_fund_name": "114",
+            "riskometer": "114",
+            "riskometer_benchmark": "114",
+            "scheme_launch_date": "114"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Apr-2025",
+            "name": "Abhishek Iyer",
+            "qualification": "",
+            "total_exp": "18 Yrs"
+          },
+          {
+            "managing_fund_since": "Jan-2026",
+            "name": "Rahul Totla",
+            "qualification": "",
+            "total_exp": "17 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Overnight Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.01"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.01"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.01"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 5.70"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "4,830.46 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "114",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20190522"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Liquid Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "117",
+            "benchmark_index": "117",
+            "count": 45,
+            "fund_manager_managing_fund_since": "117",
+            "fund_manager_name": "117",
+            "fund_manager_qualification": "117",
+            "fund_manager_total_exp": "117",
+            "load_exit": "117",
+            "main_scheme_name": "117",
+            "metrics_avg_maturity": "117",
+            "metrics_macaulay": "117",
+            "metrics_mod_duration": "117",
+            "metrics_ytm": "117",
+            "min_addl_amt": "117",
+            "min_addl_amt_multiple": "117",
+            "min_amt": "117",
+            "min_amt_multiple": "117",
+            "monthly_aaum_date": "117",
+            "monthly_aaum_value": "117",
+            "mutual_fund_name": "117",
+            "riskometer": "117",
+            "riskometer_benchmark": "117",
+            "scheme_launch_date": "117"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Apr-2025",
+            "name": "Abhishek Iyer",
+            "qualification": "",
+            "total_exp": "18 Yrs"
+          },
+          {
+            "managing_fund_since": "Jan-2026",
+            "name": "Rahul Totla",
+            "qualification": "",
+            "total_exp": "17 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "as a % of subscription redemption proceeds Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 onwards 0.0000%"
+          }
+        ],
+        "main_scheme_name": "HSBC Liquid Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.09"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.09"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.09"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.10"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "22,018.04 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "117",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20021204"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Money Market Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "120",
+            "benchmark_index": "120",
+            "count": 45,
+            "fund_manager_managing_fund_since": "120",
+            "fund_manager_name": "120",
+            "fund_manager_qualification": "120",
+            "fund_manager_total_exp": "120",
+            "load_exit": "120",
+            "main_scheme_name": "120",
+            "metrics_avg_maturity": "120",
+            "metrics_macaulay": "120",
+            "metrics_mod_duration": "120",
+            "metrics_ytm": "120",
+            "min_addl_amt": "120",
+            "min_addl_amt_multiple": "120",
+            "min_amt": "120",
+            "min_amt_multiple": "120",
+            "monthly_aaum_date": "120",
+            "monthly_aaum_value": "120",
+            "mutual_fund_name": "120",
+            "riskometer": "120",
+            "riskometer_benchmark": "120",
+            "scheme_launch_date": "120"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Apr-2025",
+            "name": "Abhishek Iyer",
+            "qualification": "",
+            "total_exp": "18 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Money Market Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.25"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.25"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.24"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.71"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "7,113.53 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "120",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20050810"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Low Duration Debt Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "123",
+            "benchmark_index": "123",
+            "count": 45,
+            "fund_manager_managing_fund_since": "123",
+            "fund_manager_name": "123",
+            "fund_manager_qualification": "123",
+            "fund_manager_total_exp": "123",
+            "load_exit": "123",
+            "main_scheme_name": "123",
+            "metrics_avg_maturity": "123",
+            "metrics_mod_duration": "123",
+            "metrics_ytm": "123",
+            "min_addl_amt": "123",
+            "min_addl_amt_multiple": "123",
+            "min_amt": "123",
+            "min_amt_multiple": "123",
+            "monthly_aaum_date": "123",
+            "monthly_aaum_value": "123",
+            "mutual_fund_name": "123",
+            "riskometer": "123",
+            "riskometer_benchmark": "123",
+            "scheme_launch_date": "123"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2012",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          },
+          {
+            "managing_fund_since": "Jan-2024",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Ultra Short to Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.76"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.6"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.13"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "788.74 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "123",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20101204"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Ultra Short Duration Debt Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "126",
+            "benchmark_index": "126",
+            "count": 45,
+            "fund_manager_managing_fund_since": "126",
+            "fund_manager_name": "126",
+            "fund_manager_qualification": "126",
+            "fund_manager_total_exp": "126",
+            "load_exit": "126",
+            "main_scheme_name": "126",
+            "metrics_avg_maturity": "126",
+            "metrics_mod_duration": "126",
+            "metrics_ytm": "126",
+            "min_addl_amt": "126",
+            "min_addl_amt_multiple": "126",
+            "min_amt": "126",
+            "min_amt_multiple": "126",
+            "monthly_aaum_date": "126",
+            "monthly_aaum_value": "126",
+            "mutual_fund_name": "126",
+            "riskometer": "126",
+            "riskometer_benchmark": "126",
+            "scheme_launch_date": "126"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Jan-2026",
+            "name": "Rahul Totla",
+            "qualification": "",
+            "total_exp": "17 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Ultra Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "0.34"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.32"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.74"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,720.30 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "126",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20200129"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Short Duration Debt Index A-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "129",
+            "benchmark_index": "129",
+            "count": 45,
+            "fund_manager_managing_fund_since": "129",
+            "fund_manager_name": "129",
+            "fund_manager_qualification": "129",
+            "fund_manager_total_exp": "129",
+            "load_exit": "129",
+            "main_scheme_name": "129",
+            "metrics_avg_maturity": "129",
+            "metrics_macaulay": "129",
+            "metrics_mod_duration": "129",
+            "metrics_ytm": "129",
+            "min_addl_amt": "129",
+            "min_addl_amt_multiple": "129",
+            "min_amt": "129",
+            "min_amt_multiple": "129",
+            "monthly_aaum_date": "129",
+            "monthly_aaum_value": "129",
+            "mutual_fund_name": "129",
+            "riskometer": "129",
+            "riskometer_benchmark": "129",
+            "scheme_launch_date": "129"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jan-2024",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "May-2024",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Short Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "2.41"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.06"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.94"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.24"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,757.33 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "129",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20111227"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Medium Duration Debt Index A-III"
+        ],
+        "field_location": [
+          {
+            "amc_name": "132",
+            "benchmark_index": "132",
+            "count": 45,
+            "fund_manager_managing_fund_since": "132",
+            "fund_manager_name": "132",
+            "fund_manager_qualification": "132",
+            "fund_manager_total_exp": "132",
+            "load_exit": "132",
+            "main_scheme_name": "132",
+            "metrics_avg_maturity": "132",
+            "metrics_macaulay": "132",
+            "metrics_mod_duration": "132",
+            "metrics_ytm": "132",
+            "min_addl_amt": "132",
+            "min_addl_amt_multiple": "132",
+            "min_amt": "132",
+            "min_amt_multiple": "132",
+            "monthly_aaum_date": "132",
+            "monthly_aaum_value": "132",
+            "mutual_fund_name": "132",
+            "riskometer": "132",
+            "riskometer_benchmark": "132",
+            "scheme_launch_date": "132"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb-2015",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Medium Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "4.29"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.97"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.85"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.29"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "667.55 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "132",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20150202"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Medium to Long Duration Debt Index A-III"
+        ],
+        "field_location": [
+          {
+            "amc_name": "135",
+            "benchmark_index": "135",
+            "count": 45,
+            "fund_manager_managing_fund_since": "135",
+            "fund_manager_name": "135",
+            "fund_manager_qualification": "135",
+            "fund_manager_total_exp": "135",
+            "load_exit": "135",
+            "main_scheme_name": "135",
+            "metrics_avg_maturity": "135",
+            "metrics_macaulay": "135",
+            "metrics_mod_duration": "135",
+            "metrics_ytm": "135",
+            "min_addl_amt": "135",
+            "min_addl_amt_multiple": "135",
+            "min_amt": "135",
+            "min_amt_multiple": "135",
+            "monthly_aaum_date": "135",
+            "monthly_aaum_value": "135",
+            "mutual_fund_name": "135",
+            "riskometer": "135",
+            "riskometer_benchmark": "135",
+            "scheme_launch_date": "135"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Medium to Long Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "10.35"
+          },
+          {
+            "name": "macaulay",
+            "value": "5.16"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.94"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.76"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "48.48 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "135",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20021210"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Composite Debt Index A-III"
+        ],
+        "field_location": [
+          {
+            "amc_name": "138",
+            "benchmark_index": "138",
+            "count": 45,
+            "fund_manager_managing_fund_since": "138",
+            "fund_manager_name": "138",
+            "fund_manager_qualification": "138",
+            "fund_manager_total_exp": "138",
+            "load_exit": "138",
+            "main_scheme_name": "138",
+            "metrics_avg_maturity": "138",
+            "metrics_macaulay": "138",
+            "metrics_mod_duration": "138",
+            "metrics_ytm": "138",
+            "min_addl_amt": "138",
+            "min_addl_amt_multiple": "138",
+            "min_amt": "138",
+            "min_amt_multiple": "138",
+            "monthly_aaum_date": "138",
+            "monthly_aaum_value": "138",
+            "mutual_fund_name": "138",
+            "riskometer": "138",
+            "riskometer_benchmark": "138",
+            "scheme_launch_date": "138"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May-2024",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2015",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Dynamic Term Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "9.43"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.35"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.15"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.56"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "117.30 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "138",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20100927"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Corporate Bond Index A-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "141",
+            "benchmark_index": "141",
+            "count": 45,
+            "fund_manager_managing_fund_since": "141",
+            "fund_manager_name": "141",
+            "fund_manager_qualification": "141",
+            "fund_manager_total_exp": "141",
+            "load_exit": "141",
+            "main_scheme_name": "141",
+            "metrics_avg_maturity": "141",
+            "metrics_macaulay": "141",
+            "metrics_mod_duration": "141",
+            "metrics_ytm": "141",
+            "min_addl_amt": "141",
+            "min_addl_amt_multiple": "141",
+            "min_amt": "141",
+            "min_amt_multiple": "141",
+            "monthly_aaum_date": "141",
+            "monthly_aaum_value": "141",
+            "mutual_fund_name": "141",
+            "riskometer": "141",
+            "riskometer_benchmark": "141",
+            "scheme_launch_date": "141"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "Jun-2014",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Corporate Bond Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "1.87"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.73"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.63"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.22"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "5,772.27 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "141",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19970331"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Nifty Banking and PSU Debt Index A-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "144",
+            "benchmark_index": "144",
+            "count": 45,
+            "fund_manager_managing_fund_since": "144",
+            "fund_manager_name": "144",
+            "fund_manager_qualification": "144",
+            "fund_manager_total_exp": "144",
+            "load_exit": "144",
+            "main_scheme_name": "144",
+            "metrics_macaulay": "144",
+            "metrics_mod_duration": "144",
+            "metrics_ytm": "144",
+            "min_addl_amt": "144",
+            "min_addl_amt_multiple": "144",
+            "min_amt": "144",
+            "min_amt_multiple": "144",
+            "monthly_aaum_date": "144",
+            "monthly_aaum_value": "144",
+            "mutual_fund_name": "144",
+            "riskometer": "144",
+            "riskometer_benchmark": "144",
+            "scheme_launch_date": "144"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "May-2024",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Banking and PSU Debt Fund",
+        "metrics": [
+          {
+            "name": "macaulay",
+            "value": "2.15"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.02"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.13"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,672.21 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "144",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20120912"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY Credit Risk Bond Index B-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "147",
+            "benchmark_index": "147",
+            "count": 45,
+            "fund_manager_managing_fund_since": "147",
+            "fund_manager_name": "147",
+            "fund_manager_qualification": "147",
+            "fund_manager_total_exp": "147",
+            "load_exit": "147",
+            "main_scheme_name": "147",
+            "metrics_avg_maturity": "147",
+            "metrics_macaulay": "147",
+            "metrics_mod_duration": "147",
+            "metrics_ytm": "147",
+            "min_addl_amt": "147",
+            "min_addl_amt_multiple": "147",
+            "min_amt": "147",
+            "min_amt_multiple": "147",
+            "monthly_aaum_date": "147",
+            "monthly_aaum_value": "147",
+            "mutual_fund_name": "147",
+            "riskometer": "147",
+            "riskometer_benchmark": "147",
+            "scheme_launch_date": "147"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Nov-2012",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Units redeemed or switched out are upto 10% of the units purchased or switched in ( the limit ) within 1 year from the date of allotment Nil Units redeemed or switched out are over and above the limit within 1 year from the date of allotment 1% Units redeemed or switched on or after 1 year from the date of allotment Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Credit Risk Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "1.65"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.32"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.24"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 8.85"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "437.96 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "147",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20091008"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY All Duration G-Sec Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "150",
+            "benchmark_index": "150",
+            "count": 45,
+            "fund_manager_managing_fund_since": "150",
+            "fund_manager_name": "150",
+            "fund_manager_qualification": "150",
+            "fund_manager_total_exp": "150",
+            "load_exit": "150",
+            "main_scheme_name": "150",
+            "metrics_macaulay": "150",
+            "metrics_mod_duration": "150",
+            "metrics_ytm": "150",
+            "min_addl_amt": "150",
+            "min_addl_amt_multiple": "150",
+            "min_amt": "150",
+            "min_amt_multiple": "150",
+            "monthly_aaum_date": "150",
+            "monthly_aaum_value": "150",
+            "mutual_fund_name": "150",
+            "riskometer": "150",
+            "riskometer_benchmark": "150",
+            "scheme_launch_date": "150"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May-2024",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "Apr-2017",
+            "name": "Shriram Ramanathan",
+            "qualification": "",
+            "total_exp": "25 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Gilt Fund",
+        "metrics": [
+          {
+            "name": "macaulay",
+            "value": "6.61"
+          },
+          {
+            "name": "mod_duration",
+            "value": "6.36"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.24"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "149.37 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "150",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20000329"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 15:85 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "153",
+            "benchmark_index": "153",
+            "count": 45,
+            "fund_manager_managing_fund_since": "153",
+            "fund_manager_name": "153",
+            "fund_manager_qualification": "153",
+            "fund_manager_total_exp": "153",
+            "load_exit": "153",
+            "main_scheme_name": "153",
+            "metrics_macaulay": "153",
+            "metrics_mod_duration": "153",
+            "metrics_ytm": "153",
+            "min_addl_amt": "153",
+            "min_addl_amt_multiple": "153",
+            "min_amt": "153",
+            "min_amt_multiple": "153",
+            "monthly_aaum_date": "153",
+            "monthly_aaum_value": "153",
+            "mutual_fund_name": "153",
+            "riskometer": "153",
+            "riskometer_benchmark": "153",
+            "scheme_launch_date": "153"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jul-2023",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          },
+          {
+            "managing_fund_since": "Nov-2022",
+            "name": "Cheenu",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Apr-2024",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "20 Yrs"
+          },
+          {
+            "managing_fund_since": "Oct-2025",
+            "name": "Mayank Chaturvedi",
+            "qualification": "",
+            "total_exp": "5 Yrs"
+          },
+          {
+            "managing_fund_since": "Aug-2026",
+            "name": "Dipan Parikh",
+            "qualification": "",
+            "total_exp": "29 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC Conservative Hybrid Fund",
+        "metrics": [
+          {
+            "name": "macaulay",
+            "value": "3.44"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.29"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.61"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "151.81 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "153",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20040224"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "CRISIL IBX 50:50 Gilt Plus SDL Index - April 2028"
+        ],
+        "field_location": [
+          {
+            "amc_name": "157",
+            "benchmark_index": "157",
+            "count": 45,
+            "fund_manager_managing_fund_since": "157",
+            "fund_manager_name": "157",
+            "fund_manager_qualification": "157",
+            "fund_manager_total_exp": "157",
+            "load_exit": "157",
+            "main_scheme_name": "157",
+            "metrics_avg_maturity": "157",
+            "metrics_macaulay": "157",
+            "metrics_mod_duration": "157",
+            "metrics_ytm": "157",
+            "min_addl_amt": "157",
+            "min_addl_amt_multiple": "157",
+            "min_amt": "157",
+            "min_amt_multiple": "157",
+            "monthly_aaum_date": "157",
+            "monthly_aaum_value": "157",
+            "mutual_fund_name": "157",
+            "riskometer": "157",
+            "riskometer_benchmark": "157",
+            "scheme_launch_date": "157"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jul-2023",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC CRISIL IBX 50:50 Gilt Plus SDL Apr 2028 Index Fund",
+        "metrics": [
+          {
+            "name": "avg_maturity",
+            "value": "1.22"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.17"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.13"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 7.11"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,738.89 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "157",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220331"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HSBC Asset Management (India) Private Limited",
+        "benchmark_index": [
+          "Crisil IBX Gilt Index - June 2027"
+        ],
+        "field_location": [
+          {
+            "amc_name": "160",
+            "benchmark_index": "160",
+            "count": 45,
+            "fund_manager_managing_fund_since": "160",
+            "fund_manager_name": "160",
+            "fund_manager_qualification": "160",
+            "fund_manager_total_exp": "160",
+            "load_exit": "160",
+            "main_scheme_name": "160",
+            "metrics_beta": "160",
+            "metrics_macaulay": "160",
+            "metrics_mod_duration": "160",
+            "metrics_r_squared_ratio": "160",
+            "metrics_sharpe": "160",
+            "metrics_std_dev": "160",
+            "metrics_ytm": "160",
+            "min_addl_amt": "160",
+            "min_addl_amt_multiple": "160",
+            "min_amt": "160",
+            "min_amt_multiple": "160",
+            "monthly_aaum_date": "160",
+            "monthly_aaum_value": "160",
+            "mutual_fund_name": "160",
+            "riskometer": "160",
+            "riskometer_benchmark": "160",
+            "scheme_launch_date": "160"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "Jul-2023",
+            "name": "Mahesh Chhabria",
+            "qualification": "",
+            "total_exp": "15 Yrs"
+          },
+          {
+            "managing_fund_since": "Feb-2025",
+            "name": "Mohd",
+            "qualification": "",
+            "total_exp": "16 Yrs"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HSBC CRISIL IBX Gilt June 2027 Index Fund",
+        "metrics": [
+          {
+            "name": "beta",
+            "value": "1.00"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.49"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.47"
+          },
+          {
+            "name": "r_squared_ratio",
+            "value": "0.99"
+          },
+          {
+            "name": "sharpe",
+            "value": "(%) 1.20"
+          },
+          {
+            "name": "std_dev",
+            "value": "(%) 0.93"
+          },
+          {
+            "name": "ytm",
+            "value": "(%) 6.62"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "5000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "172.61 Cr",
+        "mutual_fund_name": "HSBC Mutual Fund",
+        "page_number": "160",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230323"
+      }
+    }
+  ]
+}

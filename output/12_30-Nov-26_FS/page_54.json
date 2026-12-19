@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_54.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Multi Asset Allocation Fund",
+        "scheme_launch_date": null,
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "fund_manager": [],
+        "min_amt": "100",
+        "min_amt_multiple": null,
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": null,
+        "load": null,
+        "riskometer": "very high",
+        "riskometer_benchmark": "very high",
+        "metrics": {
+          "std_dev": "8.729%",
+          "beta": "0.794",
+          "sharpe": "0.581",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

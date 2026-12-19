@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_53.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Multi Asset Allocation Fund",
+        "scheme_launch_date": "20050717",
+        "benchmark_index": [
+          "65% Nifty 50 TRI",
+          "22.5% Nifty Composite Debt Index",
+          "+10% Domestic Price of Gold",
+          "+2.5% Domestic Price of Silver"
+        ],
+        "fund_manager": [
+          {
+            "name": "Ihab Dalwai",
+            "managing_fund_since": "20260911",
+            "total_exp": "Over 15 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20200824",
+            "total_exp": "Over 28 years"
+          },
+          {
+            "name": "Anil Bamboli",
+            "managing_fund_since": "20050717",
+            "total_exp": "Over 31 years"
+          },
+          {
+            "name": "Nandita Menezes",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Bhagyesh Kagalkar",
+            "managing_fund_since": "20220202",
+            "total_exp": "Over 32 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "596315000000",
+        "load": "In respect of each purchase / switch-in of Units, upto 15% of the units \"the limit\" may be redeemed without any exit load from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed / switchedout within 12 months from the date of allotment of units. No Exit Load is payable if Units are redeemed / switched-out after 12 months from the date of allotment. In respect of Systematic Transactions such as SIP, STPs etc., Exit Load, if any, prevailing on the date of registration / enrolment shall be levied.",
+        "riskometer": "High Risk",
+        "riskometer_benchmark": "High Risk",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "168.96%",
+          "equity_port_turnover_ratio": "34.53%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "3.77 Years",
+          "macaulay_duration": "3.37 Years",
+          "mod_duration": "3.19 Years",
+          "ytm": "8.28%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

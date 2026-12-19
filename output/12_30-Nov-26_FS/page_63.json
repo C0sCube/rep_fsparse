@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_63.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Diversified Equity All Cap Active FOF",
+        "scheme_launch_date": "20250929",
+        "benchmark_index": [
+          "NIFTY 500 (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Ihab Dalwai",
+            "managing_fund_since": "20260911",
+            "total_exp": "Over 15 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "2753140000",
+        "load": "In respect of each purchase / switch-in of Units, an Exit Load of 1% is payable if Units are redeemed/ switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed / switched-out after 1 Year from the date of allotment. In respect of Systematic Transactions such as SIP, STPs etc., Exit Load, if any, prevailing on the date of registration / enrolment shall be levied.",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": null,
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": null,
+          "macaulay_duration": null,
+          "mod_duration": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

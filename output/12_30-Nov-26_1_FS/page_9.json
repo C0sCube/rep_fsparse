@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_1_FS.pdf",
+    "source_image": "page_9.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC NIFTY 100 Index Fund",
+        "scheme_launch_date": "20220223",
+        "benchmark_index": [
+          "NIFTY 100 Total Returns Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Meneses",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20220304",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "512.16Cr.",
+        "load": "Nil",
+        "riskometer": "The risk of the benchmark is very high",
+        "riskometer_benchmark": "The risk of the benchmark is very high",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "10.32%",
+          "equity_port_turnover_ratio": "10.32%",
+          "tracking_error": "0.04%",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity - convert days, months to years": null,
+          "macaulay_duration - convert days, months to years": null,
+          "mod_duration - convert days, months to years": null,
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "10.32%",
+          "gross_turnover": "10.32%",
+          "portfolio_beta": "NA",
+          "downside_deviation": null,
+          "tracking_difference": "-0.35",
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund"
+      }
+    }
+  ]
+}

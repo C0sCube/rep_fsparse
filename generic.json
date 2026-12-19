@@ -28,6 +28,14 @@
       "type": "string",
       "description": "Investment amount multiple"
     },
+    "addl_amt": {
+      "type": "string",
+      "description": "additional initial investment, if not present set null"
+    },
+    "addl_amt_multiple": {
+      "type": "string",
+      "description": "additional initial investment amount multiple, if not present set null"
+    },
     "monthly_aaum_value": {
       "type": "string",
       "description": "Monthly average assets under management"
@@ -46,7 +54,7 @@
     },
     "metrics": {
       "type": "object",
-      "description": "Extract visible quantitative measures",
+      "description": "Extract visible quantitative measures/ risk measures",
       "fields": [
         "std_dev",
         "beta",
@@ -59,9 +67,9 @@
         "alpha",
         "treynor_ratio",
         "sortino_ratio",
-        "avg_maturity",
-        "macaulay_duration",
-        "mod_duration",
+        "avg_maturity - convert days, months to years",
+        "macaulay_duration - convert days, months to years",
+        "mod_duration - convert days, months to years",
         "ytm",
         "duration",
         "effective_duration",

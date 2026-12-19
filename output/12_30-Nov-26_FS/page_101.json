@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_101.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Corporate Bond Fund",
+        "scheme_launch_date": "20100629",
+        "benchmark_index": [
+          "NIFTY Corporate Bond Index A- II"
+        ],
+        "fund_manager": [
+          {
+            "name": "Anupam Joshi",
+            "managing_fund_since": "20151027",
+            "total_exp": "Over 20 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹28,926.05Cr.",
+        "load": "Nil",
+        "riskometer": "Moderate",
+        "riskometer_benchmark": "Moderate",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "NA",
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "5.62 Years",
+          "macaulay_duration": "3.68 Years",
+          "mod_duration": "3.44 Years",
+          "ytm": "8.23%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "8.23%"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

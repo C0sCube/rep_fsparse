@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_39.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Infrastructure Fund",
+        "scheme_launch_date": "20080310",
+        "benchmark_index": [
+          "BSE India Infrastructure Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Ashish Shah",
+            "managing_fund_since": "20251101",
+            "total_exp": "Over 20 years"
+          },
+          {
+            "name": "Bhagyesh Kagalkar (Gold/Silver Instruments)",
+            "managing_fund_since": "20260826",
+            "total_exp": "Over 32 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹2,265.15Cr.",
+        "load": "In respect of each purchase/switch-in of units, an Exit load of 1% is payable if units are redeemed/switched-out within 30 days from the date of allotment. No Exit Load is payable if units are redeemed / switched-out after 30 days from the date of allotment.",
+        "riskometer": "The risk of the benchmark is very high",
+        "riskometer_benchmark": "Benchmark and Scheme Riskometer as on November 30, 2026",
+        "metrics": {
+          "std_dev": "18.197%",
+          "beta": "0.636",
+          "sharpe": "0.355",
+          "information_ratio": {
+            "Regular": "0.07",
+            "Direct": "0.21"
+          },
+          "gross_port_turnover_ratio": "45.00%",
+          "equity_port_turnover_ratio": "45.00%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "45.00%",
+          "gross_turnover": "45.00%",
+          "portfolio_beta": "0.636",
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_17.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Large & Mid Cap Fund",
+        "scheme_launch_date": "19940218",
+        "benchmark_index": [
+          "NIFTY LARGE - MIDCAP 250 Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Gopal Agrawal",
+            "managing_fund_since": "20200716",
+            "total_exp": "Over 22 years"
+          },
+          {
+            "name": "Bhagyesh Kagalkar (Gold/Silver Instruments)",
+            "managing_fund_since": "20260826",
+            "total_exp": "Over 32 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹30,071.26Cr.",
+        "load": "In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment.",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": "16.882%",
+          "beta": "0.969",
+          "sharpe": "0.408",
+          "information_ratio": {
+            "Regular": "-0.23",
+            "Direct": "0.05"
+          },
+          "gross_port_turnover_ratio": "2.65%",
+          "equity_port_turnover_ratio": "2.79%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "2.79%",
+          "gross_turnover": "2.65%",
+          "portfolio_beta": "0.969",
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

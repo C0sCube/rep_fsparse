@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_69.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC ELSS - Tax Saver Fund",
+        "scheme_launch_date": "19960331",
+        "benchmark_index": [
+          "NIFTY 500 Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Amar Kalkundrikar",
+            "managing_fund_since": "20250808",
+            "total_exp": "Over 24 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "500",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "162707400000",
+        "load": "Nil",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": "14.827%",
+          "beta": "0.850",
+          "sharpe": "0.532",
+          "information_ratio": {
+            "Regular": "-0.52",
+            "Direct": "-0.38"
+          },
+          "gross_port_turnover_ratio": "27.18%",
+          "equity_port_turnover_ratio": "27.06%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "27.06%",
+          "gross_turnover": "27.18%",
+          "portfolio_beta": "0.850",
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_49.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Balanced Advantage Fund",
+        "scheme_launch_date": "19940101",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 50:50 Index (Total Returns Index)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Gopal Agrawal (Equity Portfolio)",
+            "managing_fund_since": "20220729",
+            "total_exp": "Over 22 years"
+          },
+          {
+            "name": "Ihab Dalwai (Equity Portfolio)",
+            "managing_fund_since": "20260911",
+            "total_exp": "Over 15 years"
+          },
+          {
+            "name": "Arun Agarwal (Arbitrage Assets)",
+            "managing_fund_since": "20221006",
+            "total_exp": "Over 28 years"
+          },
+          {
+            "name": "Nandita Menezes (Arbitrage Assets)",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Anil Bamboli (Debt Portfolio)",
+            "managing_fund_since": "20220729",
+            "total_exp": "Over 31 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹107,529.48Cr.",
+        "load": "In respect of each purchase / switch-in of Units, upto 15% of the units may be redeemed without any exit load from the date of allotment. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed / switched-out within 1 year from the date of allotment of units. No Exit Load is payable if Units are redeemed / switched-out after 1 year from the date of allotment",
+        "riskometer": "The risk of the benchmark is high",
+        "riskometer_benchmark": "Benchmark and Scheme Riskometer as on November 30, 2026 For latest riskometer, investors may refer to the Monthly Portfolios disclosed on the website of the fund viz. www.hdfcfund.com",
+        "metrics": {
+          "std_dev": "11.422%",
+          "beta": "1.223",
+          "sharpe": "0.462",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "15.85%",
+          "equity_port_turnover_ratio": "11.92%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "6.69 Years",
+          "macaulay_duration": "4.40 Years",
+          "mod_duration": "4.14 Years",
+          "ytm": "8.17%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

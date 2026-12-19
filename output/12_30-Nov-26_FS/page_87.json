@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_87.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Money Market Fund",
+        "scheme_launch_date": "19991118",
+        "benchmark_index": [
+          "CRISIL Money Market A-I Index"
+        ],
+        "fund_manager": [
+          {
+            "name": "Praveen Jain",
+            "managing_fund_since": "20240831",
+            "total_exp": "Over 21 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹28,238.12Cr.",
+        "load": "Nil",
+        "riskometer": "low to moderate",
+        "riskometer_benchmark": "low to moderate",
+        "metrics": {
+          "std_dev": "NA",
+          "beta": "NA",
+          "sharpe": "NA",
+          "information_ratio": null,
+          "gross_port_turnover_ratio": null,
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "109 Days",
+          "macaulay_duration": "108 Days",
+          "mod_duration": "100 Days",
+          "ytm": "7.87%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

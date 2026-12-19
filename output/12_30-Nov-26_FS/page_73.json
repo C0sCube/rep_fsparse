@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_73.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Retirement Fund - Equity Plan",
+        "scheme_launch_date": "20160225",
+        "benchmark_index": [
+          "NIFTY 500 (Total Returns Index)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Anupam Joshi (Debt Assets)",
+            "managing_fund_since": "20260307",
+            "total_exp": "Over 20 years"
+          },
+          {
+            "name": "Arun Agarwal (Arbitrage Assets)",
+            "managing_fund_since": "20250401",
+            "total_exp": "Over 28 years"
+          },
+          {
+            "name": "Nandita Menezes (Arbitrage Assets)",
+            "managing_fund_since": "20250401",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Chirag Setalvad (Equity Assets)",
+            "managing_fund_since": "20260901",
+            "total_exp": "Over 29 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹7,214.63Cr.",
+        "load": "Existing investments by investors including SIP / STP registrations (as until June 1, 2018): Exit Load (Upon completion of lock-in period of 5 years) In respect of each purchase/switch-in of units offered under the respective Investment Plan(s):- An Exit Load of 1% is payable if Units are redeemed/ switched-out before completion of 60 years of age. No Exit Load is payable if Units are redeemed / switched-out on or after attainment of 60 years of age. Fresh investments by investors including SIP / STP registrations, etc (effective June 2, 2018): Exit Load (Upon completion of lock-in period) Nil Note: No Exit Load shall be imposed for switching between Investment Plan(s) and Plans/Options within the Investment Plan(s), subject to completion of lock-in period. Investors are requested to note that Switch is treated as redemption and entails tax consequences.",
+        "riskometer": "Very High Risk",
+        "riskometer_benchmark": "Very High Risk",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "11.00%",
+          "equity_port_turnover_ratio": "11.00%",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "NA",
+          "macaulay_duration": "NA",
+          "mod_duration": "NA",
+          "ytm": "NA",
+          "duration": "NA",
+          "effective_duration": "NA",
+          "equity_turnover": "11.00%",
+          "gross_turnover": "11.00%",
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": "NA"
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}

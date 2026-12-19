@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_1_FS.pdf",
+    "source_image": "page_45.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC NIFTY100 Low Volatility 30 Index Fund",
+        "scheme_launch_date": "20240710",
+        "benchmark_index": [
+          "NIFTY100 Low Volatility 30 Index (TRI)"
+        ],
+        "fund_manager": [
+          {
+            "name": "Nandita Meneses",
+            "managing_fund_since": "20250329",
+            "total_exp": "Over 4 years"
+          },
+          {
+            "name": "Arun Agarwal",
+            "managing_fund_since": "20240710",
+            "total_exp": "Over 28 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "21087000000",
+        "load": "Nil",
+        "riskometer": "very high",
+        "riskometer_benchmark": "very high",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "31.70%",
+          "equity_port_turnover_ratio": "31.70%",
+          "tracking_error": "0.08%",
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity - convert days, months to years": null,
+          "macaulay_duration - convert days, months to years": null,
+          "mod_duration - convert days, months to years": null,
+          "ytm": null,
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": "31.70%",
+          "gross_turnover": "31.70%",
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": "-0.48",
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund"
+      }
+    }
+  ]
+}

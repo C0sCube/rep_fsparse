@@ -1,0 +1,4249 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_1_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty 50 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "7",
+            "benchmark_index": "7",
+            "count": 56,
+            "fund_manager_managing_fund_since": "7",
+            "fund_manager_name": "7",
+            "fund_manager_qualification": "7",
+            "fund_manager_total_exp": "7",
+            "load_exit": "7",
+            "main_scheme_name": "7",
+            "metrics_annualized_portfolio_yield": "7",
+            "metrics_port_turnover_ratio": "7",
+            "min_addl_amt": "7",
+            "min_addl_amt_multiple": "7",
+            "min_amt": "7",
+            "min_amt_multiple": "7",
+            "monthly_aaum_date": "7",
+            "monthly_aaum_value": "7",
+            "mutual_fund_name": "7",
+            "riskometer": "7",
+            "riskometer_benchmark": "7",
+            "scheme_launch_date": "7"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "August 24, Over 28 Arun Agarwal 2020",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 0.25% is payable if Units are redeemed switched-out within 3 days from the date of allotment. No Exit load is payable if units are redeemed switched-out after 3 days from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty 50 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "6.07"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "24,772.99Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "7",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20020717"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 100 Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "9",
+            "benchmark_index": "9",
+            "count": 56,
+            "fund_manager_managing_fund_since": "9",
+            "fund_manager_name": "9",
+            "fund_manager_qualification": "9",
+            "fund_manager_total_exp": "9",
+            "load_exit": "9",
+            "main_scheme_name": "9",
+            "metrics_annualized_portfolio_yield": "9",
+            "metrics_port_turnover_ratio": "9",
+            "min_addl_amt": "9",
+            "min_addl_amt_multiple": "9",
+            "min_amt": "9",
+            "min_amt_multiple": "9",
+            "monthly_aaum_date": "9",
+            "monthly_aaum_value": "9",
+            "mutual_fund_name": "9",
+            "riskometer": "9",
+            "riskometer_benchmark": "9",
+            "scheme_launch_date": "9"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "March 4, 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY 100 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "10.32"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "512.16Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "9",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220223"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE SENSEX Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "11",
+            "benchmark_index": "11",
+            "count": 56,
+            "fund_manager_managing_fund_since": "11",
+            "fund_manager_name": "11",
+            "fund_manager_qualification": "11",
+            "fund_manager_total_exp": "11",
+            "load_exit": "11",
+            "main_scheme_name": "11",
+            "metrics_annualized_portfolio_yield": "11",
+            "metrics_port_turnover_ratio": "11",
+            "min_addl_amt": "11",
+            "min_addl_amt_multiple": "11",
+            "min_amt": "11",
+            "min_amt_multiple": "11",
+            "monthly_aaum_date": "11",
+            "monthly_aaum_value": "11",
+            "mutual_fund_name": "11",
+            "riskometer": "11",
+            "riskometer_benchmark": "11",
+            "scheme_launch_date": "11"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "August 24, Over 28 Arun Agarwal 2020",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 0.25% is payable if Units are redeemed switched-out within 3 days from the date of allotment. No Exit load is payable if units are redeemed switched-out after 3 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC BSE Sensex Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "6.88"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "8,995.62Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "11",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20020717"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "13",
+            "benchmark_index": "13",
+            "count": 56,
+            "fund_manager_managing_fund_since": "13",
+            "fund_manager_name": "13",
+            "fund_manager_qualification": "13",
+            "fund_manager_total_exp": "13",
+            "load_exit": "13",
+            "main_scheme_name": "13",
+            "metrics_annualized_portfolio_yield": "13",
+            "metrics_port_turnover_ratio": "13",
+            "min_addl_amt": "13",
+            "min_addl_amt_multiple": "13",
+            "min_amt": "13",
+            "min_amt_multiple": "13",
+            "monthly_aaum_date": "13",
+            "monthly_aaum_value": "13",
+            "mutual_fund_name": "13",
+            "riskometer": "13",
+            "riskometer_benchmark": "13",
+            "scheme_launch_date": "13"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 21, 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC BSE 500 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "10.75"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "347.64Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "13",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230421"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE India Sector Leaders Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "15",
+            "benchmark_index": "15",
+            "count": 56,
+            "fund_manager_managing_fund_since": "15",
+            "fund_manager_name": "15",
+            "fund_manager_qualification": "15",
+            "fund_manager_total_exp": "15",
+            "load_exit": "15",
+            "main_scheme_name": "15",
+            "metrics_annualized_portfolio_yield": "15",
+            "metrics_port_turnover_ratio": "15",
+            "min_addl_amt": "15",
+            "min_addl_amt_multiple": "15",
+            "min_amt": "15",
+            "min_amt_multiple": "15",
+            "monthly_aaum_date": "15",
+            "monthly_aaum_value": "15",
+            "mutual_fund_name": "15",
+            "riskometer": "15",
+            "riskometer_benchmark": "15",
+            "scheme_launch_date": "15"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "November 26, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "November 26, Over 28 Arun Agarwal 2025",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC BSE India Sector Leaders Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "23.44"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "170.15Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "15",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20251126"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE REITS and Commercial Real Estate Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "17",
+            "benchmark_index": "17",
+            "count": 56,
+            "fund_manager_managing_fund_since": "17",
+            "fund_manager_name": "17",
+            "fund_manager_qualification": "17",
+            "fund_manager_total_exp": "17",
+            "load_exit": "17",
+            "main_scheme_name": "17",
+            "metrics_annualized_portfolio_yield": "17",
+            "min_addl_amt": "17",
+            "min_addl_amt_multiple": "17",
+            "min_amt": "17",
+            "min_amt_multiple": "17",
+            "monthly_aaum_date": "17",
+            "monthly_aaum_value": "17",
+            "mutual_fund_name": "17",
+            "riskometer": "17",
+            "riskometer_benchmark": "17",
+            "scheme_launch_date": "17"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 22, Nandita Menezes Over 4 Years 2026",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "September 22, Over 28 Arun Agarwal 2026",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units an Exit Load of 0.50% is payable if Units are redeemed switched out within 3 months from the date of allotment. No Exit Load is payable if Units are redeemed switched-out on or after 3 months from the date of allotment. In respect of Systematic Transactions such as SIP, STPs etc., Exit Load, if any, prevailing on the date of registration enrolment shall be levied. No Exit Load shall be levied on bonus units and on units allotted on reinvestment of I"
+          }
+        ],
+        "main_scheme_name": "HDFC BSE REITS and Commercial Real Estate Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "40.43Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "17",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260922"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Next 50 Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "19",
+            "benchmark_index": "19",
+            "count": 56,
+            "fund_manager_managing_fund_since": "19",
+            "fund_manager_name": "19",
+            "fund_manager_qualification": "19",
+            "fund_manager_total_exp": "19",
+            "load_exit": "19",
+            "main_scheme_name": "19",
+            "metrics_annualized_portfolio_yield": "19",
+            "metrics_port_turnover_ratio": "19",
+            "min_addl_amt": "19",
+            "min_addl_amt_multiple": "19",
+            "min_amt": "19",
+            "min_amt_multiple": "19",
+            "monthly_aaum_date": "19",
+            "monthly_aaum_value": "19",
+            "mutual_fund_name": "19",
+            "riskometer": "19",
+            "riskometer_benchmark": "19",
+            "scheme_launch_date": "19"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 01, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Next 50 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "29.88"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,738.54Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "19",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20211103"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Midcap 150 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "21",
+            "benchmark_index": "21",
+            "count": 56,
+            "fund_manager_managing_fund_since": "21",
+            "fund_manager_name": "21",
+            "fund_manager_qualification": "21",
+            "fund_manager_total_exp": "21",
+            "load_exit": "21",
+            "main_scheme_name": "21",
+            "metrics_annualized_portfolio_yield": "21",
+            "metrics_port_turnover_ratio": "21",
+            "min_addl_amt": "21",
+            "min_addl_amt_multiple": "21",
+            "min_amt": "21",
+            "min_amt_multiple": "21",
+            "monthly_aaum_date": "21",
+            "monthly_aaum_value": "21",
+            "mutual_fund_name": "21",
+            "riskometer": "21",
+            "riskometer_benchmark": "21",
+            "scheme_launch_date": "21"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 21, 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Midcap 150 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "29.48"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "745.97Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "21",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230421"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Smallcap 250 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "23",
+            "benchmark_index": "23",
+            "count": 56,
+            "fund_manager_managing_fund_since": "23",
+            "fund_manager_name": "23",
+            "fund_manager_qualification": "23",
+            "fund_manager_total_exp": "23",
+            "load_exit": "23",
+            "main_scheme_name": "23",
+            "metrics_annualized_portfolio_yield": "23",
+            "metrics_port_turnover_ratio": "23",
+            "min_addl_amt": "23",
+            "min_addl_amt_multiple": "23",
+            "min_amt": "23",
+            "min_amt_multiple": "23",
+            "monthly_aaum_date": "23",
+            "monthly_aaum_value": "23",
+            "mutual_fund_name": "23",
+            "riskometer": "23",
+            "riskometer_benchmark": "23",
+            "scheme_launch_date": "23"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 21, 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Smallcap 250 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "38.11"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "767.88Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "23",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230421"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty LargeMidcap 250 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "25",
+            "benchmark_index": "25",
+            "count": 56,
+            "fund_manager_managing_fund_since": "25",
+            "fund_manager_name": "25",
+            "fund_manager_qualification": "25",
+            "fund_manager_total_exp": "25",
+            "load_exit": "25",
+            "main_scheme_name": "25",
+            "metrics_annualized_portfolio_yield": "25",
+            "metrics_port_turnover_ratio": "25",
+            "min_addl_amt": "25",
+            "min_addl_amt_multiple": "25",
+            "min_amt": "25",
+            "min_amt_multiple": "25",
+            "monthly_aaum_date": "25",
+            "monthly_aaum_value": "25",
+            "mutual_fund_name": "25",
+            "riskometer": "25",
+            "riskometer_benchmark": "25",
+            "scheme_launch_date": "25"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "October Over 28 Arun Agarwal 9,2024",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty LargeMidcap 250 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "21.50"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "498.90Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "25",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20241009"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty500 Multicap 50:25:25 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "27",
+            "benchmark_index": "27",
+            "count": 56,
+            "fund_manager_managing_fund_since": "27",
+            "fund_manager_name": "27",
+            "fund_manager_qualification": "27",
+            "fund_manager_total_exp": "27",
+            "load_exit": "27",
+            "main_scheme_name": "27",
+            "metrics_annualized_portfolio_yield": "27",
+            "metrics_port_turnover_ratio": "27",
+            "min_addl_amt": "27",
+            "min_addl_amt_multiple": "27",
+            "min_amt": "27",
+            "min_amt_multiple": "27",
+            "monthly_aaum_date": "27",
+            "monthly_aaum_value": "27",
+            "mutual_fund_name": "27",
+            "riskometer": "27",
+            "riskometer_benchmark": "27",
+            "scheme_launch_date": "27"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "August 23, Over 28 Arun Agarwal 2024",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY500 MULTICAP 50:25:25 INDEX FUND",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "20.62"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "546.58Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "27",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240823"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Realty Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "29",
+            "benchmark_index": "29",
+            "count": 56,
+            "fund_manager_managing_fund_since": "29",
+            "fund_manager_name": "29",
+            "fund_manager_qualification": "29",
+            "fund_manager_total_exp": "29",
+            "load_exit": "29",
+            "main_scheme_name": "29",
+            "metrics_annualized_portfolio_yield": "29",
+            "metrics_port_turnover_ratio": "29",
+            "min_addl_amt": "29",
+            "min_addl_amt_multiple": "29",
+            "min_amt": "29",
+            "min_amt_multiple": "29",
+            "monthly_aaum_date": "29",
+            "monthly_aaum_value": "29",
+            "mutual_fund_name": "29",
+            "riskometer": "29",
+            "riskometer_benchmark": "29",
+            "scheme_launch_date": "29"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 26, 2024",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Realty Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "23.80"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "193.51Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "29",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240326"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty India Digital Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "31",
+            "benchmark_index": "31",
+            "count": 56,
+            "fund_manager_managing_fund_since": "31",
+            "fund_manager_name": "31",
+            "fund_manager_qualification": "31",
+            "fund_manager_total_exp": "31",
+            "load_exit": "31",
+            "main_scheme_name": "31",
+            "metrics_annualized_portfolio_yield": "31",
+            "metrics_port_turnover_ratio": "31",
+            "min_addl_amt": "31",
+            "min_addl_amt_multiple": "31",
+            "min_amt": "31",
+            "min_amt_multiple": "31",
+            "monthly_aaum_date": "31",
+            "monthly_aaum_value": "31",
+            "mutual_fund_name": "31",
+            "riskometer": "31",
+            "riskometer_benchmark": "31",
+            "scheme_launch_date": "31"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "December 11, Over 28 Arun Agarwal 2024",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty India Digital Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "31.19"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "152.67Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "31",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20241211"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty India Consumption Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "33",
+            "benchmark_index": "33",
+            "count": 56,
+            "fund_manager_managing_fund_since": "33",
+            "fund_manager_name": "33",
+            "fund_manager_qualification": "33",
+            "fund_manager_total_exp": "33",
+            "load_exit": "33",
+            "main_scheme_name": "33",
+            "metrics_annualized_portfolio_yield": "33",
+            "min_addl_amt": "33",
+            "min_addl_amt_multiple": "33",
+            "min_amt": "33",
+            "min_amt_multiple": "33",
+            "monthly_aaum_date": "33",
+            "monthly_aaum_value": "33",
+            "mutual_fund_name": "33",
+            "riskometer": "33",
+            "riskometer_benchmark": "33",
+            "scheme_launch_date": "33"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 18, Nandita Menezes Over 4 Years 2026",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 18, Over 28 Arun Agarwal 2026",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty India Consumption Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "107.97Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "33",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260218"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty Auto Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "35",
+            "benchmark_index": "35",
+            "count": 56,
+            "fund_manager_managing_fund_since": "35",
+            "fund_manager_name": "35",
+            "fund_manager_qualification": "35",
+            "fund_manager_total_exp": "35",
+            "load_exit": "35",
+            "main_scheme_name": "35",
+            "metrics_annualized_portfolio_yield": "35",
+            "min_addl_amt": "35",
+            "min_addl_amt_multiple": "35",
+            "min_amt": "35",
+            "min_amt_multiple": "35",
+            "monthly_aaum_date": "35",
+            "monthly_aaum_value": "35",
+            "mutual_fund_name": "35",
+            "riskometer": "35",
+            "riskometer_benchmark": "35",
+            "scheme_launch_date": "35"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 7, 2026",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "July 7, 2026",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty Auto Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "151.35Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "35",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260707"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty Top 20 Equal Weight Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "37",
+            "benchmark_index": "37",
+            "count": 56,
+            "fund_manager_managing_fund_since": "37",
+            "fund_manager_name": "37",
+            "fund_manager_qualification": "37",
+            "fund_manager_total_exp": "37",
+            "load_exit": "37",
+            "main_scheme_name": "37",
+            "metrics_annualized_portfolio_yield": "37",
+            "metrics_port_turnover_ratio": "37",
+            "min_addl_amt": "37",
+            "min_addl_amt_multiple": "37",
+            "min_amt": "37",
+            "min_amt_multiple": "37",
+            "monthly_aaum_date": "37",
+            "monthly_aaum_value": "37",
+            "mutual_fund_name": "37",
+            "riskometer": "37",
+            "riskometer_benchmark": "37",
+            "scheme_launch_date": "37"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "March 25, Over 28 Arun Agarwal 2025",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty Top 20 Equal Weight Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "49.08"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "102.31Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "37",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250325"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY50 Equal Weight Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "39",
+            "benchmark_index": "39",
+            "count": 56,
+            "fund_manager_managing_fund_since": "39",
+            "fund_manager_name": "39",
+            "fund_manager_qualification": "39",
+            "fund_manager_total_exp": "39",
+            "load_exit": "39",
+            "main_scheme_name": "39",
+            "metrics_annualized_portfolio_yield": "39",
+            "metrics_port_turnover_ratio": "39",
+            "min_addl_amt": "39",
+            "min_addl_amt_multiple": "39",
+            "min_amt": "39",
+            "min_amt_multiple": "39",
+            "monthly_aaum_date": "39",
+            "monthly_aaum_value": "39",
+            "mutual_fund_name": "39",
+            "riskometer": "39",
+            "riskometer_benchmark": "39",
+            "scheme_launch_date": "39"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 01, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY50 Equal Weight Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "28.45"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,778.34Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "39",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20210820"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 100 Equal Weight Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "41",
+            "benchmark_index": "41",
+            "count": 56,
+            "fund_manager_managing_fund_since": "41",
+            "fund_manager_name": "41",
+            "fund_manager_qualification": "41",
+            "fund_manager_total_exp": "41",
+            "load_exit": "41",
+            "main_scheme_name": "41",
+            "metrics_annualized_portfolio_yield": "41",
+            "metrics_port_turnover_ratio": "41",
+            "min_addl_amt": "41",
+            "min_addl_amt_multiple": "41",
+            "min_amt": "41",
+            "min_amt_multiple": "41",
+            "monthly_aaum_date": "41",
+            "monthly_aaum_value": "41",
+            "mutual_fund_name": "41",
+            "riskometer": "41",
+            "riskometer_benchmark": "41",
+            "scheme_launch_date": "41"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "March 4, 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY 100 Equal Weight Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "52.72"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "515.89Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "41",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220223"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY200 Momentum 30 Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "43",
+            "benchmark_index": "43",
+            "count": 56,
+            "fund_manager_managing_fund_since": "43",
+            "fund_manager_name": "43",
+            "fund_manager_qualification": "43",
+            "fund_manager_total_exp": "43",
+            "load_exit": "43",
+            "main_scheme_name": "43",
+            "metrics_annualized_portfolio_yield": "43",
+            "metrics_port_turnover_ratio": "43",
+            "min_addl_amt": "43",
+            "min_addl_amt_multiple": "43",
+            "min_amt": "43",
+            "min_amt_multiple": "43",
+            "monthly_aaum_date": "43",
+            "monthly_aaum_value": "43",
+            "mutual_fund_name": "43",
+            "riskometer": "43",
+            "riskometer_benchmark": "43",
+            "scheme_launch_date": "43"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 28, Over 28 Arun Agarwal 2024",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY200 Momentum 30 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "151.90"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "568.95Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "43",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240228"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY100 Low Volatility 30 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "45",
+            "benchmark_index": "45",
+            "count": 56,
+            "fund_manager_managing_fund_since": "45",
+            "fund_manager_name": "45",
+            "fund_manager_qualification": "45",
+            "fund_manager_total_exp": "45",
+            "load_exit": "45",
+            "main_scheme_name": "45",
+            "metrics_annualized_portfolio_yield": "45",
+            "metrics_port_turnover_ratio": "45",
+            "min_addl_amt": "45",
+            "min_addl_amt_multiple": "45",
+            "min_amt": "45",
+            "min_amt_multiple": "45",
+            "monthly_aaum_date": "45",
+            "monthly_aaum_value": "45",
+            "mutual_fund_name": "45",
+            "riskometer": "45",
+            "riskometer_benchmark": "45",
+            "scheme_launch_date": "45"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "July 10, 2024",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY100 Low Volatility 30 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "31.70"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "210.87Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "45",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240710"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty100 Quality 30 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "47",
+            "benchmark_index": "47",
+            "count": 56,
+            "fund_manager_managing_fund_since": "47",
+            "fund_manager_name": "47",
+            "fund_manager_qualification": "47",
+            "fund_manager_total_exp": "47",
+            "load_exit": "47",
+            "main_scheme_name": "47",
+            "metrics_annualized_portfolio_yield": "47",
+            "metrics_port_turnover_ratio": "47",
+            "min_addl_amt": "47",
+            "min_addl_amt_multiple": "47",
+            "min_amt": "47",
+            "min_amt_multiple": "47",
+            "monthly_aaum_date": "47",
+            "monthly_aaum_value": "47",
+            "mutual_fund_name": "47",
+            "riskometer": "47",
+            "riskometer_benchmark": "47",
+            "scheme_launch_date": "47"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 20, Over 28 Arun Agarwal 2025",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty100 Quality 30 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "25.23"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "138.76Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "47",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250220"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70:30 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "49",
+            "benchmark_index": "49",
+            "count": 56,
+            "fund_manager_managing_fund_since": "49",
+            "fund_manager_name": "49",
+            "fund_manager_qualification": "49",
+            "fund_manager_total_exp": "49",
+            "load_exit": "49",
+            "main_scheme_name": "49",
+            "metrics_annualized_portfolio_yield": "49",
+            "min_addl_amt": "49",
+            "min_addl_amt_multiple": "49",
+            "min_amt": "49",
+            "min_amt_multiple": "49",
+            "monthly_aaum_date": "49",
+            "monthly_aaum_value": "49",
+            "mutual_fund_name": "49",
+            "riskometer": "49",
+            "riskometer_benchmark": "49",
+            "scheme_launch_date": "49"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 23, Nandita Menezes Over 4 Years 2026",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "October 23, Over 28 Arun Agarwal 2026",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "October 23, Over 17 Sankalp Baid 2026",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty LargeMidcap250 Plus 8-13 yr G-Sec 70:30 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "22.11Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "49",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20261023"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL-IBX Financial Services 3-6 Months Debt Index ( the Underlying Index )"
+        ],
+        "field_location": [
+          {
+            "amc_name": "51",
+            "benchmark_index": "51",
+            "count": 56,
+            "fund_manager_managing_fund_since": "51",
+            "fund_manager_name": "51",
+            "fund_manager_qualification": "51",
+            "fund_manager_total_exp": "51",
+            "load_exit": "51",
+            "main_scheme_name": "51",
+            "metrics_annualized_portfolio_yield": "51",
+            "metrics_avg_maturity": "51",
+            "metrics_macaulay": "51",
+            "metrics_mod_duration": "51",
+            "min_addl_amt": "51",
+            "min_addl_amt_multiple": "51",
+            "min_amt": "51",
+            "min_amt_multiple": "51",
+            "monthly_aaum_date": "51",
+            "monthly_aaum_value": "51",
+            "mutual_fund_name": "51",
+            "riskometer": "51",
+            "riskometer_benchmark": "51",
+            "scheme_launch_date": "51"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May 6, 2025",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC CRISIL-IBX Financial Services 3-6 Months Debt Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.99%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.27"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.27"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.25"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,102.28Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "51",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250506"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL-IBX Financial Services 9-12 Months Debt Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "53",
+            "benchmark_index": "53",
+            "count": 56,
+            "fund_manager_managing_fund_since": "53",
+            "fund_manager_name": "53",
+            "fund_manager_qualification": "53",
+            "fund_manager_total_exp": "53",
+            "load_exit": "53",
+            "main_scheme_name": "53",
+            "metrics_annualized_portfolio_yield": "53",
+            "metrics_avg_maturity": "53",
+            "metrics_macaulay": "53",
+            "metrics_mod_duration": "53",
+            "metrics_port_turnover_ratio": "53",
+            "min_addl_amt": "53",
+            "min_addl_amt_multiple": "53",
+            "min_amt": "53",
+            "min_amt_multiple": "53",
+            "monthly_aaum_date": "53",
+            "monthly_aaum_value": "53",
+            "mutual_fund_name": "53",
+            "riskometer": "53",
+            "riskometer_benchmark": "53",
+            "scheme_launch_date": "53"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 24, Over 20 Anupam Joshi 2026",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 24, Over 21 Praveen Jain 2026",
+            "name": "Praveen Jain",
+            "qualification": "",
+            "total_exp": "21"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC CRISIL-IBX Financial Services 9-12 Months Debt Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.57%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.74"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.72"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.66"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,415.64Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "53",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260324"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY G-Sec Dec 2026 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "55",
+            "benchmark_index": "55",
+            "count": 56,
+            "fund_manager_managing_fund_since": "55",
+            "fund_manager_name": "55",
+            "fund_manager_qualification": "55",
+            "fund_manager_total_exp": "55",
+            "load_exit": "55",
+            "main_scheme_name": "55",
+            "metrics_annualized_portfolio_yield": "55",
+            "metrics_avg_maturity": "55",
+            "metrics_macaulay": "55",
+            "metrics_mod_duration": "55",
+            "metrics_port_turnover_ratio": "55",
+            "min_addl_amt": "55",
+            "min_addl_amt_multiple": "55",
+            "min_amt": "55",
+            "min_amt_multiple": "55",
+            "monthly_aaum_date": "55",
+            "monthly_aaum_value": "55",
+            "mutual_fund_name": "55",
+            "riskometer": "55",
+            "riskometer_benchmark": "55",
+            "scheme_launch_date": "55"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, Over 20 Anupam Joshi 2024",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 01, Over 17 Sankalp Baid 2025",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty G-Sec Dec 2026 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 5.66%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.0"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.0"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.0"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "901.50Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "55",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221110"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY G-Sec Jun 2027 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "57",
+            "benchmark_index": "57",
+            "count": 56,
+            "fund_manager_managing_fund_since": "57",
+            "fund_manager_name": "57",
+            "fund_manager_qualification": "57",
+            "fund_manager_total_exp": "57",
+            "load_exit": "57",
+            "main_scheme_name": "57",
+            "metrics_annualized_portfolio_yield": "57",
+            "metrics_avg_maturity": "57",
+            "metrics_macaulay": "57",
+            "metrics_mod_duration": "57",
+            "metrics_port_turnover_ratio": "57",
+            "min_addl_amt": "57",
+            "min_addl_amt_multiple": "57",
+            "min_amt": "57",
+            "min_amt_multiple": "57",
+            "monthly_aaum_date": "57",
+            "monthly_aaum_value": "57",
+            "mutual_fund_name": "57",
+            "riskometer": "57",
+            "riskometer_benchmark": "57",
+            "scheme_launch_date": "57"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, 2024",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 01, 2025",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty G-Sec Jun 2027 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 6.69%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.53"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.52"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.5"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "554.80Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "57",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221209"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY G- Sec Apr 2029 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "59",
+            "benchmark_index": "59",
+            "count": 56,
+            "fund_manager_managing_fund_since": "59",
+            "fund_manager_name": "59",
+            "fund_manager_qualification": "59",
+            "fund_manager_total_exp": "59",
+            "load_exit": "59",
+            "main_scheme_name": "59",
+            "metrics_annualized_portfolio_yield": "59",
+            "metrics_avg_maturity": "59",
+            "metrics_macaulay": "59",
+            "metrics_mod_duration": "59",
+            "metrics_port_turnover_ratio": "59",
+            "min_addl_amt": "59",
+            "min_addl_amt_multiple": "59",
+            "min_amt": "59",
+            "min_amt_multiple": "59",
+            "monthly_aaum_date": "59",
+            "monthly_aaum_value": "59",
+            "mutual_fund_name": "59",
+            "riskometer": "59",
+            "riskometer_benchmark": "59",
+            "scheme_launch_date": "59"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, Over 20 Anupam Joshi 2024",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 01, Over 17 Sankalp Baid 2025",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY G-Sec Apr 2029 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.03%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "2.38"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.21"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.13"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "154.51Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "59",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230310"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY G-Sec July 2031 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "61",
+            "benchmark_index": "61",
+            "count": 56,
+            "fund_manager_managing_fund_since": "61",
+            "fund_manager_name": "61",
+            "fund_manager_qualification": "61",
+            "fund_manager_total_exp": "61",
+            "load_exit": "61",
+            "main_scheme_name": "61",
+            "metrics_annualized_portfolio_yield": "61",
+            "metrics_avg_maturity": "61",
+            "metrics_macaulay": "61",
+            "metrics_mod_duration": "61",
+            "metrics_port_turnover_ratio": "61",
+            "min_addl_amt": "61",
+            "min_addl_amt_multiple": "61",
+            "min_amt": "61",
+            "min_amt_multiple": "61",
+            "monthly_aaum_date": "61",
+            "monthly_aaum_value": "61",
+            "mutual_fund_name": "61",
+            "riskometer": "61",
+            "riskometer_benchmark": "61",
+            "scheme_launch_date": "61"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, Over 20 Anupam Joshi 2024",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 01, Over 17 Sankalp Baid 2025",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty G-Sec Jul 2031 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.31%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "4.54"
+          },
+          {
+            "name": "macaulay",
+            "value": "3.91"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.78"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "618.67Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "61",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221110"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY G-Sec Sep 2032 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "63",
+            "benchmark_index": "63",
+            "count": 56,
+            "fund_manager_managing_fund_since": "63",
+            "fund_manager_name": "63",
+            "fund_manager_qualification": "63",
+            "fund_manager_total_exp": "63",
+            "load_exit": "63",
+            "main_scheme_name": "63",
+            "metrics_annualized_portfolio_yield": "63",
+            "metrics_avg_maturity": "63",
+            "metrics_macaulay": "63",
+            "metrics_mod_duration": "63",
+            "metrics_port_turnover_ratio": "63",
+            "min_addl_amt": "63",
+            "min_addl_amt_multiple": "63",
+            "min_amt": "63",
+            "min_amt_multiple": "63",
+            "monthly_aaum_date": "63",
+            "monthly_aaum_value": "63",
+            "mutual_fund_name": "63",
+            "riskometer": "63",
+            "riskometer_benchmark": "63",
+            "scheme_launch_date": "63"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, Over 20 Anupam Joshi 2024",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 01, Over 17 Sankalp Baid 2025",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty G-Sec Sep 2032 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.38%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "5.69"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.66"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.5"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "610.72Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "63",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221209"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY G-Sec Jun 2036 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "65",
+            "benchmark_index": "65",
+            "count": 56,
+            "fund_manager_managing_fund_since": "65",
+            "fund_manager_name": "65",
+            "fund_manager_qualification": "65",
+            "fund_manager_total_exp": "65",
+            "load_exit": "65",
+            "main_scheme_name": "65",
+            "metrics_annualized_portfolio_yield": "65",
+            "metrics_avg_maturity": "65",
+            "metrics_macaulay": "65",
+            "metrics_mod_duration": "65",
+            "metrics_port_turnover_ratio": "65",
+            "min_addl_amt": "65",
+            "min_addl_amt_multiple": "65",
+            "min_amt": "65",
+            "min_amt_multiple": "65",
+            "monthly_aaum_date": "65",
+            "monthly_aaum_value": "65",
+            "mutual_fund_name": "65",
+            "riskometer": "65",
+            "riskometer_benchmark": "65",
+            "scheme_launch_date": "65"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, 2024",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 01, 2025",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY G-sec Jun 2036 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.45%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "9.41"
+          },
+          {
+            "name": "macaulay",
+            "value": "6.9"
+          },
+          {
+            "name": "mod_duration",
+            "value": "6.65"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "823.36Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "65",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230315"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY SDL Plus G-Sec Jun 2027 40:60 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "67",
+            "benchmark_index": "67",
+            "count": 56,
+            "fund_manager_managing_fund_since": "67",
+            "fund_manager_name": "67",
+            "fund_manager_qualification": "67",
+            "fund_manager_total_exp": "67",
+            "load_exit": "67",
+            "main_scheme_name": "67",
+            "metrics_annualized_portfolio_yield": "67",
+            "metrics_avg_maturity": "67",
+            "metrics_macaulay": "67",
+            "metrics_mod_duration": "67",
+            "metrics_port_turnover_ratio": "67",
+            "min_addl_amt": "67",
+            "min_addl_amt_multiple": "67",
+            "min_amt": "67",
+            "min_amt_multiple": "67",
+            "monthly_aaum_date": "67",
+            "monthly_aaum_value": "67",
+            "mutual_fund_name": "67",
+            "riskometer": "67",
+            "riskometer_benchmark": "67",
+            "scheme_launch_date": "67"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, Over 20 Anupam Joshi 2024",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "March 01, Over 17 Sankalp Baid 2025",
+            "name": "Sankalp Baid",
+            "qualification": "",
+            "total_exp": "17"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY SDL Plus G-Sec Jun 2027 40:60 Index Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 6.51%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.42"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.41"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.4"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "48.94Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "67",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230323"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty 50 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "69",
+            "benchmark_index": "69",
+            "count": 56,
+            "fund_manager_managing_fund_since": "69",
+            "fund_manager_name": "69",
+            "fund_manager_qualification": "69",
+            "fund_manager_total_exp": "69",
+            "load_exit": "69",
+            "main_scheme_name": "69",
+            "metrics_port_turnover_ratio": "69",
+            "min_addl_amt": "69",
+            "min_addl_amt_multiple": "69",
+            "min_amt": "69",
+            "min_amt_multiple": "69",
+            "monthly_aaum_date": "69",
+            "monthly_aaum_value": "69",
+            "mutual_fund_name": "69",
+            "riskometer": "69",
+            "riskometer_benchmark": "69",
+            "scheme_launch_date": "69"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "August 24, Over 28 Arun Agarwal 2020",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY 50 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 12.38"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "5,392.10Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "69",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20151209"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 100 Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "71",
+            "benchmark_index": "71",
+            "count": 56,
+            "fund_manager_managing_fund_since": "71",
+            "fund_manager_name": "71",
+            "fund_manager_qualification": "71",
+            "fund_manager_total_exp": "71",
+            "load_exit": "71",
+            "main_scheme_name": "71",
+            "metrics_annualized_portfolio_yield": "71",
+            "metrics_port_turnover_ratio": "71",
+            "min_addl_amt": "71",
+            "min_addl_amt_multiple": "71",
+            "min_amt": "71",
+            "min_amt_multiple": "71",
+            "monthly_aaum_date": "71",
+            "monthly_aaum_value": "71",
+            "mutual_fund_name": "71",
+            "riskometer": "71",
+            "riskometer_benchmark": "71",
+            "scheme_launch_date": "71"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "August 05, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY 100 ETF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 21.57"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "46.02Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "71",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220805"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE SENSEX Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "73",
+            "benchmark_index": "73",
+            "count": 56,
+            "fund_manager_managing_fund_since": "73",
+            "fund_manager_name": "73",
+            "fund_manager_qualification": "73",
+            "fund_manager_total_exp": "73",
+            "load_exit": "73",
+            "main_scheme_name": "73",
+            "metrics_port_turnover_ratio": "73",
+            "min_addl_amt": "73",
+            "min_addl_amt_multiple": "73",
+            "min_amt": "73",
+            "min_amt_multiple": "73",
+            "monthly_aaum_date": "73",
+            "monthly_aaum_value": "73",
+            "mutual_fund_name": "73",
+            "riskometer": "73",
+            "riskometer_benchmark": "73",
+            "scheme_launch_date": "73"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "August 24, Over 28 Arun Agarwal 2020",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC BSE SENSEX ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 16.29"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "50000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "564.32Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "73",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20151209"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "75",
+            "benchmark_index": "75",
+            "count": 56,
+            "fund_manager_managing_fund_since": "75",
+            "fund_manager_name": "75",
+            "fund_manager_qualification": "75",
+            "fund_manager_total_exp": "75",
+            "load_exit": "75",
+            "main_scheme_name": "75",
+            "metrics_port_turnover_ratio": "75",
+            "min_addl_amt": "75",
+            "min_addl_amt_multiple": "75",
+            "min_amt": "75",
+            "min_amt_multiple": "75",
+            "monthly_aaum_date": "75",
+            "monthly_aaum_value": "75",
+            "mutual_fund_name": "75",
+            "riskometer": "75",
+            "riskometer_benchmark": "75",
+            "scheme_launch_date": "75"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "February 15, Over 28 Arun Agarwal 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC BSE 500 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 221.49"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "315.50Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "75",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230215"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Next 50 Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "77",
+            "benchmark_index": "77",
+            "count": 56,
+            "fund_manager_managing_fund_since": "77",
+            "fund_manager_name": "77",
+            "fund_manager_qualification": "77",
+            "fund_manager_total_exp": "77",
+            "load_exit": "77",
+            "main_scheme_name": "77",
+            "metrics_port_turnover_ratio": "77",
+            "min_addl_amt": "77",
+            "min_addl_amt_multiple": "77",
+            "min_amt": "77",
+            "min_amt_multiple": "77",
+            "monthly_aaum_date": "77",
+            "monthly_aaum_value": "77",
+            "mutual_fund_name": "77",
+            "riskometer": "77",
+            "riskometer_benchmark": "77",
+            "scheme_launch_date": "77"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "August 05, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Next 50 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 119.40"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "50000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "164.49Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "77",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220805"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Midcap 150 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "79",
+            "benchmark_index": "79",
+            "count": 56,
+            "fund_manager_managing_fund_since": "79",
+            "fund_manager_name": "79",
+            "fund_manager_qualification": "79",
+            "fund_manager_total_exp": "79",
+            "load_exit": "79",
+            "main_scheme_name": "79",
+            "metrics_annualized_portfolio_yield": "79",
+            "metrics_port_turnover_ratio": "79",
+            "min_addl_amt": "79",
+            "min_addl_amt_multiple": "79",
+            "min_amt": "79",
+            "min_amt_multiple": "79",
+            "monthly_aaum_date": "79",
+            "monthly_aaum_value": "79",
+            "mutual_fund_name": "79",
+            "riskometer": "79",
+            "riskometer_benchmark": "79",
+            "scheme_launch_date": "79"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "February 15, Over 28 Arun Agarwal 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Midcap 150 ETF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 35.91"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "161.54Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "79",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230215"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Smallcap 250 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "81",
+            "benchmark_index": "81",
+            "count": 56,
+            "fund_manager_managing_fund_since": "81",
+            "fund_manager_name": "81",
+            "fund_manager_qualification": "81",
+            "fund_manager_total_exp": "81",
+            "load_exit": "81",
+            "main_scheme_name": "81",
+            "metrics_port_turnover_ratio": "81",
+            "min_addl_amt": "81",
+            "min_addl_amt_multiple": "81",
+            "min_amt": "81",
+            "min_amt_multiple": "81",
+            "monthly_aaum_date": "81",
+            "monthly_aaum_value": "81",
+            "mutual_fund_name": "81",
+            "riskometer": "81",
+            "riskometer_benchmark": "81",
+            "scheme_launch_date": "81"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "February 15, Over 28 Arun Agarwal 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Smallcap 250 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 69.17"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,803.42Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "81",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230215"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Bank Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "83",
+            "benchmark_index": "83",
+            "count": 56,
+            "fund_manager_managing_fund_since": "83",
+            "fund_manager_name": "83",
+            "fund_manager_qualification": "83",
+            "fund_manager_total_exp": "83",
+            "load_exit": "83",
+            "main_scheme_name": "83",
+            "metrics_port_turnover_ratio": "83",
+            "min_addl_amt": "83",
+            "min_addl_amt_multiple": "83",
+            "min_amt": "83",
+            "min_amt_multiple": "83",
+            "monthly_aaum_date": "83",
+            "monthly_aaum_value": "83",
+            "mutual_fund_name": "83",
+            "riskometer": "83",
+            "riskometer_benchmark": "83",
+            "scheme_launch_date": "83"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "August 24, Over 28 Arun Agarwal 2020",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Bank ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 31.06"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,267.15Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "83",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20200821"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Private Bank Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "85",
+            "benchmark_index": "85",
+            "count": 56,
+            "fund_manager_managing_fund_since": "85",
+            "fund_manager_name": "85",
+            "fund_manager_qualification": "85",
+            "fund_manager_total_exp": "85",
+            "load_exit": "85",
+            "main_scheme_name": "85",
+            "metrics_port_turnover_ratio": "85",
+            "min_addl_amt": "85",
+            "min_addl_amt_multiple": "85",
+            "min_amt": "85",
+            "min_amt_multiple": "85",
+            "monthly_aaum_date": "85",
+            "monthly_aaum_value": "85",
+            "mutual_fund_name": "85",
+            "riskometer": "85",
+            "riskometer_benchmark": "85",
+            "scheme_launch_date": "85"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "November 16, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Private Bank ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 18.70"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "534.03Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "85",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221116"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY PSU Bank Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "87",
+            "benchmark_index": "87",
+            "count": 56,
+            "fund_manager_managing_fund_since": "87",
+            "fund_manager_name": "87",
+            "fund_manager_qualification": "87",
+            "fund_manager_total_exp": "87",
+            "load_exit": "87",
+            "main_scheme_name": "87",
+            "metrics_port_turnover_ratio": "87",
+            "min_addl_amt": "87",
+            "min_addl_amt_multiple": "87",
+            "min_amt": "87",
+            "min_amt_multiple": "87",
+            "monthly_aaum_date": "87",
+            "monthly_aaum_value": "87",
+            "mutual_fund_name": "87",
+            "riskometer": "87",
+            "riskometer_benchmark": "87",
+            "scheme_launch_date": "87"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "January 31, 2024",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "January 31, 2024",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY PSU BANK ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 231.16"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "55.08Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "87",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240131"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY IT Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "89",
+            "benchmark_index": "89",
+            "count": 56,
+            "fund_manager_managing_fund_since": "89",
+            "fund_manager_name": "89",
+            "fund_manager_qualification": "89",
+            "fund_manager_total_exp": "89",
+            "load_exit": "89",
+            "main_scheme_name": "89",
+            "metrics_port_turnover_ratio": "89",
+            "min_addl_amt": "89",
+            "min_addl_amt_multiple": "89",
+            "min_amt": "89",
+            "min_amt_multiple": "89",
+            "monthly_aaum_date": "89",
+            "monthly_aaum_value": "89",
+            "mutual_fund_name": "89",
+            "riskometer": "89",
+            "riskometer_benchmark": "89",
+            "scheme_launch_date": "89"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "November 16, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY IT ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 66.01"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "76.25Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "89",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221116"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty Metal Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "91",
+            "benchmark_index": "91",
+            "count": 56,
+            "fund_manager_managing_fund_since": "91",
+            "fund_manager_name": "91",
+            "fund_manager_qualification": "91",
+            "fund_manager_total_exp": "91",
+            "load_exit": "91",
+            "main_scheme_name": "91",
+            "metrics_annualized_portfolio_yield": "91",
+            "metrics_port_turnover_ratio": "91",
+            "min_addl_amt": "91",
+            "min_addl_amt_multiple": "91",
+            "min_amt": "91",
+            "min_amt_multiple": "91",
+            "monthly_aaum_date": "91",
+            "monthly_aaum_value": "91",
+            "mutual_fund_name": "91",
+            "riskometer": "91",
+            "riskometer_benchmark": "91",
+            "scheme_launch_date": "91"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 27, 2026",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "July 27, 2026",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          },
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 15 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 15 days from the date of allotment. In respect of Systematic Transactions such as SIP, STPs etc.,Exit Load, if any, prevailing on the date of registration enrolment shall be levied."
+          }
+        ],
+        "main_scheme_name": "HDFC Nifty Metal ETF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": ",",
+        "min_amt_multiple": "12500",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "116.63Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "91",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260727"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "FTSE India Equity Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "93",
+            "benchmark_index": "93",
+            "count": 56,
+            "fund_manager_managing_fund_since": "93",
+            "fund_manager_name": "93",
+            "fund_manager_qualification": "93",
+            "fund_manager_total_exp": "93",
+            "load_exit": "93",
+            "main_scheme_name": "93",
+            "metrics_port_turnover_ratio": "93",
+            "min_addl_amt": "93",
+            "min_addl_amt_multiple": "93",
+            "min_amt": "93",
+            "min_amt_multiple": "93",
+            "monthly_aaum_date": "93",
+            "monthly_aaum_value": "93",
+            "mutual_fund_name": "93",
+            "riskometer": "93",
+            "riskometer_benchmark": "93",
+            "scheme_launch_date": "93"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 12, Abhishek Mor Over 8 Years 2026",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "October 12, Over 28 Arun Agarwal 2026",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC FTSE India Equity ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3.51Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "93",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20261012"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY100 Quality 30 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "95",
+            "benchmark_index": "95",
+            "count": 56,
+            "fund_manager_managing_fund_since": "95",
+            "fund_manager_name": "95",
+            "fund_manager_qualification": "95",
+            "fund_manager_total_exp": "95",
+            "load_exit": "95",
+            "main_scheme_name": "95",
+            "metrics_port_turnover_ratio": "95",
+            "min_addl_amt": "95",
+            "min_addl_amt_multiple": "95",
+            "min_amt": "95",
+            "min_amt_multiple": "95",
+            "monthly_aaum_date": "95",
+            "monthly_aaum_value": "95",
+            "mutual_fund_name": "95",
+            "riskometer": "95",
+            "riskometer_benchmark": "95",
+            "scheme_launch_date": "95"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Over 8 Abhishek Mor 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "September 23, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY100 Quality 30 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 39.84"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "21.38Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "95",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220923"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY50 Value 20 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "97",
+            "benchmark_index": "97",
+            "count": 56,
+            "fund_manager_managing_fund_since": "97",
+            "fund_manager_name": "97",
+            "fund_manager_qualification": "97",
+            "fund_manager_total_exp": "97",
+            "load_exit": "97",
+            "main_scheme_name": "97",
+            "metrics_port_turnover_ratio": "97",
+            "min_addl_amt": "97",
+            "min_addl_amt_multiple": "97",
+            "min_amt": "97",
+            "min_amt_multiple": "97",
+            "monthly_aaum_date": "97",
+            "monthly_aaum_value": "97",
+            "mutual_fund_name": "97",
+            "riskometer": "97",
+            "riskometer_benchmark": "97",
+            "scheme_launch_date": "97"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "September 23, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY50 VALUE 20 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 59.02"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "38.69Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "97",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220923"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Growth Sectors 15 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "99",
+            "benchmark_index": "99",
+            "count": 56,
+            "fund_manager_managing_fund_since": "99",
+            "fund_manager_name": "99",
+            "fund_manager_qualification": "99",
+            "fund_manager_total_exp": "99",
+            "load_exit": "99",
+            "main_scheme_name": "99",
+            "metrics_port_turnover_ratio": "99",
+            "min_addl_amt": "99",
+            "min_addl_amt_multiple": "99",
+            "min_amt": "99",
+            "min_amt_multiple": "99",
+            "monthly_aaum_date": "99",
+            "monthly_aaum_value": "99",
+            "mutual_fund_name": "99",
+            "riskometer": "99",
+            "riskometer_benchmark": "99",
+            "scheme_launch_date": "99"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "September 23, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY Growth Sectors 15 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 83.65"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "20000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "23.22Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "99",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220923"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 200 Momentum 30 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "101",
+            "benchmark_index": "101",
+            "count": 56,
+            "fund_manager_managing_fund_since": "101",
+            "fund_manager_name": "101",
+            "fund_manager_qualification": "101",
+            "fund_manager_total_exp": "101",
+            "load_exit": "101",
+            "main_scheme_name": "101",
+            "metrics_port_turnover_ratio": "101",
+            "min_addl_amt": "101",
+            "min_addl_amt_multiple": "101",
+            "min_amt": "101",
+            "min_amt_multiple": "101",
+            "monthly_aaum_date": "101",
+            "monthly_aaum_value": "101",
+            "mutual_fund_name": "101",
+            "riskometer": "101",
+            "riskometer_benchmark": "101",
+            "scheme_launch_date": "101"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "October 11, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY200 Momentum 30 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 157.32"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "50000",
+        "min_amt_multiple": "1",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "106.25Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "101",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221011"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY100 Low Volatility 30 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "103",
+            "benchmark_index": "103",
+            "count": 56,
+            "fund_manager_managing_fund_since": "103",
+            "fund_manager_name": "103",
+            "fund_manager_qualification": "103",
+            "fund_manager_total_exp": "103",
+            "load_exit": "103",
+            "main_scheme_name": "103",
+            "metrics_port_turnover_ratio": "103",
+            "min_addl_amt": "103",
+            "min_addl_amt_multiple": "103",
+            "min_amt": "103",
+            "min_amt_multiple": "103",
+            "monthly_aaum_date": "103",
+            "monthly_aaum_value": "103",
+            "mutual_fund_name": "103",
+            "riskometer": "103",
+            "riskometer_benchmark": "103",
+            "scheme_launch_date": "103"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 15, Abhishek Mor Over 8 Years 2023",
+            "name": "Abhishek",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "October 11, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY100 Low Volatility 30 ETF",
+        "metrics": [
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 58.41"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "12.52Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "103",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221011"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 1D Rate Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "105",
+            "benchmark_index": "105",
+            "count": 56,
+            "fund_manager_managing_fund_since": "105",
+            "fund_manager_name": "105",
+            "fund_manager_qualification": "105",
+            "fund_manager_total_exp": "105",
+            "load_exit": "105",
+            "main_scheme_name": "105",
+            "metrics_annualized_portfolio_yield": "105",
+            "metrics_avg_maturity": "105",
+            "metrics_macaulay": "105",
+            "metrics_mod_duration": "105",
+            "metrics_port_turnover_ratio": "105",
+            "min_addl_amt": "105",
+            "min_addl_amt_multiple": "105",
+            "min_amt": "105",
+            "min_amt_multiple": "105",
+            "monthly_aaum_date": "105",
+            "monthly_aaum_value": "105",
+            "mutual_fund_name": "105",
+            "riskometer": "105",
+            "riskometer_benchmark": "105",
+            "scheme_launch_date": "105"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, Over 15 Swapnil Jangam 2024",
+            "name": "Swapnil Jangam",
+            "qualification": "",
+            "total_exp": "15"
+          },
+          {
+            "managing_fund_since": "October 01, Rohan Pillai Over 8 Years 2025",
+            "name": "Rohan Pillai",
+            "qualification": "",
+            "total_exp": "8"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC NIFTY 1D RATE LIQUID ETF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 5.66%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.0"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.0"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.0"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "188.17Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "105",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230824"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Domestic Price of Physical Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "107",
+            "benchmark_index": "107",
+            "count": 56,
+            "fund_manager_managing_fund_since": "107",
+            "fund_manager_name": "107",
+            "fund_manager_qualification": "107",
+            "fund_manager_total_exp": "107",
+            "load_exit": "107",
+            "main_scheme_name": "107",
+            "metrics_annualized_portfolio_yield": "107",
+            "metrics_port_turnover_ratio": "107",
+            "min_addl_amt": "107",
+            "min_addl_amt_multiple": "107",
+            "min_amt": "107",
+            "min_amt_multiple": "107",
+            "monthly_aaum_date": "107",
+            "monthly_aaum_value": "107",
+            "mutual_fund_name": "107",
+            "riskometer": "107",
+            "riskometer_benchmark": "107",
+            "scheme_launch_date": "107"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 02, Over 32 (Gold Silver 2022",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC Gold ETF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "21,852.62Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "107",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20100813"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Domestic Prices of physical Silver (derived as per regulatory norms)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "109",
+            "benchmark_index": "109",
+            "count": 56,
+            "fund_manager_managing_fund_since": "109",
+            "fund_manager_name": "109",
+            "fund_manager_qualification": "109",
+            "fund_manager_total_exp": "109",
+            "load_exit": "109",
+            "main_scheme_name": "109",
+            "metrics_annualized_portfolio_yield": "109",
+            "metrics_port_turnover_ratio": "109",
+            "min_addl_amt": "109",
+            "min_addl_amt_multiple": "109",
+            "min_amt": "109",
+            "min_amt_multiple": "109",
+            "monthly_aaum_date": "109",
+            "monthly_aaum_value": "109",
+            "mutual_fund_name": "109",
+            "riskometer": "109",
+            "riskometer_benchmark": "109",
+            "scheme_launch_date": "109"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 02, Over 32 (Gold Silver 2022",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Not Applicable"
+          }
+        ],
+        "main_scheme_name": "HDFC Silver ETF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "6,380.87Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "109",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20220902"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Domestic Price of Physical Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "111",
+            "benchmark_index": "111",
+            "count": 56,
+            "fund_manager_managing_fund_since": "111",
+            "fund_manager_name": "111",
+            "fund_manager_qualification": "111",
+            "fund_manager_total_exp": "111",
+            "load_exit": "111",
+            "main_scheme_name": "111",
+            "metrics_annualized_portfolio_yield": "111",
+            "min_addl_amt": "111",
+            "min_addl_amt_multiple": "111",
+            "min_amt": "111",
+            "min_amt_multiple": "111",
+            "monthly_aaum_date": "111",
+            "monthly_aaum_value": "111",
+            "mutual_fund_name": "111",
+            "riskometer": "111",
+            "riskometer_benchmark": "111",
+            "scheme_launch_date": "111"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 15, Over 28 Arun Agarwal 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units an Exit Load of 1% is payable if Units are redeemed switched-out within 15 days from the date of allotment. No Exit Load is payable if Units are redeemed switched-out on or after 15 days from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Gold ETF Fund of Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "10,865.73Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "111",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20111101"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Domestic Prices of physical Silver (derived as per regulatory norms)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "113",
+            "benchmark_index": "113",
+            "count": 56,
+            "fund_manager_managing_fund_since": "113",
+            "fund_manager_name": "113",
+            "fund_manager_qualification": "113",
+            "fund_manager_total_exp": "113",
+            "load_exit": "113",
+            "main_scheme_name": "113",
+            "metrics_annualized_portfolio_yield": "113",
+            "min_addl_amt": "113",
+            "min_addl_amt_multiple": "113",
+            "min_amt": "113",
+            "min_amt_multiple": "113",
+            "monthly_aaum_date": "113",
+            "monthly_aaum_value": "113",
+            "mutual_fund_name": "113",
+            "riskometer": "113",
+            "riskometer_benchmark": "113",
+            "scheme_launch_date": "113"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 15, Over 28 Arun Agarwal 2023",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units an Exit Load of 1% is payable if Units are redeemed switched-out within 15 days from the date of allotment. No Exit Load is payable if Units are redeemed switched-out on or after 15 days from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Silver ETF Fund of Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "any",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,553.33Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "113",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221028"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Domestic Price of physical Gold (70%) and Domestic Price of physical Silver (30%) (derived as per regulatory norms)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "115",
+            "benchmark_index": "115",
+            "count": 56,
+            "fund_manager_managing_fund_since": "115",
+            "fund_manager_name": "115",
+            "fund_manager_qualification": "115",
+            "fund_manager_total_exp": "115",
+            "load_exit": "115",
+            "main_scheme_name": "115",
+            "metrics_annualized_portfolio_yield": "115",
+            "min_addl_amt": "115",
+            "min_addl_amt_multiple": "115",
+            "min_amt": "115",
+            "min_amt_multiple": "115",
+            "monthly_aaum_date": "115",
+            "monthly_aaum_value": "115",
+            "mutual_fund_name": "115",
+            "riskometer": "115",
+            "riskometer_benchmark": "115",
+            "scheme_launch_date": "115"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 1, Over 32 (Gold Silver 2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          },
+          {
+            "managing_fund_since": "September 1, Nandita Menezes Over 4 Years 2027",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 15 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 15 days from the date of allotment. In respect of Systematic Transactions such as SIP, STPs etc.,Exit Load, if any, prevailing on the date of registration enrolment shall be levied."
+          }
+        ],
+        "main_scheme_name": "HDFC Gold Silver Passive FOF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "48.58Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "115",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260901"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "MSCI World Index (Net Total Return Index) (Due to time zone difference, benchmark performance will be calculated with a day s lag)."
+        ],
+        "field_location": [
+          {
+            "amc_name": "119",
+            "benchmark_index": "119",
+            "count": 56,
+            "fund_manager_managing_fund_since": "119",
+            "fund_manager_name": "119",
+            "fund_manager_qualification": "119",
+            "fund_manager_total_exp": "119",
+            "load_exit": "119",
+            "main_scheme_name": "119",
+            "metrics_annualized_portfolio_yield": "119",
+            "min_addl_amt": "119",
+            "min_addl_amt_multiple": "119",
+            "min_amt": "119",
+            "min_amt_multiple": "119",
+            "monthly_aaum_date": "119",
+            "monthly_aaum_value": "119",
+            "mutual_fund_name": "119",
+            "riskometer": "119",
+            "riskometer_benchmark": "119",
+            "scheme_launch_date": "119"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          },
+          {
+            "managing_fund_since": "February 01, Over 28 Arun Agarwal 2022",
+            "name": "Arun Agarwal",
+            "qualification": "",
+            "total_exp": "28"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "1.00% is payable if Units are redeemed switched-out within 30 days from the date of allotment of units. No Exit Load is payable if Units are redeemed switched-out after 30 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Developed World Overseas Equity Passive FOF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "28",
+        "min_amt_multiple": "2024",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,604.80Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "119",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20211006"
+      }
+    }
+  ]
+}

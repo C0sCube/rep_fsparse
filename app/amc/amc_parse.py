@@ -141,6 +141,8 @@ class AMCPARSER:
             if ocr
             else self._get_normal_title(path, title_regex, bbox)
         )
+
+        print(detected_titles)
         
         path_pdf = self._ocr_pdf(path) if self.CONFIG.get("pdf_ocr", False) else path
         with fitz.open(path_pdf) as doc:

@@ -1,0 +1,683 @@
+{
+  "metadata": {
+    "document_name": "96_30-Nov-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Nifty Total Market"
+        ],
+        "field_location": [
+          {
+            "amc_name": "3",
+            "benchmark_index": "3",
+            "count": 11,
+            "fund_manager_managing_fund_since": "3",
+            "fund_manager_name": "3",
+            "fund_manager_qualification": "3",
+            "fund_manager_total_exp": "3",
+            "load_exit": "3",
+            "main_scheme_name": "3",
+            "metrics_tracking_error": "3",
+            "min_addl_amt": "3",
+            "min_addl_amt_multiple": "3",
+            "min_amt": "3",
+            "min_amt_multiple": "3",
+            "monthly_aaum_date": "3",
+            "monthly_aaum_value": "3",
+            "mutual_fund_name": "3",
+            "riskometer": "3",
+            "riskometer_benchmark": "3",
+            "scheme_launch_date": "3"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "28Th February",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Nifty Total Market ETF",
+        "metrics": [
+          {
+            "name": "tracking_error",
+            "value": "0.03"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".48.28 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "3",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250228"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Nifty 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "5",
+            "benchmark_index": "5",
+            "count": 11,
+            "fund_manager_managing_fund_since": "5",
+            "fund_manager_name": "5",
+            "fund_manager_qualification": "5",
+            "fund_manager_total_exp": "5",
+            "load_exit": "5",
+            "main_scheme_name": "5",
+            "metrics_tracking_error": "5",
+            "min_addl_amt": "5",
+            "min_addl_amt_multiple": "5",
+            "min_amt": "5",
+            "min_amt_multiple": "5",
+            "monthly_aaum_date": "5",
+            "monthly_aaum_value": "5",
+            "mutual_fund_name": "5",
+            "riskometer": "5",
+            "riskometer_benchmark": "5",
+            "scheme_launch_date": "5"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "22Nd May",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Nifty 50 ETF",
+        "metrics": [
+          {
+            "name": "tracking_error",
+            "value": "0.04"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".22.05 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "5",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250522"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Nifty Total Market Momentum Quality 50"
+        ],
+        "field_location": [
+          {
+            "amc_name": "7",
+            "benchmark_index": "7",
+            "count": 11,
+            "fund_manager_managing_fund_since": "7",
+            "fund_manager_name": "7",
+            "fund_manager_qualification": "7",
+            "fund_manager_total_exp": "7",
+            "load_exit": "7",
+            "main_scheme_name": "7",
+            "metrics_tracking_error": "7",
+            "min_addl_amt": "7",
+            "min_addl_amt_multiple": "7",
+            "min_amt": "7",
+            "min_amt_multiple": "7",
+            "monthly_aaum_date": "7",
+            "monthly_aaum_value": "7",
+            "mutual_fund_name": "7",
+            "riskometer": "7",
+            "riskometer_benchmark": "7",
+            "scheme_launch_date": "7"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Nifty Total Market Momentum Quality 50 ETF",
+        "metrics": [
+          {
+            "name": "tracking_error",
+            "value": "0.24"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".17.63 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "7",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20251121"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Nifty 1D Rate Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "9",
+            "benchmark_index": "9",
+            "count": 11,
+            "fund_manager_managing_fund_since": "9",
+            "fund_manager_name": "9",
+            "fund_manager_qualification": "9",
+            "fund_manager_total_exp": "9",
+            "load_exit": "9",
+            "main_scheme_name": "9",
+            "metrics_tracking_error": "9",
+            "min_addl_amt": "9",
+            "min_addl_amt_multiple": "9",
+            "min_amt": "9",
+            "min_amt_multiple": "9",
+            "monthly_aaum_date": "9",
+            "monthly_aaum_value": "9",
+            "mutual_fund_name": "9",
+            "riskometer": "9",
+            "riskometer_benchmark": "9",
+            "scheme_launch_date": "9"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "25Th March",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Nifty 1D Rate Liquid ETF - Growth",
+        "metrics": [
+          {
+            "name": "tracking_error",
+            "value": "0.02"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".173.01 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "9",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250325"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Domestic price of Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "11",
+            "benchmark_index": "11",
+            "count": 11,
+            "fund_manager_managing_fund_since": "11",
+            "fund_manager_name": "11",
+            "fund_manager_qualification": "11",
+            "fund_manager_total_exp": "11",
+            "load_exit": "11",
+            "main_scheme_name": "11",
+            "metrics_tracking_error": "11",
+            "min_addl_amt": "11",
+            "min_addl_amt_multiple": "11",
+            "min_amt": "11",
+            "min_amt_multiple": "11",
+            "monthly_aaum_date": "11",
+            "monthly_aaum_value": "11",
+            "mutual_fund_name": "11",
+            "riskometer": "11",
+            "riskometer_benchmark": "11",
+            "scheme_launch_date": "11"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "5Th September",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Gold ETF",
+        "metrics": [
+          {
+            "name": "tracking_error",
+            "value": "0.72"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".81.70 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "11",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250905"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Domestic price of Silver"
+        ],
+        "field_location": [
+          {
+            "amc_name": "13",
+            "benchmark_index": "13",
+            "count": 11,
+            "fund_manager_managing_fund_since": "13",
+            "fund_manager_name": "13",
+            "fund_manager_qualification": "13",
+            "fund_manager_total_exp": "13",
+            "load_exit": "13",
+            "main_scheme_name": "13",
+            "metrics_tracking_error": "13",
+            "min_addl_amt": "13",
+            "min_addl_amt_multiple": "13",
+            "min_amt": "13",
+            "min_amt_multiple": "13",
+            "monthly_aaum_date": "13",
+            "monthly_aaum_value": "13",
+            "mutual_fund_name": "13",
+            "riskometer": "13",
+            "riskometer_benchmark": "13",
+            "scheme_launch_date": "13"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "24Th February",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Silver ETF",
+        "metrics": [
+          {
+            "name": "tracking_error",
+            "value": "1.56"
+          }
+        ],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".34.17 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "13",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260224"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Nifty Total Market NAV Direct Plan (Growth Option): Rs.12.4257 per unit Regular Plan (Growth Option): Rs.12.2639 per unit AUM Month End AUM: Rs.65.02 crs. Monthly Average AUM: Rs.63.55 crs. Fund Manager Details Total Managing Fund Manager Experience Since 28th February Mr. Kewal Shah 15 Years 2025 Minimum Investment Lumpsum: Minimum Investment Amount: Rs.1000 - and in multiples of Re.1 - thereafter Additional Investment Amount: Rs.1000 - and in multiples of Re.1 - thereafter SIP Amount (Systematic Investment Plan) Minimum Amount SIP (Below amount Minimum Frequency in multiples of Re.1 Instalment thereafter) Daily Rs. 250 - 30 Weekly Rs. 500 - 12 Fortnightly Rs. 500 - 12 Monthly Rs. 1,000 - 12 Quarterly Rs. 3,000 - 4 Load Structure Exit Load: Nil Expense Ratio Direct Plan 0.32% Regular Plan 1.08% Quantitative Measures Risk Measures Tracking Error Direct Plan 0.04% Regular Plan 0.06% Tracking 1 Year Since Inception Difference Direct Plan -0.31% -0.40% Regular Plan -1.07% -1.25% For brief"
+        ],
+        "field_location": [
+          {
+            "amc_name": "15",
+            "benchmark_index": "15",
+            "count": 11,
+            "fund_manager_managing_fund_since": "15",
+            "fund_manager_name": "15",
+            "fund_manager_qualification": "15",
+            "fund_manager_total_exp": "15",
+            "load_exit": "15",
+            "main_scheme_name": "15",
+            "min_addl_amt": "15",
+            "min_addl_amt_multiple": "15",
+            "min_amt": "15",
+            "min_amt_multiple": "15",
+            "monthly_aaum_date": "15",
+            "monthly_aaum_value": "15",
+            "mutual_fund_name": "15",
+            "riskometer": "15",
+            "riskometer_benchmark": "15",
+            "scheme_launch_date": "15"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "28Th February",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Nifty Total Market Index Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".63.55 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "15",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250228"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Nifty 50 NAV Direct Plan (Growth Option): Rs.10.7819 per unit Regular Plan (Growth Option): Rs.10.7006 per unit AUM Month End AUM: Rs. 34.57 crs. Monthly Average AUM: Rs. 34.09 crs. Fund Manager Details Total Managing Fund Manager Experience Since Mr. Kewal Shah 15 Years 22nd May 2025 Minimum Investment Lumpsum: Minimum Investment Amount: Rs.1000 - and in multiples of Re.1 - thereafter Additional Investment Amount: Rs.1000 - and in multiples of Re.1 - thereafter SIP Amount (Systematic Investment Plan) Minimum Amount SIP (Below amount Minimum Frequency in multiples of Re.1 Instalment thereafter) Daily Rs. 250 - 30 Weekly Rs. 500 - 12 Fortnightly Rs. 500 - 12 Monthly Rs. 1,000 - 12 Quarterly Rs. 3,000 - 4 Load Structure Exit Load: Nil Expense Ratio Direct Plan 0.24% Regular Plan 0.74% Quantitative Measures Risk Measures Tracking Error Direct Plan 0.05% Regular Plan 0.05% Tracking 1 Year Since Inception Difference Direct Plan -0.27% -0.33% Regular Plan -0.31% -0.85% For brief description "
+        ],
+        "field_location": [
+          {
+            "amc_name": "17",
+            "benchmark_index": "17",
+            "count": 11,
+            "fund_manager_managing_fund_since": "17",
+            "fund_manager_name": "17",
+            "fund_manager_qualification": "17",
+            "fund_manager_total_exp": "17",
+            "load_exit": "17",
+            "main_scheme_name": "17",
+            "min_addl_amt": "17",
+            "min_addl_amt_multiple": "17",
+            "min_amt": "17",
+            "min_amt_multiple": "17",
+            "monthly_aaum_date": "17",
+            "monthly_aaum_value": "17",
+            "mutual_fund_name": "17",
+            "riskometer": "17",
+            "riskometer_benchmark": "17",
+            "scheme_launch_date": "17"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "22Nd May",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Nifty 50 Index Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "34.09 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "17",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250522"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Nifty Total Market Momentum Quality 50 NAV Direct Plan (Growth Option): Rs.10.3836 per unit Regular Plan (Growth Option): Rs.10.3099 per unit AUM Month End AUM: Rs.38.53 crs. Monthly Average AUM: Rs.36.92 crs. Fund Manager Details Total Managing Fund Manager Experience Since 21st November Mr. Kewal Shah 15 Years 2025 Minimum Investment Lumpsum: Minimum Investment Amount: Rs.1000 - and in multiples of Re.1 - thereafter Additional Investment Amount: Rs.1000 - and in multiples of Re.1 - thereafter SIP Amount (Systematic Investment Plan) Minimum Amount SIP (Below amount Minimum Frequency in multiples of Re.1 Instalment thereafter) Daily Rs. 250 - 30 Weekly Rs. 500 - 12 Fortnightly Rs. 500 - 12 Monthly Rs. 1,000 - 12 Quarterly Rs. 3,000 - 4 Load Structure Exit Load: Nil Expense Ratio Direct Plan 0.63% Regular Plan 1.33% Quantitative Measures Risk Measures Tracking Error Direct Plan 0.22% Regular Plan 0.22% Tracking 1 Year Since Inception Difference Direct Plan -0.80% -0.84% Regular Plan -1."
+        ],
+        "field_location": [
+          {
+            "amc_name": "19",
+            "benchmark_index": "19",
+            "count": 11,
+            "fund_manager_managing_fund_since": "19",
+            "fund_manager_name": "19",
+            "fund_manager_qualification": "19",
+            "fund_manager_total_exp": "19",
+            "load_exit": "19",
+            "main_scheme_name": "19",
+            "min_addl_amt": "19",
+            "min_addl_amt_multiple": "19",
+            "min_amt": "19",
+            "min_amt_multiple": "19",
+            "monthly_aaum_date": "19",
+            "monthly_aaum_value": "19",
+            "mutual_fund_name": "19",
+            "riskometer": "19",
+            "riskometer_benchmark": "19",
+            "scheme_launch_date": "19"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Nifty Total Market Momentum Quality 50 Index Fund",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".36.92 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "19",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20251121"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Domestic price of Gold NAV Direct Plan (Growth Option): Rs.11.3154 per unit Regular Plan (Growth Option): Rs.11.2465 per unit AUM Month End AUM: Rs. 30.25 crs. Monthly Average AUM: Rs. 32.30 crs. Fund Manager Details Total Managing Fund Manager Experience Since 10th September Mr. Kewal Shah 15 Years 2025 Minimum Investment Lumpsum: Minimum Investment Amount: Rs.500 - and in multiples of Re.1 - thereafter Additional Investment Amount: Rs.500 - and in multiples of Re.1 - thereafter SIP Amount (Systematic Investment Plan) Minimum Amount SIP (Below amount Minimum Frequency in multiples of Re.1 Instalment thereafter) Daily Rs. 250 - 30 Weekly Rs. 500 - 12 Fortnightly Rs. 500 - 12 Monthly Rs. 500 - 12 Quarterly Rs. 1,500 - 4 Load Structure Exit Load: Nil Expense Ratio Direct Plan 0.20% Regular Plan 0.70% (Investors will bear the recurring expenses of the un- derlying scheme (viz. Angel One Gold ETF) in addition to the recurring expenses charged by the Scheme. Expense ratio of Angel One Gold "
+        ],
+        "field_location": [
+          {
+            "amc_name": "21",
+            "benchmark_index": "21",
+            "count": 11,
+            "fund_manager_managing_fund_since": "21",
+            "fund_manager_name": "21",
+            "fund_manager_qualification": "21",
+            "fund_manager_total_exp": "21",
+            "load_exit": "21",
+            "main_scheme_name": "21",
+            "min_addl_amt": "21",
+            "min_addl_amt_multiple": "21",
+            "min_amt": "21",
+            "min_amt_multiple": "21",
+            "monthly_aaum_date": "21",
+            "monthly_aaum_value": "21",
+            "mutual_fund_name": "21",
+            "riskometer": "21",
+            "riskometer_benchmark": "21",
+            "scheme_launch_date": "21"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "10Th September",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Gold ETF FOF",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "32.30 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "21",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250910"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "Angel One Asset Management Company Ltd.",
+        "benchmark_index": [
+          "Domestic Price of Silver NAV Direct Plan (Growth Option): Rs. 5.2956per unit Regular Plan (Growth Option): Rs. 5.2757per unit AUM Month End AUM: Rs.9.17 crs. Monthly Average AUM: Rs.9.93 crs. Fund Manager Details Total Managing Fund Manager Experience Since Mr. Kewal Shah 15 Years 2nd March 2026 Minimum Investment Lumpsum: Minimum Investment Amount: Rs.500 - and in multiples of Re.1 - thereafter Additional Investment Amount: Rs.500 - and in multiples of Re.1 - thereafter SIP Amount (Systematic Investment Plan) Minimum Amount SIP (Below amount Minimum Frequency in multiples of Re.1 Instalment thereafter) Daily Rs. 250 - 30 Weekly Rs. 500 - 12 Fortnightly Rs. 500 - 12 Monthly Rs. 500 - 12 Quarterly Rs. 1,500 - 4 Load Structure Exit Load: Nil Expense Ratio Direct Plan 0.15% Regular Plan 0.65% (Investors will bear the recurring expenses of the un- derlying scheme (viz. Angel One Silver ETF) in addi- tion to the recurring expenses charged by the Scheme. Expense ratio of Angel One Silver ETF"
+        ],
+        "field_location": [
+          {
+            "amc_name": "23",
+            "benchmark_index": "23",
+            "count": 11,
+            "fund_manager_managing_fund_since": "23",
+            "fund_manager_name": "23",
+            "fund_manager_qualification": "23",
+            "fund_manager_total_exp": "23",
+            "load_exit": "23",
+            "main_scheme_name": "23",
+            "min_addl_amt": "23",
+            "min_addl_amt_multiple": "23",
+            "min_amt": "23",
+            "min_amt_multiple": "23",
+            "monthly_aaum_date": "23",
+            "monthly_aaum_value": "23",
+            "mutual_fund_name": "23",
+            "riskometer": "23",
+            "riskometer_benchmark": "23",
+            "scheme_launch_date": "23"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "2Nd March",
+            "name": "Kewal Shah",
+            "qualification": "",
+            "total_exp": "15 Years"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "Angel One Silver ETF FOF",
+        "metrics": [],
+        "min_addl_amt": "",
+        "min_addl_amt_multiple": "",
+        "min_amt": "",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": ".9.93 crs",
+        "mutual_fund_name": "Angel One Mutual Fund",
+        "page_number": "23",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260302"
+      }
+    }
+  ]
+}

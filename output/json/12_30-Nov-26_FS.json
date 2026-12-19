@@ -1,0 +1,4454 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "file_type": "fs",
+    "process_date": "20261217"
+  },
+  "records": [
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "7",
+            "benchmark_index": "7",
+            "count": 53,
+            "fund_manager_managing_fund_since": "7",
+            "fund_manager_name": "7",
+            "fund_manager_qualification": "7",
+            "fund_manager_total_exp": "7",
+            "load_exit": "7",
+            "main_scheme_name": "7",
+            "metrics_annualized_portfolio_yield": "7",
+            "metrics_beta": "7",
+            "metrics_port_turnover_ratio": "7",
+            "metrics_sharpe": "7",
+            "metrics_std_dev": "7",
+            "min_addl_amt": "7",
+            "min_addl_amt_multiple": "7",
+            "min_amt": "7",
+            "min_amt_multiple": "7",
+            "monthly_aaum_date": "7",
+            "monthly_aaum_value": "7",
+            "mutual_fund_name": "7",
+            "riskometer": "7",
+            "riskometer_benchmark": "7",
+            "scheme_launch_date": "7"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 01, Over 19 Amit Ganatra 2026",
+            "name": "Amit Ganatra",
+            "qualification": "",
+            "total_exp": "19"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Flexi Cap Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.822"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "14.21"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.751"
+          },
+          {
+            "name": "std_dev",
+            "value": "14.395"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "119,759.87Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "7",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19950101"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY500 Multicap 50:25:25"
+        ],
+        "field_location": [
+          {
+            "amc_name": "9",
+            "benchmark_index": "9",
+            "count": 53,
+            "fund_manager_managing_fund_since": "9",
+            "fund_manager_name": "9",
+            "fund_manager_qualification": "9",
+            "fund_manager_total_exp": "9",
+            "load_exit": "9",
+            "main_scheme_name": "9",
+            "metrics_annualized_portfolio_yield": "9",
+            "metrics_beta": "9",
+            "metrics_port_turnover_ratio": "9",
+            "metrics_sharpe": "9",
+            "metrics_std_dev": "9",
+            "min_addl_amt": "9",
+            "min_addl_amt_multiple": "9",
+            "min_amt": "9",
+            "min_amt_multiple": "9",
+            "monthly_aaum_date": "9",
+            "monthly_aaum_value": "9",
+            "mutual_fund_name": "9",
+            "riskometer": "9",
+            "riskometer_benchmark": "9",
+            "scheme_launch_date": "9"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 01, Over 24 Amar Kalkundrikar 2025",
+            "name": "Amar Kalkundrikar",
+            "qualification": "",
+            "total_exp": "24"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Multi Cap Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.959"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "37.72"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.314"
+          },
+          {
+            "name": "std_dev",
+            "value": "17.076"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "20,498.89Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "9",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20211210"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 100 Total Returns Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "11",
+            "benchmark_index": "11",
+            "count": 53,
+            "fund_manager_managing_fund_since": "11",
+            "fund_manager_name": "11",
+            "fund_manager_qualification": "11",
+            "fund_manager_total_exp": "11",
+            "load_exit": "11",
+            "main_scheme_name": "11",
+            "metrics_annualized_portfolio_yield": "11",
+            "metrics_beta": "11",
+            "metrics_port_turnover_ratio": "11",
+            "metrics_sharpe": "11",
+            "metrics_std_dev": "11",
+            "min_addl_amt": "11",
+            "min_addl_amt_multiple": "11",
+            "min_amt": "11",
+            "min_amt_multiple": "11",
+            "monthly_aaum_date": "11",
+            "monthly_aaum_value": "11",
+            "mutual_fund_name": "11",
+            "riskometer": "11",
+            "riskometer_benchmark": "11",
+            "scheme_launch_date": "11"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 29, Over 25 Rahul Baijal 2022",
+            "name": "Rahul Baijal",
+            "qualification": "",
+            "total_exp": "25"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver Instruments) 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Large Cap Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.918"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "16.85"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.316"
+          },
+          {
+            "name": "std_dev",
+            "value": "15.314"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "40,545.95Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "11",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19961011"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY MIDCAP 150"
+        ],
+        "field_location": [
+          {
+            "amc_name": "13",
+            "benchmark_index": "13",
+            "count": 53,
+            "fund_manager_managing_fund_since": "13",
+            "fund_manager_name": "13",
+            "fund_manager_qualification": "13",
+            "fund_manager_total_exp": "13",
+            "load_exit": "13",
+            "main_scheme_name": "13",
+            "metrics_annualized_portfolio_yield": "13",
+            "metrics_beta": "13",
+            "metrics_port_turnover_ratio": "13",
+            "metrics_sharpe": "13",
+            "metrics_std_dev": "13",
+            "min_addl_amt": "13",
+            "min_addl_amt_multiple": "13",
+            "min_amt": "13",
+            "min_amt_multiple": "13",
+            "monthly_aaum_date": "13",
+            "monthly_aaum_value": "13",
+            "mutual_fund_name": "13",
+            "riskometer": "13",
+            "riskometer_benchmark": "13",
+            "scheme_launch_date": "13"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "June 25, Over 29 Chirag Setalvad 2007",
+            "name": "Chirag Setalvad",
+            "qualification": "",
+            "total_exp": "29"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Mid Cap Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.828"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "2.79"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.592"
+          },
+          {
+            "name": "std_dev",
+            "value": "16.161"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "106,965.77Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "13",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20070625"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE 250 Smallcap Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "15",
+            "benchmark_index": "15",
+            "count": 53,
+            "fund_manager_managing_fund_since": "15",
+            "fund_manager_name": "15",
+            "fund_manager_qualification": "15",
+            "fund_manager_total_exp": "15",
+            "load_exit": "15",
+            "main_scheme_name": "15",
+            "metrics_annualized_portfolio_yield": "15",
+            "metrics_beta": "15",
+            "metrics_port_turnover_ratio": "15",
+            "metrics_sharpe": "15",
+            "metrics_std_dev": "15",
+            "min_addl_amt": "15",
+            "min_addl_amt_multiple": "15",
+            "min_amt": "15",
+            "min_amt_multiple": "15",
+            "monthly_aaum_date": "15",
+            "monthly_aaum_value": "15",
+            "mutual_fund_name": "15",
+            "riskometer": "15",
+            "riskometer_benchmark": "15",
+            "scheme_launch_date": "15"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "June 28, Over 29 Chirag Setalvad 2014",
+            "name": "Chirag Setalvad",
+            "qualification": "",
+            "total_exp": "29"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver Instruments) 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Small Cap Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.750"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "5.33"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.140"
+          },
+          {
+            "name": "std_dev",
+            "value": "17.491"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "40,552.54Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "15",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20080403"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY LARGE - MIDCAP 250 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "17",
+            "benchmark_index": "17",
+            "count": 53,
+            "fund_manager_managing_fund_since": "17",
+            "fund_manager_name": "17",
+            "fund_manager_qualification": "17",
+            "fund_manager_total_exp": "17",
+            "load_exit": "17",
+            "main_scheme_name": "17",
+            "metrics_annualized_portfolio_yield": "17",
+            "metrics_beta": "17",
+            "metrics_port_turnover_ratio": "17",
+            "metrics_sharpe": "17",
+            "metrics_std_dev": "17",
+            "min_addl_amt": "17",
+            "min_addl_amt_multiple": "17",
+            "min_amt": "17",
+            "min_amt_multiple": "17",
+            "monthly_aaum_date": "17",
+            "monthly_aaum_value": "17",
+            "mutual_fund_name": "17",
+            "riskometer": "17",
+            "riskometer_benchmark": "17",
+            "scheme_launch_date": "17"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 16, 2020",
+            "name": "Gopal Agrawal",
+            "qualification": "",
+            "total_exp": "22"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Large & Mid Cap Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.969"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 2.65"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.408"
+          },
+          {
+            "name": "std_dev",
+            "value": "16.882"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "30,071.26Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "17",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19940218"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "19",
+            "benchmark_index": "19",
+            "count": 53,
+            "fund_manager_managing_fund_since": "19",
+            "fund_manager_name": "19",
+            "fund_manager_qualification": "19",
+            "fund_manager_total_exp": "19",
+            "load_exit": "19",
+            "main_scheme_name": "19",
+            "metrics_annualized_portfolio_yield": "19",
+            "metrics_beta": "19",
+            "metrics_port_turnover_ratio": "19",
+            "metrics_sharpe": "19",
+            "metrics_std_dev": "19",
+            "min_addl_amt": "19",
+            "min_addl_amt_multiple": "19",
+            "min_amt": "19",
+            "min_amt_multiple": "19",
+            "monthly_aaum_date": "19",
+            "monthly_aaum_value": "19",
+            "mutual_fund_name": "19",
+            "riskometer": "19",
+            "riskometer_benchmark": "19",
+            "scheme_launch_date": "19"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 01, Over 22 Anand Laddha 2024",
+            "name": "Anand Laddha",
+            "qualification": "",
+            "total_exp": "22"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Value Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.949"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "18.64"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.602"
+          },
+          {
+            "name": "std_dev",
+            "value": "16.232"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "8,685.33Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "19",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19940201"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "21",
+            "benchmark_index": "21",
+            "count": 53,
+            "fund_manager_managing_fund_since": "21",
+            "fund_manager_name": "21",
+            "fund_manager_qualification": "21",
+            "fund_manager_total_exp": "21",
+            "load_exit": "21",
+            "main_scheme_name": "21",
+            "metrics_annualized_portfolio_yield": "21",
+            "metrics_beta": "21",
+            "metrics_port_turnover_ratio": "21",
+            "metrics_sharpe": "21",
+            "metrics_std_dev": "21",
+            "min_addl_amt": "21",
+            "min_addl_amt_multiple": "21",
+            "min_amt": "21",
+            "min_amt_multiple": "21",
+            "monthly_aaum_date": "21",
+            "monthly_aaum_value": "21",
+            "mutual_fund_name": "21",
+            "riskometer": "21",
+            "riskometer_benchmark": "21",
+            "scheme_launch_date": "21"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "December Over 22 Gopal Agrawal 18, 2020",
+            "name": "Gopal Agrawal",
+            "qualification": "",
+            "total_exp": "22"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Dividend Yield Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.943"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "1.39"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.323"
+          },
+          {
+            "name": "std_dev",
+            "value": "16.081"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "5,515.15Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "21",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20201218"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "23",
+            "benchmark_index": "23",
+            "count": 53,
+            "fund_manager_managing_fund_since": "23",
+            "fund_manager_name": "23",
+            "fund_manager_qualification": "23",
+            "fund_manager_total_exp": "23",
+            "load_exit": "23",
+            "main_scheme_name": "23",
+            "metrics_annualized_portfolio_yield": "23",
+            "metrics_beta": "23",
+            "metrics_port_turnover_ratio": "23",
+            "metrics_sharpe": "23",
+            "metrics_std_dev": "23",
+            "min_addl_amt": "23",
+            "min_addl_amt_multiple": "23",
+            "min_amt": "23",
+            "min_amt_multiple": "23",
+            "monthly_aaum_date": "23",
+            "monthly_aaum_value": "23",
+            "mutual_fund_name": "23",
+            "riskometer": "23",
+            "riskometer_benchmark": "23",
+            "scheme_launch_date": "23"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 01, Over 19 Amit Ganatra 2026",
+            "name": "Amit Ganatra",
+            "qualification": "",
+            "total_exp": "19"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of al- allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Focused Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.803"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "26.36"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.704"
+          },
+          {
+            "name": "std_dev",
+            "value": "14.236"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "29,163.73Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "23",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20040917"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "25",
+            "benchmark_index": "25",
+            "count": 53,
+            "fund_manager_managing_fund_since": "25",
+            "fund_manager_name": "25",
+            "fund_manager_qualification": "25",
+            "fund_manager_total_exp": "25",
+            "load_exit": "25",
+            "main_scheme_name": "25",
+            "metrics_annualized_portfolio_yield": "25",
+            "metrics_beta": "25",
+            "metrics_port_turnover_ratio": "25",
+            "metrics_sharpe": "25",
+            "metrics_std_dev": "25",
+            "min_addl_amt": "25",
+            "min_addl_amt_multiple": "25",
+            "min_amt": "25",
+            "min_amt_multiple": "25",
+            "monthly_aaum_date": "25",
+            "monthly_aaum_value": "25",
+            "mutual_fund_name": "25",
+            "riskometer": "25",
+            "riskometer_benchmark": "25",
+            "scheme_launch_date": "25"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "November Over 25 Rahul Baijal 30, 2022",
+            "name": "Rahul Baijal",
+            "qualification": "",
+            "total_exp": "25"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Business Cycle Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.887"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "42.78"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.334"
+          },
+          {
+            "name": "std_dev",
+            "value": "15.704"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,733.87Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "25",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221130"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Transportation Logistics Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "27",
+            "benchmark_index": "27",
+            "count": 53,
+            "fund_manager_managing_fund_since": "27",
+            "fund_manager_name": "27",
+            "fund_manager_qualification": "27",
+            "fund_manager_total_exp": "27",
+            "load_exit": "27",
+            "main_scheme_name": "27",
+            "metrics_annualized_portfolio_yield": "27",
+            "metrics_beta": "27",
+            "metrics_port_turnover_ratio": "27",
+            "metrics_sharpe": "27",
+            "metrics_std_dev": "27",
+            "min_addl_amt": "27",
+            "min_addl_amt_multiple": "27",
+            "min_amt": "27",
+            "min_amt_multiple": "27",
+            "monthly_aaum_date": "27",
+            "monthly_aaum_value": "27",
+            "mutual_fund_name": "27",
+            "riskometer": "27",
+            "riskometer_benchmark": "27",
+            "scheme_launch_date": "27"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 17, Over 18 Priya Ranjan 2023",
+            "name": "Priya Ranjan",
+            "qualification": "",
+            "total_exp": "18"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 30 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 30 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Transportation and Logistics Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.910"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "29.90"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.849"
+          },
+          {
+            "name": "std_dev",
+            "value": "19.151"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,148.44Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "27",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230817"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY India Defence Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "29",
+            "benchmark_index": "29",
+            "count": 53,
+            "fund_manager_managing_fund_since": "29",
+            "fund_manager_name": "29",
+            "fund_manager_qualification": "29",
+            "fund_manager_total_exp": "29",
+            "load_exit": "29",
+            "main_scheme_name": "29",
+            "metrics_annualized_portfolio_yield": "29",
+            "metrics_port_turnover_ratio": "29",
+            "min_addl_amt": "29",
+            "min_addl_amt_multiple": "29",
+            "min_amt": "29",
+            "min_amt_multiple": "29",
+            "monthly_aaum_date": "29",
+            "monthly_aaum_value": "29",
+            "mutual_fund_name": "29",
+            "riskometer": "29",
+            "riskometer_benchmark": "29",
+            "scheme_launch_date": "29"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 18, Over 18 Priya Ranjan 2025",
+            "name": "Priya Ranjan",
+            "qualification": "",
+            "total_exp": "18"
+          },
+          {
+            "managing_fund_since": "April 18, Over 25 Rahul Baijal 2025",
+            "name": "Rahul Baijal",
+            "qualification": "",
+            "total_exp": "25"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Defence Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "10.04"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "11,796.09Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "29",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230602"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Financial Services"
+        ],
+        "field_location": [
+          {
+            "amc_name": "31",
+            "benchmark_index": "31",
+            "count": 53,
+            "fund_manager_managing_fund_since": "31",
+            "fund_manager_name": "31",
+            "fund_manager_qualification": "31",
+            "fund_manager_total_exp": "31",
+            "load_exit": "31",
+            "main_scheme_name": "31",
+            "metrics_annualized_portfolio_yield": "31",
+            "metrics_beta": "31",
+            "metrics_port_turnover_ratio": "31",
+            "metrics_sharpe": "31",
+            "metrics_std_dev": "31",
+            "min_addl_amt": "31",
+            "min_addl_amt_multiple": "31",
+            "min_amt": "31",
+            "min_amt_multiple": "31",
+            "monthly_aaum_date": "31",
+            "monthly_aaum_value": "31",
+            "mutual_fund_name": "31",
+            "riskometer": "31",
+            "riskometer_benchmark": "31",
+            "scheme_launch_date": "31"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 1, 2021",
+            "name": "Anand Laddha",
+            "qualification": "",
+            "total_exp": "22"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 30 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 30 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Banking & Financial Services Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.931"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "28.43"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.436"
+          },
+          {
+            "name": "std_dev",
+            "value": "18.466"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "4,839.45Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "31",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20210701"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE Teck Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "33",
+            "benchmark_index": "33",
+            "count": 53,
+            "fund_manager_managing_fund_since": "33",
+            "fund_manager_name": "33",
+            "fund_manager_qualification": "33",
+            "fund_manager_total_exp": "33",
+            "load_exit": "33",
+            "main_scheme_name": "33",
+            "metrics_annualized_portfolio_yield": "33",
+            "metrics_beta": "33",
+            "metrics_port_turnover_ratio": "33",
+            "metrics_sharpe": "33",
+            "metrics_std_dev": "33",
+            "min_addl_amt": "33",
+            "min_addl_amt_multiple": "33",
+            "min_amt": "33",
+            "min_amt_multiple": "33",
+            "monthly_aaum_date": "33",
+            "monthly_aaum_value": "33",
+            "mutual_fund_name": "33",
+            "riskometer": "33",
+            "riskometer_benchmark": "33",
+            "scheme_launch_date": "33"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 8, Over 16 Balakumar B 2023",
+            "name": "Balakumar B",
+            "qualification": "",
+            "total_exp": "16"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 30 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 30 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Technology Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.947"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "11.86"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.139"
+          },
+          {
+            "name": "std_dev",
+            "value": "21.770"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,555.30Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "33",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230908"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE Healthcare Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "35",
+            "benchmark_index": "35",
+            "count": 53,
+            "fund_manager_managing_fund_since": "35",
+            "fund_manager_name": "35",
+            "fund_manager_qualification": "35",
+            "fund_manager_total_exp": "35",
+            "load_exit": "35",
+            "main_scheme_name": "35",
+            "metrics_annualized_portfolio_yield": "35",
+            "metrics_beta": "35",
+            "metrics_port_turnover_ratio": "35",
+            "metrics_sharpe": "35",
+            "metrics_std_dev": "35",
+            "min_addl_amt": "35",
+            "min_addl_amt_multiple": "35",
+            "min_amt": "35",
+            "min_amt_multiple": "35",
+            "monthly_aaum_date": "35",
+            "monthly_aaum_value": "35",
+            "mutual_fund_name": "35",
+            "riskometer": "35",
+            "riskometer_benchmark": "35",
+            "scheme_launch_date": "35"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 4, Over 16 Nikhil Mathur 2023",
+            "name": "Nikhil Mathur",
+            "qualification": "",
+            "total_exp": "16"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 30 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 30 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Pharma and Healthcare Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.978"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "28.08"
+          },
+          {
+            "name": "sharpe",
+            "value": "1.320"
+          },
+          {
+            "name": "std_dev",
+            "value": "16.174"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "4,017.54Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "35",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20231004"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Nifty Housing Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "37",
+            "benchmark_index": "37",
+            "count": 53,
+            "fund_manager_managing_fund_since": "37",
+            "fund_manager_name": "37",
+            "fund_manager_qualification": "37",
+            "fund_manager_total_exp": "37",
+            "load_exit": "37",
+            "main_scheme_name": "37",
+            "metrics_annualized_portfolio_yield": "37",
+            "metrics_port_turnover_ratio": "37",
+            "min_addl_amt": "37",
+            "min_addl_amt_multiple": "37",
+            "min_amt": "37",
+            "min_amt_multiple": "37",
+            "monthly_aaum_date": "37",
+            "monthly_aaum_value": "37",
+            "mutual_fund_name": "37",
+            "riskometer": "37",
+            "riskometer_benchmark": "37",
+            "scheme_launch_date": "37"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September Over 20 Ashish Shah 11, 2026",
+            "name": "Ashish Shah",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "(Applicable only for units allotted after conversion of scheme into open-ended scheme i.e. on or after January 19, 2021) In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 30 days from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 30 days from the date of allotment. Note: To clarify, Unitholders who acquired units on or before January 18, 2021, will not be charged exit load in respec"
+          }
+        ],
+        "main_scheme_name": "HDFC Housing Opportunities Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "19.17"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,144.91Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "37",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20171206"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "BSE India Infrastructure Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "39",
+            "benchmark_index": "39",
+            "count": 53,
+            "fund_manager_managing_fund_since": "39",
+            "fund_manager_name": "39",
+            "fund_manager_qualification": "39",
+            "fund_manager_total_exp": "39",
+            "load_exit": "39",
+            "main_scheme_name": "39",
+            "metrics_annualized_portfolio_yield": "39",
+            "metrics_beta": "39",
+            "metrics_port_turnover_ratio": "39",
+            "metrics_sharpe": "39",
+            "metrics_std_dev": "39",
+            "min_addl_amt": "39",
+            "min_addl_amt_multiple": "39",
+            "min_amt": "39",
+            "min_amt_multiple": "39",
+            "monthly_aaum_date": "39",
+            "monthly_aaum_value": "39",
+            "mutual_fund_name": "39",
+            "riskometer": "39",
+            "riskometer_benchmark": "39",
+            "scheme_launch_date": "39"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "November 1, Over 20 Ashish Shah 2025",
+            "name": "Ashish Shah",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 30 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 30 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Infrastructure Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.636"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 45.00"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.355"
+          },
+          {
+            "name": "std_dev",
+            "value": "18.197"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,265.15Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "39",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20080310"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY MNC"
+        ],
+        "field_location": [
+          {
+            "amc_name": "41",
+            "benchmark_index": "41",
+            "count": 53,
+            "fund_manager_managing_fund_since": "41",
+            "fund_manager_name": "41",
+            "fund_manager_qualification": "41",
+            "fund_manager_total_exp": "41",
+            "load_exit": "41",
+            "main_scheme_name": "41",
+            "metrics_annualized_portfolio_yield": "41",
+            "metrics_beta": "41",
+            "metrics_port_turnover_ratio": "41",
+            "metrics_sharpe": "41",
+            "metrics_std_dev": "41",
+            "min_addl_amt": "41",
+            "min_addl_amt_multiple": "41",
+            "min_amt": "41",
+            "min_amt_multiple": "41",
+            "monthly_aaum_date": "41",
+            "monthly_aaum_value": "41",
+            "mutual_fund_name": "41",
+            "riskometer": "41",
+            "riskometer_benchmark": "41",
+            "scheme_launch_date": "41"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May 15, Over 16 Nikhil Mathur 2026",
+            "name": "Nikhil Mathur",
+            "qualification": "",
+            "total_exp": "16"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC MNC Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.852"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "101.06"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.137"
+          },
+          {
+            "name": "std_dev",
+            "value": "17.454"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "548.71Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "41",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230309"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY India Consumption Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "43",
+            "benchmark_index": "43",
+            "count": 53,
+            "fund_manager_managing_fund_since": "43",
+            "fund_manager_name": "43",
+            "fund_manager_qualification": "43",
+            "fund_manager_total_exp": "43",
+            "load_exit": "43",
+            "main_scheme_name": "43",
+            "metrics_annualized_portfolio_yield": "43",
+            "metrics_beta": "43",
+            "metrics_port_turnover_ratio": "43",
+            "metrics_sharpe": "43",
+            "metrics_std_dev": "43",
+            "min_addl_amt": "43",
+            "min_addl_amt_multiple": "43",
+            "min_amt": "43",
+            "min_amt_multiple": "43",
+            "monthly_aaum_date": "43",
+            "monthly_aaum_value": "43",
+            "mutual_fund_name": "43",
+            "riskometer": "43",
+            "riskometer_benchmark": "43",
+            "scheme_launch_date": "43"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 12, Over 22 Amit Sinha 2023",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "22"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1.00% is payable if units are redeemed switched-out within 30 days from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 30 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Consumption Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.882"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "48.12"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.248"
+          },
+          {
+            "name": "std_dev",
+            "value": "17.192"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,026.74Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "43",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230712"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY India Manufacturing Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "45",
+            "benchmark_index": "45",
+            "count": 53,
+            "fund_manager_managing_fund_since": "45",
+            "fund_manager_name": "45",
+            "fund_manager_qualification": "45",
+            "fund_manager_total_exp": "45",
+            "load_exit": "45",
+            "main_scheme_name": "45",
+            "metrics_annualized_portfolio_yield": "45",
+            "metrics_port_turnover_ratio": "45",
+            "min_addl_amt": "45",
+            "min_addl_amt_multiple": "45",
+            "min_amt": "45",
+            "min_amt_multiple": "45",
+            "monthly_aaum_date": "45",
+            "monthly_aaum_value": "45",
+            "mutual_fund_name": "45",
+            "riskometer": "45",
+            "riskometer_benchmark": "45",
+            "scheme_launch_date": "45"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "May 16, 2024",
+            "name": "Rakesh Sethia",
+            "qualification": "",
+            "total_exp": "18"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units, an Exit load of 1% is payable if units are redeemed switched-out within 1 month from the date of allotment. No Exit Load is payable if units are redeemed switched-out after 1 month from the date of allotment. In respect of Systematic Transactions such as SIP, STPs etc., Exit Load, if any, prevailing on the date of registration enrolment shall be levied."
+          }
+        ],
+        "main_scheme_name": "HDFC Manufacturing Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "21.70"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "10,402.67Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "45",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20240516"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "47",
+            "benchmark_index": "47",
+            "count": 53,
+            "fund_manager_managing_fund_since": "47",
+            "fund_manager_name": "47",
+            "fund_manager_qualification": "47",
+            "fund_manager_total_exp": "47",
+            "load_exit": "47",
+            "main_scheme_name": "47",
+            "metrics_annualized_portfolio_yield": "47",
+            "metrics_port_turnover_ratio": "47",
+            "min_addl_amt": "47",
+            "min_addl_amt_multiple": "47",
+            "min_amt": "47",
+            "min_amt_multiple": "47",
+            "monthly_aaum_date": "47",
+            "monthly_aaum_value": "47",
+            "mutual_fund_name": "47",
+            "riskometer": "47",
+            "riskometer_benchmark": "47",
+            "scheme_launch_date": "47"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 17, 2025",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "22"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1month from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 month from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Innovation Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "41.06"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,366.03Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "47",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250717"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 50:50 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "49",
+            "benchmark_index": "49",
+            "count": 53,
+            "fund_manager_managing_fund_since": "49",
+            "fund_manager_name": "49",
+            "fund_manager_qualification": "49",
+            "fund_manager_total_exp": "49",
+            "load_exit": "49",
+            "main_scheme_name": "49",
+            "metrics_annualized_portfolio_yield": "49",
+            "metrics_avg_maturity": "49",
+            "metrics_beta": "49",
+            "metrics_macaulay": "49",
+            "metrics_mod_duration": "49",
+            "metrics_port_turnover_ratio": "49",
+            "metrics_sharpe": "49",
+            "metrics_std_dev": "49",
+            "min_addl_amt": "49",
+            "min_addl_amt_multiple": "49",
+            "min_amt": "49",
+            "min_amt_multiple": "49",
+            "monthly_aaum_date": "49",
+            "monthly_aaum_value": "49",
+            "mutual_fund_name": "49",
+            "riskometer": "49",
+            "riskometer_benchmark": "49",
+            "scheme_launch_date": "49"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "July 29, 2022",
+            "name": "Gopal Agrawal",
+            "qualification": "",
+            "total_exp": "22"
+          },
+          {
+            "managing_fund_since": "September Over 15 Portfolio) 11, 2026",
+            "name": "Ihab Dalwai",
+            "qualification": "",
+            "total_exp": "15"
+          },
+          {
+            "managing_fund_since": "October 6, Over 28 (Arbitrage Assets) 2022",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, Over 4 (Arbitrage Assets) 2025",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, upto 15% of the units may be redeemed without any exit load from the date of allotment. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment of units. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Balanced Advantage Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.17%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "6.69"
+          },
+          {
+            "name": "beta",
+            "value": "1.223"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.4"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.14"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 15.85"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.462"
+          },
+          {
+            "name": "std_dev",
+            "value": "11.422"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "107,529.48Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "49",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19940201"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 65:35 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "51",
+            "benchmark_index": "51",
+            "count": 53,
+            "fund_manager_managing_fund_since": "51",
+            "fund_manager_name": "51",
+            "fund_manager_qualification": "51",
+            "fund_manager_total_exp": "51",
+            "load_exit": "51",
+            "main_scheme_name": "51",
+            "metrics_annualized_portfolio_yield": "51",
+            "metrics_avg_maturity": "51",
+            "metrics_beta": "51",
+            "metrics_macaulay": "51",
+            "metrics_mod_duration": "51",
+            "metrics_port_turnover_ratio": "51",
+            "metrics_sharpe": "51",
+            "metrics_std_dev": "51",
+            "min_addl_amt": "51",
+            "min_addl_amt_multiple": "51",
+            "min_amt": "51",
+            "min_amt_multiple": "51",
+            "monthly_aaum_date": "51",
+            "monthly_aaum_value": "51",
+            "mutual_fund_name": "51",
+            "riskometer": "51",
+            "riskometer_benchmark": "51",
+            "scheme_launch_date": "51"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 11, Over 15 (Equity Assets) 2026",
+            "name": "Ihab Dalwai",
+            "qualification": "",
+            "total_exp": "15"
+          },
+          {
+            "managing_fund_since": "October 6, Over 20 (Debt Portfolio) 2022",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "August Over 32 (Gold Silver 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, upto 15% of the units may be redeemed without any exit load from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment of units. No Exit Load is payable if Units are redeemed switched-out after 1 yea"
+          }
+        ],
+        "main_scheme_name": "HDFC Aggressive Hybrid Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.01%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "6.88"
+          },
+          {
+            "name": "beta",
+            "value": "1.071"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.18"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.92"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 32.33"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.217"
+          },
+          {
+            "name": "std_dev",
+            "value": "12.051"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "22,303.12Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "51",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20000911"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "65% Nifty 50 + 22.5% Nifty Composite Debt Index +10% Domestic Price of Gold + 2.5% Domestic Price of Silver"
+        ],
+        "field_location": [
+          {
+            "amc_name": "53",
+            "benchmark_index": "53",
+            "count": 53,
+            "fund_manager_managing_fund_since": "53",
+            "fund_manager_name": "53",
+            "fund_manager_qualification": "53",
+            "fund_manager_total_exp": "53",
+            "load_exit": "53",
+            "main_scheme_name": "53",
+            "metrics_annualized_portfolio_yield": "53",
+            "metrics_avg_maturity": "53",
+            "metrics_macaulay": "53",
+            "metrics_mod_duration": "53",
+            "metrics_port_turnover_ratio": "53",
+            "min_addl_amt": "53",
+            "min_addl_amt_multiple": "53",
+            "min_amt": "53",
+            "min_amt_multiple": "53",
+            "monthly_aaum_date": "53",
+            "monthly_aaum_value": "53",
+            "mutual_fund_name": "53",
+            "riskometer": "53",
+            "riskometer_benchmark": "53",
+            "scheme_launch_date": "53"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 11, Over 15 Assets) 2026",
+            "name": "Ihab Dalwai",
+            "qualification": "",
+            "total_exp": "15"
+          },
+          {
+            "managing_fund_since": "August 24, Over 28 (Arbitrage Assets) 2020",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "August 17, Over 31 Portfolio) 2005",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "31"
+          },
+          {
+            "managing_fund_since": "March 29, 2025",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, upto 15% of the units the limit may be redeemed without any exit load from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed switchedout within 12 months from the date of allotment of units. No Exit Load is payable if Units are redeemed switched-out"
+          }
+        ],
+        "main_scheme_name": "HDFC Multi Asset Allocation Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.28%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "3.77"
+          },
+          {
+            "name": "macaulay",
+            "value": "3.37"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.19"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 168.96"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "5,963.15Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "53",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20050817"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Equity Savings Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "56",
+            "benchmark_index": "56",
+            "count": 53,
+            "fund_manager_managing_fund_since": "56",
+            "fund_manager_name": "56",
+            "fund_manager_qualification": "56",
+            "fund_manager_total_exp": "56",
+            "load_exit": "56",
+            "main_scheme_name": "56",
+            "metrics_annualized_portfolio_yield": "56",
+            "metrics_avg_maturity": "56",
+            "metrics_macaulay": "56",
+            "metrics_mod_duration": "56",
+            "metrics_port_turnover_ratio": "56",
+            "min_addl_amt": "56",
+            "min_addl_amt_multiple": "56",
+            "min_amt": "56",
+            "min_amt_multiple": "56",
+            "monthly_aaum_date": "56",
+            "monthly_aaum_value": "56",
+            "mutual_fund_name": "56",
+            "riskometer": "56",
+            "riskometer_benchmark": "56",
+            "scheme_launch_date": "56"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 11, Over 22 (Equity Assets) 2026",
+            "name": "Anand Laddha",
+            "qualification": "",
+            "total_exp": "22"
+          },
+          {
+            "managing_fund_since": "September 17, Over 31 Portfolio) 2004",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          },
+          {
+            "managing_fund_since": "August 24, Over 28 (Arbitrage Assets) 2020",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, 2025",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, upto 15% of the units may be redeemed without any exit load from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed switched-out within 1 month from the date of allotment of units. No Exit Load is payable if Units are redeemed switched-out after 1 mo"
+          }
+        ],
+        "main_scheme_name": "HDFC Equity Savings Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.02%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "3.53"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.96"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.8"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "37.78"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "5,605.43Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "56",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20040917"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 15:85 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "58",
+            "benchmark_index": "58",
+            "count": 53,
+            "fund_manager_managing_fund_since": "58",
+            "fund_manager_name": "58",
+            "fund_manager_qualification": "58",
+            "fund_manager_total_exp": "58",
+            "load_exit": "58",
+            "main_scheme_name": "58",
+            "metrics_annualized_portfolio_yield": "58",
+            "metrics_avg_maturity": "58",
+            "metrics_macaulay": "58",
+            "metrics_mod_duration": "58",
+            "metrics_port_turnover_ratio": "58",
+            "min_addl_amt": "58",
+            "min_addl_amt_multiple": "58",
+            "min_amt": "58",
+            "min_amt_multiple": "58",
+            "monthly_aaum_date": "58",
+            "monthly_aaum_value": "58",
+            "mutual_fund_name": "58",
+            "riskometer": "58",
+            "riskometer_benchmark": "58",
+            "scheme_launch_date": "58"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September Over 22 Years (Equity Assets ) 11, 2026",
+            "name": "Anand Laddha",
+            "qualification": "",
+            "total_exp": "22"
+          },
+          {
+            "managing_fund_since": "March 07, Over 20 Years (Debt Assets) 2026",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "August (Gold Silver Over 32 Years 26,2026",
+            "name": "Bhagyesh Kagalkar",
+            "qualification": "",
+            "total_exp": "32"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, upto 15% of the units may be redeemed without any exit load from the date of allotment. Any redemption in excess of the above limit shall be subject to the following exit load: Exit load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment of units. No Exit Load is payable if Units are redeemed switched-out after 1 year from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Conservative Hybrid Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.22%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "9.16"
+          },
+          {
+            "name": "macaulay",
+            "value": "5.01"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.76"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,126.44Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "58",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20031226"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "50% NIFTY 50 + 40% NIFTY Composite Debt Index + 10% Gold derived as per regulatory norms"
+        ],
+        "field_location": [
+          {
+            "amc_name": "61",
+            "benchmark_index": "61",
+            "count": 53,
+            "fund_manager_managing_fund_since": "61",
+            "fund_manager_name": "61",
+            "fund_manager_qualification": "61",
+            "fund_manager_total_exp": "61",
+            "load_exit": "61",
+            "main_scheme_name": "61",
+            "metrics_annualized_portfolio_yield": "61",
+            "min_addl_amt": "61",
+            "min_addl_amt_multiple": "61",
+            "min_amt": "61",
+            "min_amt_multiple": "61",
+            "monthly_aaum_date": "61",
+            "monthly_aaum_value": "61",
+            "mutual_fund_name": "61",
+            "riskometer": "61",
+            "riskometer_benchmark": "61",
+            "scheme_launch_date": "61"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 11, Over 15 (Equity Assets) 2026",
+            "name": "Ihab Dalwai",
+            "qualification": "",
+            "total_exp": "15"
+          },
+          {
+            "managing_fund_since": "May 05, 2021",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, upto 15% of the units may be redeemed without any exit load from the date of allotment. Any redemption in excess of the above limit shall be subject to the following exit load: In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 1 year from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis. No Exit Load is payable if U"
+          }
+        ],
+        "main_scheme_name": "HDFC Multi-Asset Active FOF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "6,125.49Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "61",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20210505"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "63",
+            "benchmark_index": "63",
+            "count": 53,
+            "fund_manager_managing_fund_since": "63",
+            "fund_manager_name": "63",
+            "fund_manager_qualification": "63",
+            "fund_manager_total_exp": "63",
+            "load_exit": "63",
+            "main_scheme_name": "63",
+            "metrics_annualized_portfolio_yield": "63",
+            "min_addl_amt": "63",
+            "min_addl_amt_multiple": "63",
+            "min_amt": "63",
+            "min_amt_multiple": "63",
+            "monthly_aaum_date": "63",
+            "monthly_aaum_value": "63",
+            "mutual_fund_name": "63",
+            "riskometer": "63",
+            "riskometer_benchmark": "63",
+            "scheme_launch_date": "63"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 11, Over 15 Ihab Dalwai 2026",
+            "name": "Ihab Dalwai",
+            "qualification": "",
+            "total_exp": "15"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1% is payable if Units are redeemed switched-out within 1 year from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 1 Year from the date of allotment. In respect of Systematic Transactions such as SIP, STPs etc., Exit Load, if any, prevailing on the date of registration enrolment shall be levied."
+          }
+        ],
+        "main_scheme_name": "HDFC Diversified Equity All Cap Active FOF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,753.14Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "63",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20250929"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Domestic Price of Physical Gold"
+        ],
+        "field_location": [
+          {
+            "amc_name": "65",
+            "benchmark_index": "65",
+            "count": 53,
+            "fund_manager_managing_fund_since": "65",
+            "fund_manager_name": "65",
+            "fund_manager_qualification": "65",
+            "fund_manager_total_exp": "65",
+            "load_exit": "65",
+            "main_scheme_name": "65",
+            "metrics_annualized_portfolio_yield": "65",
+            "min_addl_amt": "65",
+            "min_addl_amt_multiple": "65",
+            "min_amt": "65",
+            "min_amt_multiple": "65",
+            "monthly_aaum_date": "65",
+            "monthly_aaum_value": "65",
+            "mutual_fund_name": "65",
+            "riskometer": "65",
+            "riskometer_benchmark": "65",
+            "scheme_launch_date": "65"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units an Exit Load of 1% is payable if Units are redeemed switched-out within 15 days from the date of allotment. No Exit Load is payable if Units are redeemed switched-out on or after 15 days from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Gold ETF Fund of Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "10,865.73Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "65",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20111101"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "Domestic Prices of physical Silver (derived as per regulatory norms)"
+        ],
+        "field_location": [
+          {
+            "amc_name": "67",
+            "benchmark_index": "67",
+            "count": 53,
+            "fund_manager_managing_fund_since": "67",
+            "fund_manager_name": "67",
+            "fund_manager_qualification": "67",
+            "fund_manager_total_exp": "67",
+            "load_exit": "67",
+            "main_scheme_name": "67",
+            "metrics_annualized_portfolio_yield": "67",
+            "min_addl_amt": "67",
+            "min_addl_amt_multiple": "67",
+            "min_amt": "67",
+            "min_amt_multiple": "67",
+            "monthly_aaum_date": "67",
+            "monthly_aaum_value": "67",
+            "mutual_fund_name": "67",
+            "riskometer": "67",
+            "riskometer_benchmark": "67",
+            "scheme_launch_date": "67"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 29, Nandita Menezes Over 4 Years 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of units an Exit Load of 1% is payable if Units are redeemed switched-out within 15 days from the date of allotment. No Exit Load is payable if Units are redeemed switched-out on or after 15 days from the date of allotment"
+          }
+        ],
+        "main_scheme_name": "HDFC Silver ETF Fund of Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,553.33Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "67",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20221028"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "69",
+            "benchmark_index": "69",
+            "count": 53,
+            "load_exit": "69",
+            "main_scheme_name": "69",
+            "metrics_annualized_portfolio_yield": "69",
+            "metrics_beta": "69",
+            "metrics_port_turnover_ratio": "69",
+            "metrics_sharpe": "69",
+            "metrics_std_dev": "69",
+            "min_addl_amt": "69",
+            "min_addl_amt_multiple": "69",
+            "min_amt": "69",
+            "min_amt_multiple": "69",
+            "monthly_aaum_date": "69",
+            "monthly_aaum_value": "69",
+            "mutual_fund_name": "69",
+            "riskometer": "69",
+            "riskometer_benchmark": "69",
+            "scheme_launch_date": "69"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil LOCK-IN PERIOD 3 years from the date of allotment of the respective Units"
+          }
+        ],
+        "main_scheme_name": "HDFC ELSS - Tax Saver Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "beta",
+            "value": "0.850"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "27.06"
+          },
+          {
+            "name": "sharpe",
+            "value": "0.532"
+          },
+          {
+            "name": "std_dev",
+            "value": "14.827"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "16,270.74Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "69",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260331"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 65:35 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "71",
+            "benchmark_index": "71",
+            "count": 53,
+            "fund_manager_managing_fund_since": "71",
+            "fund_manager_name": "71",
+            "fund_manager_qualification": "71",
+            "fund_manager_total_exp": "71",
+            "load_exit": "71",
+            "main_scheme_name": "71",
+            "metrics_annualized_portfolio_yield": "71",
+            "metrics_avg_maturity": "71",
+            "metrics_macaulay": "71",
+            "metrics_mod_duration": "71",
+            "metrics_port_turnover_ratio": "71",
+            "min_addl_amt": "71",
+            "min_addl_amt_multiple": "71",
+            "min_amt": "71",
+            "min_amt_multiple": "71",
+            "monthly_aaum_date": "71",
+            "monthly_aaum_value": "71",
+            "mutual_fund_name": "71",
+            "riskometer": "71",
+            "riskometer_benchmark": "71",
+            "scheme_launch_date": "71"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "April 2, 2007",
+            "name": "Chirag Setalvad",
+            "qualification": "",
+            "total_exp": "29"
+          },
+          {
+            "managing_fund_since": "October 6, Over 31 (Debt Portfolio) 2022",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "(i) For existing investments by investors including SIP SWAP (SWP) registrations, etc. (until May 22, 2018) In respect of units subject to lock-in period: Nil In respect of units not subject to lock-in period:- In respect of each purchase Switch-in of units, an exit load of 3% is payable if units are redeemed switched-out within 1 year from the date of allotment. In respect of each purchase Switch-in of units, an exit load of 2% is payable if units are redeemed switched-out between 1st and 2nd y"
+          }
+        ],
+        "main_scheme_name": "HDFC Childrens Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.81%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "7.06"
+          },
+          {
+            "name": "macaulay",
+            "value": "4.81"
+          },
+          {
+            "name": "mod_duration",
+            "value": "4.56"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "11.01"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "10,738.84Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "71",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20010302"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 500"
+        ],
+        "field_location": [
+          {
+            "amc_name": "73",
+            "benchmark_index": "73",
+            "count": 53,
+            "fund_manager_managing_fund_since": "73",
+            "fund_manager_name": "73",
+            "fund_manager_qualification": "73",
+            "fund_manager_total_exp": "73",
+            "load_exit": "73",
+            "main_scheme_name": "73",
+            "metrics_annualized_portfolio_yield": "73",
+            "metrics_port_turnover_ratio": "73",
+            "min_addl_amt": "73",
+            "min_addl_amt_multiple": "73",
+            "min_amt": "73",
+            "min_amt_multiple": "73",
+            "monthly_aaum_date": "73",
+            "monthly_aaum_value": "73",
+            "mutual_fund_name": "73",
+            "riskometer": "73",
+            "riskometer_benchmark": "73",
+            "scheme_launch_date": "73"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, 2026",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "April 1, 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "April 1, 2025",
+            "name": "Chirag Setalvad",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Existing investments by investors including SIP STP registrations, etc (until June 1, 2018): Exit Load (Upon completion of lock-in period of 5 years) In respect of each purchase switch-in of units offered under the respective Investment Plan(s):- An Exit Load of 1% is payable if Units are redeemed switched-out before completion of 60 years of age No Exit Load is payable if Units are redeemed switched-out on or after attainment of 60 years of age. Fresh investments by investors including SIP STP "
+          }
+        ],
+        "main_scheme_name": "HDFC Retirement Fund - Equity Plan",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "11.00"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "7,214.63Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "73",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20160225"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 65:35 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "75",
+            "benchmark_index": "75",
+            "count": 53,
+            "fund_manager_managing_fund_since": "75",
+            "fund_manager_name": "75",
+            "fund_manager_qualification": "75",
+            "fund_manager_total_exp": "75",
+            "load_exit": "75",
+            "main_scheme_name": "75",
+            "metrics_annualized_portfolio_yield": "75",
+            "metrics_avg_maturity": "75",
+            "metrics_macaulay": "75",
+            "metrics_mod_duration": "75",
+            "metrics_port_turnover_ratio": "75",
+            "min_addl_amt": "75",
+            "min_addl_amt_multiple": "75",
+            "min_amt": "75",
+            "min_amt_multiple": "75",
+            "monthly_aaum_date": "75",
+            "monthly_aaum_value": "75",
+            "mutual_fund_name": "75",
+            "riskometer": "75",
+            "riskometer_benchmark": "75",
+            "scheme_launch_date": "75"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, 2026",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "April 1, 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "April 1, 2025",
+            "name": "Chirag Setalvad",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Existing investments by investors including SIP STP registrations, etc (until June 1, 2018): Exit Load (Upon completion of lock-in period of 5 years) In respect of each purchase switch-in of units offered under the respective Investment Plan(s):- An Exit Load of 1% is payable if Units are redeemed switched-out before completion of 60 years of age No Exit Load is payable if Units are redeemed switched-out on or after attainment of 60 years of age. Fresh investments by investors including SIP STP "
+          }
+        ],
+        "main_scheme_name": "HDFC Retirement Fund Hybrid-Equity Plan",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.22%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "5.21"
+          },
+          {
+            "name": "macaulay",
+            "value": "3.82"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.62"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": "12.23"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,597.68Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "75",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20160225"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 50 Hybrid Composite Debt 15:85 Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "77",
+            "benchmark_index": "77",
+            "count": 53,
+            "fund_manager_managing_fund_since": "77",
+            "fund_manager_name": "77",
+            "fund_manager_qualification": "77",
+            "fund_manager_total_exp": "77",
+            "load_exit": "77",
+            "main_scheme_name": "77",
+            "metrics_annualized_portfolio_yield": "77",
+            "metrics_avg_maturity": "77",
+            "metrics_macaulay": "77",
+            "metrics_mod_duration": "77",
+            "metrics_port_turnover_ratio": "77",
+            "min_addl_amt": "77",
+            "min_addl_amt_multiple": "77",
+            "min_amt": "77",
+            "min_amt_multiple": "77",
+            "monthly_aaum_date": "77",
+            "monthly_aaum_value": "77",
+            "mutual_fund_name": "77",
+            "riskometer": "77",
+            "riskometer_benchmark": "77",
+            "scheme_launch_date": "77"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, 2026",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "April 1, 2025",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "April 1, 2025",
+            "name": "Chirag Setalvad",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Existing investments by investors including SIP STP registrations, etc (until June 1, 2018): Exit Load (Upon completion of lock-in period of 5 years) In respect of each purchase switch-in of units offered under the respective Investment Plan(s):- An Exit Load of 1% is payable if Units are redeemed switched-out before completion of 60 years of age No Exit Load is payable if Units are redeemed switched-out on or after attainment of 60 years of age. Fresh investments by investors including SIP STP "
+          }
+        ],
+        "main_scheme_name": "HDFC Retirement Fund Hybrid-Debt Plan",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.57%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "9.04"
+          },
+          {
+            "name": "macaulay",
+            "value": "5.7"
+          },
+          {
+            "name": "mod_duration",
+            "value": "5.46"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "142.77Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "77",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20160226"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL Liquid Overnight Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "79",
+            "benchmark_index": "79",
+            "count": 53,
+            "fund_manager_managing_fund_since": "79",
+            "fund_manager_name": "79",
+            "fund_manager_qualification": "79",
+            "fund_manager_total_exp": "79",
+            "load_exit": "79",
+            "main_scheme_name": "79",
+            "metrics_annualized_portfolio_yield": "79",
+            "metrics_avg_maturity": "79",
+            "metrics_macaulay": "79",
+            "metrics_mod_duration": "79",
+            "metrics_port_turnover_ratio": "79",
+            "min_addl_amt": "79",
+            "min_addl_amt_multiple": "79",
+            "min_amt": "79",
+            "min_amt_multiple": "79",
+            "monthly_aaum_date": "79",
+            "monthly_aaum_value": "79",
+            "mutual_fund_name": "79",
+            "riskometer": "79",
+            "riskometer_benchmark": "79",
+            "scheme_launch_date": "79"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 01, Over 15 Swapnil Jangam 2025",
+            "name": "Swapnil",
+            "qualification": "",
+            "total_exp": "15"
+          },
+          {
+            "managing_fund_since": "October 01, Rohan Pillai Over 8 Years 2025",
+            "name": "Rohan Pillai",
+            "qualification": "",
+            "total_exp": "8"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Overnight Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 5.71%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.01"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.01"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.01"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "13,467.26Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "79",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20020206"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL Liquid Debt A-I Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "81",
+            "benchmark_index": "81",
+            "count": 53,
+            "fund_manager_managing_fund_since": "81",
+            "fund_manager_name": "81",
+            "fund_manager_qualification": "81",
+            "fund_manager_total_exp": "81",
+            "load_exit": "81",
+            "main_scheme_name": "81",
+            "metrics_annualized_portfolio_yield": "81",
+            "metrics_avg_maturity": "81",
+            "metrics_macaulay": "81",
+            "metrics_mod_duration": "81",
+            "metrics_port_turnover_ratio": "81",
+            "min_addl_amt": "81",
+            "min_addl_amt_multiple": "81",
+            "min_amt": "81",
+            "min_amt_multiple": "81",
+            "monthly_aaum_date": "81",
+            "monthly_aaum_value": "81",
+            "mutual_fund_name": "81",
+            "riskometer": "81",
+            "riskometer_benchmark": "81",
+            "scheme_launch_date": "81"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 01, Rohan Pillai Over 8 Years 2025",
+            "name": "Rohan Pillai",
+            "qualification": "",
+            "total_exp": "8"
+          },
+          {
+            "managing_fund_since": "October 6, Over 15 Swapnil Jangam 2022",
+            "name": "Swapnil",
+            "qualification": "",
+            "total_exp": "15"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "On investments made on or before October 19, 2019: NIL On investments (including through existing systematic plan registrations) made on or after October 20, 2019, as follows: Units redeemed Exit load as a % of switched-out redemption within X days proceeds from the date of allotment Day 1 0.0070% Day 2 0.0065% Day 3 0.0060% Day 4 0.0055% Day 5 0.0050% Day 6 0.0045% Day 7 onwards Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Liquid Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.13%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.1"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.09"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.09"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "77,802.69Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "81",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20001017"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL Ultra Short Duration Debt A-I Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "83",
+            "benchmark_index": "83",
+            "count": 53,
+            "fund_manager_managing_fund_since": "83",
+            "fund_manager_name": "83",
+            "fund_manager_qualification": "83",
+            "fund_manager_total_exp": "83",
+            "load_exit": "83",
+            "main_scheme_name": "83",
+            "min_addl_amt": "83",
+            "min_addl_amt_multiple": "83",
+            "min_amt": "83",
+            "min_amt_multiple": "83",
+            "monthly_aaum_date": "83",
+            "monthly_aaum_value": "83",
+            "mutual_fund_name": "83",
+            "riskometer": "83",
+            "riskometer_benchmark": "83",
+            "scheme_launch_date": "83"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, Over 21 Praveen Jain 2024",
+            "name": "Praveen Jain",
+            "qualification": "",
+            "total_exp": "21"
+          },
+          {
+            "managing_fund_since": "September 25, Over 31 Anil Bamboli 2018",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Ultra Short Term Fund",
+        "metrics": [],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "14,934.62Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "83",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20180925"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Low Duration Debt Index A-I"
+        ],
+        "field_location": [
+          {
+            "amc_name": "85",
+            "benchmark_index": "85",
+            "count": 53,
+            "fund_manager_managing_fund_since": "85",
+            "fund_manager_name": "85",
+            "fund_manager_qualification": "85",
+            "fund_manager_total_exp": "85",
+            "load_exit": "85",
+            "main_scheme_name": "85",
+            "metrics_annualized_portfolio_yield": "85",
+            "metrics_avg_maturity": "85",
+            "metrics_macaulay": "85",
+            "metrics_mod_duration": "85",
+            "metrics_port_turnover_ratio": "85",
+            "min_addl_amt": "85",
+            "min_addl_amt_multiple": "85",
+            "min_amt": "85",
+            "min_amt_multiple": "85",
+            "monthly_aaum_date": "85",
+            "monthly_aaum_value": "85",
+            "mutual_fund_name": "85",
+            "riskometer": "85",
+            "riskometer_benchmark": "85",
+            "scheme_launch_date": "85"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 27, Over 20 Anupam Joshi 2015",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          },
+          {
+            "managing_fund_since": "October 6, Over 21 Praveen Jain 2022",
+            "name": "Praveen Jain",
+            "qualification": "",
+            "total_exp": "21"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Ultra Short to Short Term Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.31%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "1.47"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.92"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.85"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "15,155.26Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "85",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19991118"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL Money Market A-I Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "87",
+            "benchmark_index": "87",
+            "count": 53,
+            "fund_manager_managing_fund_since": "87",
+            "fund_manager_name": "87",
+            "fund_manager_qualification": "87",
+            "fund_manager_total_exp": "87",
+            "load_exit": "87",
+            "main_scheme_name": "87",
+            "metrics_annualized_portfolio_yield": "87",
+            "metrics_avg_maturity": "87",
+            "metrics_macaulay": "87",
+            "metrics_mod_duration": "87",
+            "metrics_port_turnover_ratio": "87",
+            "min_addl_amt": "87",
+            "min_addl_amt_multiple": "87",
+            "min_amt": "87",
+            "min_amt_multiple": "87",
+            "monthly_aaum_date": "87",
+            "monthly_aaum_value": "87",
+            "mutual_fund_name": "87",
+            "riskometer": "87",
+            "riskometer_benchmark": "87",
+            "scheme_launch_date": "87"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 31, 2024",
+            "name": "Praveen Jain",
+            "qualification": "",
+            "total_exp": "21"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Money Market Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.87%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.3"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.3"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.27"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "28,238.12Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "87",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19991118"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL Short Duration Debt A-II Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "89",
+            "benchmark_index": "89",
+            "count": 53,
+            "fund_manager_managing_fund_since": "89",
+            "fund_manager_name": "89",
+            "fund_manager_qualification": "89",
+            "fund_manager_total_exp": "89",
+            "load_exit": "89",
+            "main_scheme_name": "89",
+            "min_addl_amt": "89",
+            "min_addl_amt_multiple": "89",
+            "min_amt": "89",
+            "min_amt_multiple": "89",
+            "monthly_aaum_date": "89",
+            "monthly_aaum_value": "89",
+            "mutual_fund_name": "89",
+            "riskometer": "89",
+            "riskometer_benchmark": "89",
+            "scheme_launch_date": "89"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "June 25, 2010",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Short Term Fund",
+        "metrics": [],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "14,030.18Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "89",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20100625"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Medium Duration Debt Index A-III"
+        ],
+        "field_location": [
+          {
+            "amc_name": "91",
+            "benchmark_index": "91",
+            "count": 53,
+            "fund_manager_managing_fund_since": "91",
+            "fund_manager_name": "91",
+            "fund_manager_qualification": "91",
+            "fund_manager_total_exp": "91",
+            "load_exit": "91",
+            "main_scheme_name": "91",
+            "min_addl_amt": "91",
+            "min_addl_amt_multiple": "91",
+            "min_amt": "91",
+            "min_amt_multiple": "91",
+            "monthly_aaum_date": "91",
+            "monthly_aaum_value": "91",
+            "mutual_fund_name": "91",
+            "riskometer": "91",
+            "riskometer_benchmark": "91",
+            "scheme_launch_date": "91"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, 2026",
+            "name": "Praveen Jain",
+            "qualification": "",
+            "total_exp": "21"
+          },
+          {
+            "managing_fund_since": "March 07, 2026",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          },
+          {
+            "managing_fund_since": "March 01, 2025",
+            "name": "Bhavyesh",
+            "qualification": "",
+            "total_exp": "16"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Medium Term Fund",
+        "metrics": [],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "3,517.17Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "91",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20020206"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL Medium To Long Duration Debt A-III Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "93",
+            "benchmark_index": "93",
+            "count": 53,
+            "fund_manager_managing_fund_since": "93",
+            "fund_manager_name": "93",
+            "fund_manager_qualification": "93",
+            "fund_manager_total_exp": "93",
+            "load_exit": "93",
+            "main_scheme_name": "93",
+            "metrics_annualized_portfolio_yield": "93",
+            "metrics_avg_maturity": "93",
+            "metrics_macaulay": "93",
+            "metrics_mod_duration": "93",
+            "metrics_port_turnover_ratio": "93",
+            "min_addl_amt": "93",
+            "min_addl_amt_multiple": "93",
+            "min_amt": "93",
+            "min_amt_multiple": "93",
+            "monthly_aaum_date": "93",
+            "monthly_aaum_value": "93",
+            "mutual_fund_name": "93",
+            "riskometer": "93",
+            "riskometer_benchmark": "93",
+            "scheme_launch_date": "93"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, Over 20 Anupam Joshi 2026",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Medium to Long Term Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.02%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "11.04"
+          },
+          {
+            "name": "macaulay",
+            "value": "5.72"
+          },
+          {
+            "name": "mod_duration",
+            "value": "5.45"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "802.16Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "93",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20000911"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Long Duration Debt Index - A-III"
+        ],
+        "field_location": [
+          {
+            "amc_name": "95",
+            "benchmark_index": "95",
+            "count": 53,
+            "fund_manager_managing_fund_since": "95",
+            "fund_manager_name": "95",
+            "fund_manager_qualification": "95",
+            "fund_manager_total_exp": "95",
+            "load_exit": "95",
+            "main_scheme_name": "95",
+            "min_addl_amt": "95",
+            "min_addl_amt_multiple": "95",
+            "min_amt": "95",
+            "min_amt_multiple": "95",
+            "monthly_aaum_date": "95",
+            "monthly_aaum_value": "95",
+            "mutual_fund_name": "95",
+            "riskometer": "95",
+            "riskometer_benchmark": "95",
+            "scheme_launch_date": "95"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, Over 20 Anupam Joshi 2026",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Long Term Fund",
+        "metrics": [],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,476.22Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "95",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20230120"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY 50 Arbitrage Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "97",
+            "benchmark_index": "97",
+            "count": 53,
+            "fund_manager_managing_fund_since": "97",
+            "fund_manager_name": "97",
+            "fund_manager_qualification": "97",
+            "fund_manager_total_exp": "97",
+            "load_exit": "97",
+            "main_scheme_name": "97",
+            "metrics_annualized_portfolio_yield": "97",
+            "metrics_avg_maturity": "97",
+            "metrics_macaulay": "97",
+            "metrics_mod_duration": "97",
+            "metrics_port_turnover_ratio": "97",
+            "min_addl_amt": "97",
+            "min_addl_amt_multiple": "97",
+            "min_amt": "97",
+            "min_amt_multiple": "97",
+            "monthly_aaum_date": "97",
+            "monthly_aaum_value": "97",
+            "mutual_fund_name": "97",
+            "riskometer": "97",
+            "riskometer_benchmark": "97",
+            "scheme_launch_date": "97"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "August 24, Over 28 (Arbitrage Assets) 2020",
+            "name": "Nandita Menezes",
+            "qualification": "",
+            "total_exp": "28"
+          },
+          {
+            "managing_fund_since": "March 29, 2025",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "4"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit load of 0.25% is payable if Units are redeemed switched-out within 15 days from the date of allotment of units. No Exit Load is payable if Units are redeemed switched-out after 15 days from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Arbitrage Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.56%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "0.2"
+          },
+          {
+            "name": "macaulay",
+            "value": "0.2"
+          },
+          {
+            "name": "mod_duration",
+            "value": "0.18"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": 1082.62"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "26,180.89Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "97",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20071023"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "CRISIL Short Duration Debt A-II Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "99",
+            "benchmark_index": "99",
+            "count": 53,
+            "fund_manager_managing_fund_since": "99",
+            "fund_manager_name": "99",
+            "fund_manager_qualification": "99",
+            "fund_manager_total_exp": "99",
+            "load_exit": "99",
+            "main_scheme_name": "99",
+            "metrics_annualized_portfolio_yield": "99",
+            "metrics_avg_maturity": "99",
+            "metrics_macaulay": "99",
+            "metrics_mod_duration": "99",
+            "metrics_port_turnover_ratio": "99",
+            "min_addl_amt": "99",
+            "min_addl_amt_multiple": "99",
+            "min_amt": "99",
+            "min_amt_multiple": "99",
+            "monthly_aaum_date": "99",
+            "monthly_aaum_value": "99",
+            "mutual_fund_name": "99",
+            "riskometer": "99",
+            "riskometer_benchmark": "99",
+            "scheme_launch_date": "99"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, 2026",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Floating Interest Rates Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.18%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "2.4"
+          },
+          {
+            "name": "macaulay",
+            "value": "1.67"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.57"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "15,557.09Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "99",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20071023"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Corporate Bond Index A- II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "101",
+            "benchmark_index": "101",
+            "count": 53,
+            "fund_manager_managing_fund_since": "101",
+            "fund_manager_name": "101",
+            "fund_manager_qualification": "101",
+            "fund_manager_total_exp": "101",
+            "load_exit": "101",
+            "main_scheme_name": "101",
+            "metrics_annualized_portfolio_yield": "101",
+            "metrics_avg_maturity": "101",
+            "metrics_macaulay": "101",
+            "metrics_mod_duration": "101",
+            "metrics_port_turnover_ratio": "101",
+            "min_addl_amt": "101",
+            "min_addl_amt_multiple": "101",
+            "min_amt": "101",
+            "min_amt_multiple": "101",
+            "monthly_aaum_date": "101",
+            "monthly_aaum_value": "101",
+            "mutual_fund_name": "101",
+            "riskometer": "101",
+            "riskometer_benchmark": "101",
+            "scheme_launch_date": "101"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "October 27, Over 20 Anupam Joshi 2015",
+            "name": "Anupam Joshi",
+            "qualification": "",
+            "total_exp": "20"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Corporate Bond Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.23%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "5.62"
+          },
+          {
+            "name": "macaulay",
+            "value": "3.68"
+          },
+          {
+            "name": "mod_duration",
+            "value": "3.44"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "28,926.05Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "101",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20100629"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Banking PSU Debt Index A-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "103",
+            "benchmark_index": "103",
+            "count": 53,
+            "fund_manager_managing_fund_since": "103",
+            "fund_manager_name": "103",
+            "fund_manager_qualification": "103",
+            "fund_manager_total_exp": "103",
+            "load_exit": "103",
+            "main_scheme_name": "103",
+            "metrics_annualized_portfolio_yield": "103",
+            "metrics_avg_maturity": "103",
+            "metrics_macaulay": "103",
+            "metrics_mod_duration": "103",
+            "metrics_port_turnover_ratio": "103",
+            "min_addl_amt": "103",
+            "min_addl_amt_multiple": "103",
+            "min_amt": "103",
+            "min_amt_multiple": "103",
+            "monthly_aaum_date": "103",
+            "monthly_aaum_value": "103",
+            "mutual_fund_name": "103",
+            "riskometer": "103",
+            "riskometer_benchmark": "103",
+            "scheme_launch_date": "103"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 26, Over 31 Anil Bamboli 2014",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Banking and PSU Debt Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 8.18%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "4.01"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.9"
+          },
+          {
+            "name": "mod_duration",
+            "value": "2.72"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "5,081.84Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "103",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140326"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Credit Risk Bond Index B-II"
+        ],
+        "field_location": [
+          {
+            "amc_name": "105",
+            "benchmark_index": "105",
+            "count": 53,
+            "fund_manager_managing_fund_since": "105",
+            "fund_manager_name": "105",
+            "fund_manager_qualification": "105",
+            "fund_manager_total_exp": "105",
+            "load_exit": "105",
+            "main_scheme_name": "105",
+            "metrics_annualized_portfolio_yield": "105",
+            "metrics_avg_maturity": "105",
+            "metrics_macaulay": "105",
+            "metrics_mod_duration": "105",
+            "metrics_port_turnover_ratio": "105",
+            "min_addl_amt": "105",
+            "min_addl_amt_multiple": "105",
+            "min_amt": "105",
+            "min_amt_multiple": "105",
+            "monthly_aaum_date": "105",
+            "monthly_aaum_value": "105",
+            "mutual_fund_name": "105",
+            "riskometer": "105",
+            "riskometer_benchmark": "105",
+            "scheme_launch_date": "105"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 07, Over 21 Praveen Jain 2026",
+            "name": "Praveen Jain",
+            "qualification": "",
+            "total_exp": "21"
+          },
+          {
+            "managing_fund_since": "March 07, Over 16 Divecha 2026",
+            "name": "Bhavyesh",
+            "qualification": "",
+            "total_exp": "16"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, upto 15% of the units ( the limit ) may be redeemed without any exit Load from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis Any redemption in excess of the above limit shall be subject to the following exit load: In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 12 months from the date of allotment In respect of"
+          }
+        ],
+        "main_scheme_name": "HDFC Credit Risk Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 9.37%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "2.6"
+          },
+          {
+            "name": "macaulay",
+            "value": "2.03"
+          },
+          {
+            "name": "mod_duration",
+            "value": "1.92"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "7,613.91Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "105",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20140325"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY Composite Debt Index A- III"
+        ],
+        "field_location": [
+          {
+            "amc_name": "107",
+            "benchmark_index": "107",
+            "count": 53,
+            "fund_manager_managing_fund_since": "107",
+            "fund_manager_name": "107",
+            "fund_manager_qualification": "107",
+            "fund_manager_total_exp": "107",
+            "load_exit": "107",
+            "main_scheme_name": "107",
+            "min_addl_amt": "107",
+            "min_addl_amt_multiple": "107",
+            "min_amt": "107",
+            "min_amt_multiple": "107",
+            "monthly_aaum_date": "107",
+            "monthly_aaum_value": "107",
+            "mutual_fund_name": "107",
+            "riskometer": "107",
+            "riskometer_benchmark": "107",
+            "scheme_launch_date": "107"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "February 16, Over 31 Anil Bamboli 2004",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Dynamic Term Fund",
+        "metrics": [],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "470.22Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "107",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "19970428"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "NIFTY All Duration G-Sec Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "109",
+            "benchmark_index": "109",
+            "count": 53,
+            "fund_manager_managing_fund_since": "109",
+            "fund_manager_name": "109",
+            "fund_manager_qualification": "109",
+            "fund_manager_total_exp": "109",
+            "load_exit": "109",
+            "main_scheme_name": "109",
+            "metrics_annualized_portfolio_yield": "109",
+            "metrics_avg_maturity": "109",
+            "metrics_macaulay": "109",
+            "metrics_mod_duration": "109",
+            "metrics_port_turnover_ratio": "109",
+            "min_addl_amt": "109",
+            "min_addl_amt_multiple": "109",
+            "min_amt": "109",
+            "min_amt_multiple": "109",
+            "monthly_aaum_date": "109",
+            "monthly_aaum_value": "109",
+            "mutual_fund_name": "109",
+            "riskometer": "109",
+            "riskometer_benchmark": "109",
+            "scheme_launch_date": "109"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "September 1, Over 31 Anil Bamboli 2007",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Gilt Fund",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": 7.40%"
+          },
+          {
+            "name": "avg_maturity",
+            "value": "17.64"
+          },
+          {
+            "name": "macaulay",
+            "value": "6.91"
+          },
+          {
+            "name": "mod_duration",
+            "value": "6.65"
+          },
+          {
+            "name": "port_turnover_ratio",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "1,738.30Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "109",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20010725"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "40% NIFTY 50 Arbitrage Index + 60% NIFTY Composite Debt Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "111",
+            "benchmark_index": "111",
+            "count": 53,
+            "fund_manager_managing_fund_since": "111",
+            "fund_manager_name": "111",
+            "fund_manager_qualification": "111",
+            "fund_manager_total_exp": "111",
+            "load_exit": "111",
+            "main_scheme_name": "111",
+            "metrics_annualized_portfolio_yield": "111",
+            "min_addl_amt": "111",
+            "min_addl_amt_multiple": "111",
+            "min_amt": "111",
+            "min_amt_multiple": "111",
+            "monthly_aaum_date": "111",
+            "monthly_aaum_value": "111",
+            "mutual_fund_name": "111",
+            "riskometer": "111",
+            "riskometer_benchmark": "111",
+            "scheme_launch_date": "111"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "June 28, 2014",
+            "name": "Anil Bamboli",
+            "qualification": "",
+            "total_exp": "31"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "Nil"
+          }
+        ],
+        "main_scheme_name": "HDFC Income Plus Arbitrage Active FOF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "2,688.10Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "111",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20120206"
+      }
+    },
+    {
+      "value": {
+        "amc_name": "HDFC Asset Management Company Limited",
+        "benchmark_index": [
+          "40% NIFTY 50 Arbitrage Index + 60% NIFTY Short Duration Debt Index"
+        ],
+        "field_location": [
+          {
+            "amc_name": "113",
+            "benchmark_index": "113",
+            "count": 53,
+            "fund_manager_managing_fund_since": "113",
+            "fund_manager_name": "113",
+            "fund_manager_qualification": "113",
+            "fund_manager_total_exp": "113",
+            "load_exit": "113",
+            "main_scheme_name": "113",
+            "metrics_annualized_portfolio_yield": "113",
+            "min_addl_amt": "113",
+            "min_addl_amt_multiple": "113",
+            "min_amt": "113",
+            "min_amt_multiple": "113",
+            "monthly_aaum_date": "113",
+            "monthly_aaum_value": "113",
+            "mutual_fund_name": "113",
+            "riskometer": "113",
+            "riskometer_benchmark": "113",
+            "scheme_launch_date": "113"
+          }
+        ],
+        "fund_manager": [
+          {
+            "managing_fund_since": "March 12, Over 16 Divecha 2026",
+            "name": "Bhavyesh",
+            "qualification": "",
+            "total_exp": "16"
+          },
+          {
+            "managing_fund_since": "March 12, Over 21 Praveen Jain 2026",
+            "name": "Praveen Jain",
+            "qualification": "",
+            "total_exp": "21"
+          }
+        ],
+        "load": [
+          {
+            "type": "exit",
+            "comment": "In respect of each purchase switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed switched-out within 18 months from the date of allotment. No Exit Load is payable if Units are redeemed switched-out after 18 months from the date of allotment."
+          }
+        ],
+        "main_scheme_name": "HDFC Income Plus Arbitrage Omni FOF",
+        "metrics": [
+          {
+            "name": "annualized_portfolio_yield",
+            "value": ": NA"
+          }
+        ],
+        "min_addl_amt": "100",
+        "min_addl_amt_multiple": "",
+        "min_amt": "100",
+        "min_amt_multiple": "",
+        "monthly_aaum_date": "20261130",
+        "monthly_aaum_value": "35.03Cr",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "page_number": "113",
+        "riskometer": null,
+        "riskometer_benchmark": null,
+        "scheme_launch_date": "20260312"
+      }
+    }
+  ]
+}

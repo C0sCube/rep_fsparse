@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "document_name": "12_30-Nov-26_FS.pdf",
+    "source_image": "page_105.jpg",
+    "process_date": "20261218"
+  },
+  "records": [
+    {
+      "value": {
+        "main_scheme_name": "HDFC Credit Risk Fund",
+        "scheme_launch_date": "20140325",
+        "benchmark_index": [
+          "NIFTY Credit Risk Bond Index B-II"
+        ],
+        "fund_manager": [
+          {
+            "name": "Praveen Jain",
+            "managing_fund_since": "20260307",
+            "total_exp": "Over 21 years"
+          },
+          {
+            "name": "Bhavyesh Divecha",
+            "managing_fund_since": "20260307",
+            "total_exp": "Over 16 years"
+          }
+        ],
+        "min_amt": "100",
+        "min_amt_multiple": "any amount thereafter",
+        "addl_amt": null,
+        "addl_amt_multiple": null,
+        "monthly_aaum_value": "₹7,613.91Cr.",
+        "load": "In respect of each purchase / switch-in of Units, upto 15% of the units (\"the limit\") may be redeemed without any exit Load from the date of allotment. However, please note that the Units will be redeemed on First In First Out (FIFO) basis. Any redemption in excess of the above limit shall be subject to the following exit load: In respect of each purchase / switch-in of Units, an Exit Load of 1.00% is payable if Units are redeemed / switched-out within 12 months from the date of allotment. In respect of each purchase / switch-in of Units, an Exit Load of 0.50% is payable if Units are redeemed / switched-out after 12 months but within 18 months from the date of allotment. No Exit Load is payable if Units are redeemed / switched-out after 18 months from the date of allotment",
+        "riskometer": "moderately high",
+        "riskometer_benchmark": "moderately high",
+        "metrics": {
+          "std_dev": null,
+          "beta": null,
+          "sharpe": null,
+          "information_ratio": null,
+          "gross_port_turnover_ratio": "NA",
+          "equity_port_turnover_ratio": "NA",
+          "tracking_error": null,
+          "r_squared": null,
+          "alpha": null,
+          "treynor_ratio": null,
+          "sortino_ratio": null,
+          "avg_maturity": "2.60 Years",
+          "macaulay_duration": "2.03 Years",
+          "mod_duration": "1.92 Years",
+          "ytm": "9.37%",
+          "duration": null,
+          "effective_duration": null,
+          "equity_turnover": null,
+          "gross_turnover": null,
+          "portfolio_beta": null,
+          "downside_deviation": null,
+          "tracking_difference": null,
+          "yield": null
+        },
+        "amc_name": "HDFC Asset Management Company Ltd.",
+        "mutual_fund_name": "HDFC Mutual Fund",
+        "min_addl_amt": "100"
+      }
+    }
+  ]
+}
