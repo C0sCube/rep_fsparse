@@ -43,8 +43,8 @@
     aum: "([\\d,.]+\\d+\\s*(?:[Cc]rores?|[Cc]rs?))",
     scheme: [
       "Fund\\s+Details?",
-        // "Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)",
-        "Benchmark(?:\\s*Name)?\\s*\\:?",
+      // "Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)",
+      "Benchmark(?:\\s*Name)?\\s*\\:?",
       "NAV\\s*(?:[Aa]s\\s+[Oo]n)?",
       "AUM\\s*\\:?(?:as\\s*on)?",
       "AAUM\\s*\\:?(?:as\\s*on)?",
@@ -63,6 +63,8 @@
       name: "(?:Mrs?.|Ms.)\\s+([A-Za-z]+\\s+[A-Za-z]+)",
       exp: "\\b(\\d{2})\\b",
       since: "([A-Za-z]+\\s+\\d{4})",
+      pattern: "(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)\\s*(?:\\(.+?\\))?\\s+(\\d{1,2}\\s+[Yy]ears?)\\s+([A-Za-z]+\\-\\d{4})",
+      fields: ["name", "exp", "since"],
     },
     escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+|TRI|\\(Total\\s+Returns?\\s+Index\\)|Benchmark\\s+[nN]ame|Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)|Allotment\\s*\\:?",
   },
@@ -76,6 +78,7 @@
       "metrics",
     ],
     ".*aaum_as_on": ["_extract_generic_data", "aum"],
+    "before.fund_manager": ["_extract_manager_data", "manager"],
   },
   TERTIARY_PATTERN_TO_FUNCTION: {},
   SELECTKEYS: [
@@ -107,7 +110,7 @@
   },
   PROMOTE_KEYS: {},
   SPECIAL_FUNCTIONS: {
-    fund_manager: "_update_manager_data",
+    // fund_manager: "_update_manager_data",
     // scheme_launch_date: "_update_date_data",
     // benchmark_index: "_update_benchmark_data",
   },
