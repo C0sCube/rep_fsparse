@@ -38,10 +38,10 @@ REGEX: {
     aum: "([\\d,.]+\\d+\\s*(?:[Cc]rores?|[Cc]rs?))",
     scheme: [
       "Fund\\s+Details",
-      // "Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)",
-      // "Benchmark\\s+(?:Index|Name)",
+      "Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)",
+      "Benchmark\\s+(?:Index|Name)?",
       "Month\\s+[eE]nd\\s+AUM",
-      "Monthly\\s+[Aa]verage\\s+AUM",
+      "Monthly\\s+[Aa]verage\\s+(?:AUM)?",
        "NAV.*?(?:[Aa]s\\s+[Oo]n)?",
       "Fund\\s+Manager\\s+Details?",
       "Minimum\\s+Investment",
@@ -60,10 +60,10 @@ REGEX: {
       name: "(?:Mrs?|Ms)\\.\\s+([A-Za-z]+\\s+[A-Za-z]+)",
       exp: "(\\d{1,2}\\s+[Yy]ears?)",
       since: "([iI]nception|\\d{2}\\s*\\-\\s*\\d{2}\\s*\\-\\s*\\d{4})",
-      // pattern:"(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+).+?(\\d{1,2}\\s+[Yy]ears?).+?([iI]nception|\\d{1,2}\\s*(?:nd|rd|st|th)?\\s+[A-Za-z]+\\s+\\d{4}|[A-Za-z]+\\s+\\d{2}\\s*\\,\\s+\\d{4})",
-      // fields:["name","exp","since"]
+      pattern:"(?:Mrs?|Ms)\\.?\\s+([A-Za-z]+\\s+[A-Za-z]+)\\s+Total\\s+Experience\\s*\\:?\\s+(\\d{1,2}\\s+(?:[Yy]ears?|[Yy]rs?))\\s+Managing\\s+[Ss]ince\\s*\\:?\\s+(\\(?.+?\\d{4}\\s*\\)?)",
+      fields:["name","exp","since"]
     },
-    escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+|Date\\s+[Oo]f\\s+(?:[iI]nception|[Aa]llotment)|\\(?TRI\\)?|\\(Total\\s+Returns?\\s+Index\\)|Allotment:?|Benchmark\\s+(?:Index|Name)?",
+    escape: "[^A-Za-z0-9\\s\\-\\(\\)\\.\\,\\+\\%\\:]+|\\(?TRI\\)?|\\(Total\\s+Returns?\\s+Index\\)|Allotment:?",
   
   },
   PATTERN_TO_FUNCTION: {
@@ -75,8 +75,8 @@ REGEX: {
       "_extract_generic_data",
       "metrics",
     ],
-    ".*monthly_average_aum": ["_extract_generic_data", "aum"],
-    // ".*fund_manager(?:_details)?": ["_extract_manager_data", "manager"],
+    ".*monthly_average": ["_extract_generic_data", "aum"],
+    ".*fund_manager(?:_details)?": ["_extract_manager_data", "manager"],
   },
   TERTIARY_PATTERN_TO_FUNCTION: {},
   SELECTKEYS: [
@@ -99,18 +99,18 @@ REGEX: {
     metrics: [".*(major_risk_factor|benchmark_riskometer|expense_ratio)"],
   },
   CLONEKEYS: {
-    benchmark_index: ".*fund_details$",
-    scheme_launch_date: ".*fund_details$",
-    monthly_aaum_value: ".*monthly_average_aum",
+    benchmark_index: "before.benchmark",
+    scheme_launch_date: ".*date_of",
+    monthly_aaum_value: ".*monthly_average",
     fund_manager: ".*fund_manager_details",
     min_amt: ".*lump_?sum(?:_amount)?",
     min_addl_amt: ".*sip(?:_amount)?",
   },
   PROMOTE_KEYS: {},
   SPECIAL_FUNCTIONS: {
-    fund_manager: "_update_manager_data",
-    scheme_launch_date: "_update_date_data",
-    benchmark_index: "_update_benchmark_data",
+    // fund_manager: "_update_manager_data",
+    // scheme_launch_date: "_update_date_data",
+    // benchmark_index: "_update_benchmark_data",
   },
   Z_MUTUAL_FUND_DATA: {},
 }
